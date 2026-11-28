@@ -1,0 +1,345 @@
+{
+  "mode": "corrupt-card-recovery",
+  "input": {
+    "port": 4320,
+    "gdb_port": 0,
+    "fixture": true,
+    "boot_delay_ms": 0,
+    "vcd_channels": [
+      "nucleo:PA3",
+      "nucleo:PA7",
+      "nucleo:PA6",
+      "stim:EVENT",
+      "nucleo:PB0",
+      "nucleo:PA2",
+      "nucleo:PA4",
+      "nucleo:PA10"
+    ],
+    "capture_plan": "full",
+    "sha256": {
+      "firmware.elf": "fad0f8a97d985e841f00f5a25209a22c61a51a3a7e6f38c0c88af6712044c7ad",
+      "firmware.hex": "47bd3134ba5628c1fe50d2190c456dc92613c3f58f9f56935aef31e66b8656b3",
+      "firmware.map": "858a2b32b993a19fc005cb8e237dcd6212e02a2fa4ce47f59f840b361d449921",
+      "initial_card": "e2268f3fae7caf9be83ef4da1d4f7c07519ba174570ae80a4e83792515e603f6",
+      "chip_header": "f72cbb878f7b54017b3eae0450a410905759934e00fbb508cad198951a016c57",
+      "fixture": "e470bf21b8b5da810ae1fd9f50c9b1d775049d5b5850249e7325a156d7e843d6"
+    }
+  },
+  "first_valid_ms": {
+    "imu": 23,
+    "adc": 30,
+    "hx": 161
+  },
+  "metrics": {
+    "t": {
+      "t": 8690,
+      "us": 8689184,
+      "busy_us": 7263347,
+      "stack": 816,
+      "heap": 0,
+      "rx_lost": 0,
+      "rx_error": 0,
+      "bus_error": 0,
+      "imu_edges": 0,
+      "clock_fix": 90,
+      "clock_back_us": 963
+    },
+    "tasks": {
+      "loop": {
+        "task": "loop",
+        "n": 4870,
+        "min": 229,
+        "avg": 1745,
+        "max": 105571,
+        "period": 0,
+        "pmin": 262,
+        "pavg": 1782,
+        "pmax": 105613,
+        "late": 0,
+        "missed": 0
+      },
+      "imu": {
+        "task": "imu",
+        "n": 182,
+        "min": 5020,
+        "avg": 5991,
+        "max": 13062,
+        "period": 20000,
+        "pmin": 9906,
+        "pavg": 47846,
+        "pmax": 105605,
+        "late": 19959,
+        "missed": 252
+      },
+      "hx": {
+        "task": "hx",
+        "n": 87,
+        "min": 0,
+        "avg": 138,
+        "max": 231,
+        "period": 100000,
+        "pmin": 66021,
+        "pavg": 99770,
+        "pmax": 194799,
+        "late": 96085,
+        "missed": 0
+      },
+      "adc": {
+        "task": "adc",
+        "n": 87,
+        "min": 98,
+        "avg": 103,
+        "max": 110,
+        "period": 100000,
+        "pmin": 65850,
+        "pavg": 99771,
+        "pmax": 194810,
+        "late": 96397,
+        "missed": 0
+      },
+      "dt": {
+        "task": "dt",
+        "n": 58,
+        "min": 882,
+        "avg": 891,
+        "max": 899,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "cmd": {
+        "task": "cmd",
+        "n": 26,
+        "min": 50,
+        "avg": 2252,
+        "max": 4464,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "tx": {
+        "task": "tx",
+        "n": 46,
+        "min": 1891,
+        "avg": 6868,
+        "max": 15119,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "sd_init": {
+        "task": "sd_init",
+        "n": 1,
+        "min": 14342,
+        "avg": 14342,
+        "max": 14342,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "scan": {
+        "task": "scan",
+        "n": 64,
+        "min": 89356,
+        "avg": 90394,
+        "max": 91196,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "write": {
+        "task": "write",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "verify": {
+        "task": "verify",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "export": {
+        "task": "export",
+        "n": 7,
+        "min": 4070,
+        "avg": 12732,
+        "max": 14399,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "unload": {
+        "task": "unload",
+        "n": 4871,
+        "min": 0,
+        "avg": 78,
+        "max": 112,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      }
+    },
+    "reply_us": {
+      "n": 17,
+      "min": 169,
+      "avg": 7380,
+      "max": 84616
+    },
+    "commit_us": {
+      "n": 0,
+      "min": 0,
+      "avg": 0,
+      "max": 0
+    },
+    "export_us": {
+      "n": 1,
+      "min": 139778,
+      "avg": 139778,
+      "max": 139778
+    },
+    "end": {}
+  },
+  "final_seq": 6,
+  "restart_preserved": 6,
+  "records": [
+    {
+      "t": 6384,
+      "lag": 0,
+      "seq": 1,
+      "schema": 1,
+      "ms": 11647,
+      "tare": 0,
+      "target": 500,
+      "net": 500000,
+      "stable_ms": 1037,
+      "result": "ACCEPTED",
+      "crc": "c664db42"
+    },
+    {
+      "t": 6405,
+      "lag": 0,
+      "seq": 2,
+      "schema": 1,
+      "ms": 17300,
+      "tare": 0,
+      "target": 500,
+      "net": 488095,
+      "stable_ms": 1184,
+      "result": "TOLERANCE",
+      "crc": "8b5e71bd"
+    },
+    {
+      "t": 6426,
+      "lag": 0,
+      "seq": 3,
+      "schema": 1,
+      "ms": 21058,
+      "tare": 0,
+      "target": 500,
+      "net": 490476,
+      "stable_ms": 1042,
+      "result": "ACCEPTED",
+      "crc": "d841bf51"
+    },
+    {
+      "t": 6446,
+      "lag": 0,
+      "seq": 4,
+      "schema": 1,
+      "ms": 24748,
+      "tare": 0,
+      "target": 500,
+      "net": 509523,
+      "stable_ms": 1032,
+      "result": "ACCEPTED",
+      "crc": "58e77a75"
+    },
+    {
+      "t": 6468,
+      "lag": 0,
+      "seq": 5,
+      "schema": 1,
+      "ms": 28437,
+      "tare": 0,
+      "target": 500,
+      "net": 511904,
+      "stable_ms": 1021,
+      "result": "TOLERANCE",
+      "crc": "bc1700d8"
+    },
+    {
+      "t": 6496,
+      "lag": 0,
+      "seq": 6,
+      "schema": 1,
+      "ms": 81766,
+      "tare": 0,
+      "target": 500,
+      "net": 0,
+      "stable_ms": 0,
+      "result": "OPERATOR",
+      "crc": "85c7c274"
+    }
+  ],
+  "recovered_status": {
+    "t": 6360,
+    "phase": 5,
+    "net": 500000,
+    "target": 500,
+    "set": 500,
+    "flags": 39,
+    "seq": 6
+  },
+  "boots": 1,
+  "card_crc": {
+    "1": "c664db42",
+    "2": "8b5e71bd",
+    "3": "d841bf51",
+    "4": "58e77a75",
+    "5": "bc1700d8",
+    "6": "85c7c274"
+  },
+  "sha256": {
+    "uart.raw": "a530553416a32f43b2f69419386c262133983d2b36d0ddcd7f051c69076b6fde",
+    "host.jsonl": "371d2f0a6c5680e7313721303d6de03ef16581fbc18ee504e4e5c1cd6471dbae",
+    "card.img": "e2268f3fae7caf9be83ef4da1d4f7c07519ba174570ae80a4e83792515e603f6",
+    "firmware.elf": "fad0f8a97d985e841f00f5a25209a22c61a51a3a7e6f38c0c88af6712044c7ad"
+  },
+  "status": "verified"
+}

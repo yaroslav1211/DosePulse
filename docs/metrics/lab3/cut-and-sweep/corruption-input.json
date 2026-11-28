@@ -1,0 +1,11 @@
+{
+  "cut_seq": 7,
+  "previous_seq": 6,
+  "sector": 4102,
+  "offset_in_sector": 20,
+  "xor": 1,
+  "saved_sector_crc32": "65ce0ad1",
+  "changed_padding_bytes": 114,
+  "source_image_sha256": "6feb7b7af96b52c28fd9d1a672e8dd8d0edabbbcc620653b12ee7b50172fb181",
+  "altered_image_sha256": "e2268f3fae7caf9be83ef4da1d4f7c07519ba174570ae80a4e83792515e603f6"
+}

@@ -23,6 +23,7 @@ TARGET = firmware
 DEBUG = 1
 # optimization
 OPT = -Os
+DP_BUILD_ID ?= lab3
 
 
 #######################################
@@ -37,10 +38,12 @@ BUILD_DIR = build
 # C sources
 C_SOURCES =  \
 Core/Src/main.c \
-Platform/dp_bench.c \
+Platform/dp_run.c \
 Platform/dp_i2c_gpio.c \
 Devices/dp_sensors.c \
 Devices/dp_sd.c \
+App/dp_journal.c \
+App/dp_portion.c \
 App/dp_quality.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c \
@@ -113,7 +116,8 @@ AS_DEFS =
 # C defines
 C_DEFS =  \
 -DUSE_HAL_DRIVER \
--DSTM32C031xx
+-DSTM32C031xx \
+-DDP_BUILD_ID=\"$(DP_BUILD_ID)\"
 
 
 # AS includes
@@ -139,7 +143,7 @@ endif
 
 
 # Generate dependency information
-CFLAGS += -MMD -MP -MF"$(@:%.o=%.d)"
+CFLAGS += -fstack-usage -MMD -MP -MF"$(@:%.o=%.d)"
 
 
 #######################################
@@ -173,7 +177,7 @@ $(BUILD_DIR)/%.o: %.c Makefile | $(BUILD_DIR)
 $(BUILD_DIR)/%.o: %.s Makefile | $(BUILD_DIR)
 	$(AS) -c $(CFLAGS) $< -o $@
 
-$(BUILD_DIR)/$(TARGET).elf: $(OBJECTS) Makefile
+$(BUILD_DIR)/$(TARGET).elf: $(OBJECTS) Makefile $(LDSCRIPT)
 	$(CC) $(OBJECTS) $(LDFLAGS) -o $@
 	$(SZ) $@
 

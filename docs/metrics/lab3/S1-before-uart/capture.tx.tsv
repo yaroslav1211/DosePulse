@@ -1,0 +1,162 @@
+start_ns	end_ns	decoded_ascii
+5785050	13592281	BOOT DosePulse build=4ef3bccf82b2a7b3 schema=1 board=C031C6 clock=SysTick48MHz
+27183300	29419406	FIRST device=imu t=23
+30188975	33303431	IMU t=23 us=26481 r=0 moving=0
+33998400	36234506	FIRST device=adc t=30
+51134775	52688831	SD t=47 init=0
+53952225	59713931	HEART t=49 us=49753 seq=0 phase=0 stable=0 valid=5 heap=0
+164071425	166307531	FIRST device=hx t=160
+1139886350	1146027956	HEART t=1135 us=1135633 seq=0 phase=0 stable=0 valid=7 heap=0
+2224733775	2230882981	HEART t=2220 us=2220484 seq=0 phase=0 stable=0 valid=7 heap=0
+3309737650	3315886856	HEART t=3305 us=3305504 seq=0 phase=0 stable=0 valid=7 heap=0
+4392562850	4398704456	HEART t=4388 us=4388343 seq=0 phase=0 stable=0 valid=7 heap=0
+5477706000	5483847606	HEART t=5473 us=5473513 seq=0 phase=0 stable=0 valid=7 heap=0
+6365785225	6368708381	JOURNAL t=6362 ready=1 seq=0
+6481251075	6487400456	HEART t=6477 us=6477090 seq=0 phase=0 stable=0 valid=7 heap=0
+7481351000	7487499756	HEART t=7477 us=7477197 seq=0 phase=0 stable=0 valid=7 heap=0
+8481246675	8487388531	HEART t=8477 us=8477113 seq=0 phase=0 stable=1 valid=7 heap=0
+8515163700	8517603431	ACK zero-metrics t=8511
+9481386325	9487535006	HEART t=9477 us=9477262 seq=0 phase=0 stable=1 valid=7 heap=0
+10481185750	10487523406	HEART t=10477 us=10477078 seq=0 phase=0 stable=1 valid=7 heap=0
+11481165150	11487502806	HEART t=11477 us=11477075 seq=0 phase=0 stable=1 valid=7 heap=0
+12481150325	12487495981	HEART t=12477 us=12477076 seq=0 phase=0 stable=1 valid=7 heap=0
+13481121750	13487459406	HEART t=13477 us=13477076 seq=0 phase=0 stable=1 valid=7 heap=0
+14481095650	14487433556	HEART t=14477 us=14477069 seq=0 phase=0 stable=1 valid=7 heap=0
+15481079575	15487417481	HEART t=15477 us=15477070 seq=0 phase=0 stable=1 valid=7 heap=0
+16481153500	16487491656	HEART t=16477 us=16477161 seq=0 phase=0 stable=1 valid=7 heap=0
+17481051650	17487397306	HEART t=17477 us=17477075 seq=0 phase=0 stable=1 valid=7 heap=0
+18481079575	18487424681	HEART t=18477 us=18477124 seq=0 phase=0 stable=1 valid=7 heap=0
+19480960750	19487305431	HEART t=19477 us=19477027 seq=0 phase=0 stable=1 valid=7 heap=0
+20481001150	20487338806	HEART t=20477 us=20477069 seq=0 phase=0 stable=1 valid=7 heap=0
+21481174575	21487512231	HEART t=21477 us=21477262 seq=0 phase=0 stable=1 valid=7 heap=0
+22481137500	22487482706	HEART t=22477 us=22477251 seq=0 phase=0 stable=1 valid=7 heap=0
+23481071925	23487417156	HEART t=23477 us=23477209 seq=0 phase=0 stable=1 valid=7 heap=0
+24481079075	24487424306	HEART t=24477 us=24477230 seq=0 phase=0 stable=1 valid=7 heap=0
+25480827000	25487164906	HEART t=25477 us=25477008 seq=0 phase=0 stable=1 valid=7 heap=0
+26480807525	26487145431	HEART t=26477 us=26477008 seq=0 phase=0 stable=1 valid=7 heap=0
+27481062075	27487407506	HEART t=27477 us=27477262 seq=0 phase=0 stable=1 valid=7 heap=0
+28481028500	28487366406	HEART t=28477 us=28477251 seq=0 phase=0 stable=1 valid=7 heap=0
+29480824175	29487169781	HEART t=29477 us=29477075 seq=0 phase=0 stable=1 valid=7 heap=0
+30480930825	30487276331	HEART t=30477 us=30477203 seq=0 phase=0 stable=1 valid=7 heap=0
+31480708000	31487053181	HEART t=31477 us=31477008 seq=0 phase=0 stable=1 valid=7 heap=0
+32480685675	32487031356	HEART t=32477 us=32477008 seq=0 phase=0 stable=1 valid=7 heap=0
+33480731075	33487068981	HEART t=33477 us=33477070 seq=0 phase=0 stable=1 valid=7 heap=0
+34480719250	34487065106	HEART t=34477 us=34477076 seq=0 phase=0 stable=1 valid=7 heap=0
+35480678175	35487023556	HEART t=35477 us=35477057 seq=0 phase=0 stable=1 valid=7 heap=0
+36480627575	36486972756	HEART t=36477 us=36477022 seq=0 phase=0 stable=1 valid=7 heap=0
+37480609250	37486954431	HEART t=37477 us=37477027 seq=0 phase=0 stable=1 valid=7 heap=0
+38480626675	38486964831	HEART t=38477 us=38477069 seq=0 phase=0 stable=1 valid=7 heap=0
+39480650075	39486988231	HEART t=39477 us=39477110 seq=0 phase=0 stable=1 valid=7 heap=0
+40480600000	40486945356	HEART t=40477 us=40477078 seq=0 phase=0 stable=1 valid=7 heap=0
+41480561650	41486899306	HEART t=41477 us=41477057 seq=0 phase=0 stable=1 valid=7 heap=0
+42480508075	42486853256	HEART t=42477 us=42477022 seq=0 phase=0 stable=1 valid=7 heap=0
+43480492250	43486830156	HEART t=43477 us=43477027 seq=0 phase=0 stable=1 valid=7 heap=0
+44480518650	44486863781	HEART t=44477 us=44477069 seq=0 phase=0 stable=1 valid=7 heap=0
+45480493575	45486838931	HEART t=45477 us=45477070 seq=0 phase=0 stable=1 valid=7 heap=0
+46480482500	46486820406	HEART t=46477 us=46477078 seq=0 phase=0 stable=1 valid=7 heap=0
+47480441650	47486787281	HEART t=47477 us=47477057 seq=0 phase=0 stable=1 valid=7 heap=0
+48480441825	48486779981	HEART t=48477 us=48477076 seq=0 phase=0 stable=1 valid=7 heap=0
+49480369250	49486707156	HEART t=49477 us=49477027 seq=0 phase=0 stable=1 valid=7 heap=0
+50480391650	50486737031	HEART t=50477 us=50477069 seq=0 phase=0 stable=1 valid=7 heap=0
+51480365575	51486711181	HEART t=51477 us=51477070 seq=0 phase=0 stable=1 valid=7 heap=0
+52480356000	52486694156	HEART t=52477 us=52477078 seq=0 phase=0 stable=1 valid=7 heap=0
+53480421900	53486767431	HEART t=53477 us=53477166 seq=0 phase=0 stable=1 valid=7 heap=0
+54480254075	54486599006	HEART t=54477 us=54477022 seq=0 phase=0 stable=1 valid=7 heap=0
+55480218500	55486556406	HEART t=55477 us=55477008 seq=0 phase=0 stable=1 valid=7 heap=0
+56480196150	56486534056	HEART t=56477 us=56477008 seq=0 phase=0 stable=1 valid=7 heap=0
+57480246325	57486591431	HEART t=57477 us=57477070 seq=0 phase=0 stable=1 valid=7 heap=0
+58480233500	58486571156	HEART t=58477 us=58477078 seq=0 phase=0 stable=1 valid=7 heap=0
+59480208650	59486546556	HEART t=59477 us=59477075 seq=0 phase=0 stable=1 valid=7 heap=0
+60480195325	60486533731	HEART t=60477 us=60477076 seq=0 phase=0 stable=1 valid=7 heap=0
+61480299750	61486645456	HEART t=61477 us=61477209 seq=0 phase=0 stable=1 valid=7 heap=0
+62480097400	62486435306	HEART t=62477 us=62477027 seq=0 phase=0 stable=1 valid=7 heap=0
+63480330575	63486670981	HEART t=63477 us=63477262 seq=0 phase=0 stable=1 valid=7 heap=0
+64480155250	64486493156	HEART t=64477 us=64477128 seq=0 phase=0 stable=1 valid=7 heap=0
+65480114900	65486452556	HEART t=65477 us=65477104 seq=0 phase=0 stable=1 valid=7 heap=0
+66480232325	66486577506	HEART t=66477 us=66477230 seq=0 phase=0 stable=1 valid=7 heap=0
+67480059500	67486404581	HEART t=67477 us=67477084 seq=0 phase=0 stable=1 valid=7 heap=0
+68479980650	68486326306	HEART t=68477 us=68477022 seq=0 phase=0 stable=1 valid=7 heap=0
+69479934575	69486272231	HEART t=69477 us=69477008 seq=0 phase=0 stable=1 valid=7 heap=0
+70480165750	70486511406	HEART t=70477 us=70477251 seq=0 phase=0 stable=1 valid=7 heap=0
+71480101650	71486447381	HEART t=71477 us=71477209 seq=0 phase=0 stable=1 valid=7 heap=0
+72480080825	72486426556	HEART t=72477 us=72477209 seq=0 phase=0 stable=1 valid=7 heap=0
+73480059000	73486404706	HEART t=73477 us=73477209 seq=0 phase=0 stable=1 valid=7 heap=0
+74480039150	74486384881	HEART t=74477 us=74477209 seq=0 phase=0 stable=1 valid=7 heap=0
+75480021325	75486359481	HEART t=75477 us=75477209 seq=0 phase=0 stable=1 valid=7 heap=0
+76480018500	76486363931	HEART t=76477 us=76477218 seq=0 phase=0 stable=1 valid=7 heap=0
+77480022400	77486367331	HEART t=77477 us=77477251 seq=0 phase=0 stable=1 valid=7 heap=0
+78479984825	78486322981	HEART t=78477 us=78477230 seq=0 phase=0 stable=1 valid=7 heap=0
+79479726750	79486064406	HEART t=79477 us=79477008 seq=0 phase=0 stable=1 valid=7 heap=0
+80479731650	80486077556	HEART t=80477 us=80477027 seq=0 phase=0 stable=1 valid=7 heap=0
+81479756825	81486094981	HEART t=81477 us=81477070 seq=0 phase=0 stable=1 valid=7 heap=0
+82479739750	82486077906	HEART t=82477 us=82477078 seq=0 phase=0 stable=1 valid=7 heap=0
+83479805175	83486151081	HEART t=83477 us=83477166 seq=0 phase=0 stable=1 valid=7 heap=0
+84479832775	84486170681	HEART t=84477 us=84477209 seq=0 phase=0 stable=1 valid=7 heap=0
+85479600750	85485938406	HEART t=85477 us=85477008 seq=0 phase=0 stable=1 valid=7 heap=0
+86479577925	86485915831	HEART t=86477 us=86477008 seq=0 phase=0 stable=1 valid=7 heap=0
+87479831825	87486172481	HEART t=87477 us=87477262 seq=0 phase=0 stable=1 valid=7 heap=0
+88479792250	88486137906	HEART t=88477 us=88477251 seq=0 phase=0 stable=1 valid=7 heap=0
+89479774425	89486119831	HEART t=89477 us=89477251 seq=0 phase=0 stable=1 valid=7 heap=0
+90479704325	90486049556	HEART t=90477 us=90477209 seq=0 phase=0 stable=1 valid=7 heap=0
+91479686500	91486024906	HEART t=91477 us=91477209 seq=0 phase=0 stable=1 valid=7 heap=0
+92479665175	92486003331	HEART t=92477 us=92477209 seq=0 phase=0 stable=1 valid=7 heap=0
+93479641325	93485986556	HEART t=93477 us=93477209 seq=0 phase=0 stable=1 valid=7 heap=0
+94479635000	94485972656	HEART t=94477 us=94477218 seq=0 phase=0 stable=1 valid=7 heap=0
+95479604675	95485942831	HEART t=95477 us=95477209 seq=0 phase=0 stable=1 valid=7 heap=0
+96479593825	96485939281	HEART t=96477 us=96477217 seq=0 phase=0 stable=1 valid=7 heap=0
+97479472500	97485810406	HEART t=97477 us=97477123 seq=0 phase=0 stable=1 valid=7 heap=0
+98479538675	98485884381	HEART t=98477 us=98477209 seq=0 phase=0 stable=1 valid=7 heap=0
+99479520325	99485858731	HEART t=99477 us=99477209 seq=0 phase=0 stable=1 valid=7 heap=0
+100479531000	100486060456	HEART t=100477 us=100477218 seq=0 phase=0 stable=1 valid=7 heap=0
+101479497175	101486033656	HEART t=101477 us=101477209 seq=0 phase=0 stable=1 valid=7 heap=0
+102479463825	102485993031	HEART t=102477 us=102477209 seq=0 phase=0 stable=1 valid=7 heap=0
+103479448000	103485984756	HEART t=103477 us=103477209 seq=0 phase=0 stable=1 valid=7 heap=0
+104479429175	104485965656	HEART t=104477 us=104477209 seq=0 phase=0 stable=1 valid=7 heap=0
+105479408075	105485944581	HEART t=105477 us=105477209 seq=0 phase=0 stable=1 valid=7 heap=0
+106479406250	106485935456	HEART t=106477 us=106477218 seq=0 phase=0 stable=1 valid=7 heap=0
+107479421675	107485958356	HEART t=107477 us=107477251 seq=0 phase=0 stable=1 valid=7 heap=0
+108479379575	108485916056	HEART t=108477 us=108477230 seq=0 phase=0 stable=1 valid=7 heap=0
+109479120000	109485654206	HEART t=109477 us=109477008 seq=0 phase=0 stable=1 valid=7 heap=0
+110479099675	110485633881	HEART t=110477 us=110477008 seq=0 phase=0 stable=1 valid=7 heap=0
+111479351575	111485880781	HEART t=111477 us=111477262 seq=0 phase=0 stable=1 valid=7 heap=0
+112479316500	112485853181	HEART t=112477 us=112477250 seq=0 phase=0 stable=1 valid=7 heap=0
+113479292175	113485829356	HEART t=113477 us=113477251 seq=0 phase=0 stable=1 valid=7 heap=0
+114479256575	114485793056	HEART t=114477 us=114477230 seq=0 phase=0 stable=1 valid=7 heap=0
+115478993500	115485527706	HEART t=115477 us=115477008 seq=0 phase=0 stable=1 valid=7 heap=0
+116478980675	116485522606	HEART t=116477 us=116477008 seq=0 phase=0 stable=1 valid=7 heap=0
+117479228575	117485757781	HEART t=117477 us=117477262 seq=0 phase=0 stable=1 valid=7 heap=0
+118479153250	118485682456	HEART t=118477 us=118477218 seq=0 phase=0 stable=1 valid=7 heap=0
+119479123925	119485660156	HEART t=119477 us=119477209 seq=0 phase=0 stable=1 valid=7 heap=0
+120479130075	120485666306	HEART t=120477 us=120477230 seq=0 phase=0 stable=1 valid=7 heap=0
+121478877000	121485418956	HEART t=121477 us=121477008 seq=0 phase=0 stable=1 valid=7 heap=0
+122478855175	122485389631	HEART t=122477 us=122477008 seq=0 phase=0 stable=1 valid=7 heap=0
+123478831325	123485365531	HEART t=123477 us=123477008 seq=0 phase=0 stable=1 valid=7 heap=0
+124479073000	124485609206	HEART t=124477 us=124477251 seq=0 phase=0 stable=1 valid=7 heap=0
+125478997425	125485533906	HEART t=125477 us=125477209 seq=0 phase=0 stable=1 valid=7 heap=0
+126478844825	126485374031	HEART t=126477 us=126477076 seq=0 phase=0 stable=1 valid=7 heap=0
+127478753250	127485295456	HEART t=127477 us=127477009 seq=0 phase=0 stable=1 valid=7 heap=0
+128478792675	128485328806	HEART t=128477 us=128477073 seq=0 phase=0 stable=1 valid=7 heap=0
+129478771075	129485307231	HEART t=129477 us=129477070 seq=0 phase=0 stable=1 valid=7 heap=0
+129491137575	129501481456	MET t=129488 us=120972622 busy_us=40132889 stack=752 heap=0 rx_lost=0 rx_error=0 bus_error=0 imu_edges=0
+129504078525	129515109806	MET task=loop n=295355 min=184 avg=3417677 max=4294966554 period=0 pmin=242 pavg=409 pmax=14307 late=0 missed=0
+129517575025	129528606131	MET task=imu n=6049 min=5940 avg=5955 max=6003 period=20000 pmin=15198 pavg=19999 pmax=20614 late=5086 missed=0
+129531019000	129541944956	MET task=hx n=1209 min=140 avg=146 max=151 period=100000 pmin=93555 pavg=100005 pmax=106422 late=6465 missed=0
+129544353950	129555294781	MET task=adc n=1209 min=91 avg=100 max=106 period=100000 pmin=93499 pavg=100005 pmax=106501 late=6513 missed=0
+129557224925	129566013831	MET task=dt n=1209 min=879 avg=890 max=896 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+129567917725	129576505356	MET task=cmd n=1 min=267 avg=267 max=267 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+129578511500	129587589806	MET task=tx n=128 min=7450 avg=8000 max=13408 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+129589337525	129597726581	MET task=sd_init n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+129599469300	129607571406	MET task=scan n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+129609310850	129617503356	MET task=write n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+129619242400	129627541031	MET task=verify n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+129629284925	129637575581	MET task=export n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+129639973475	129650318256	MET task=unload n=295356 min=64 avg=1657823 max=4294966375 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+129651283475	129655374181	MET reply_us n=1 min=446 avg=446 max=446
+129656174525	129659781356	MET commit_us n=0 min=0 avg=0 max=0
+129660592050	129664197256	MET export_us n=0 min=0 avg=0 max=0
+129664273700	129665145706	MET end
+130478706250	130485240706	HEART t=130477 us=130477023 seq=0 phase=0 stable=0 valid=7 heap=0
+131478837425	131485366881	HEART t=131477 us=131477178 seq=0 phase=0 stable=1 valid=7 heap=0
+132478766075	132485295031	HEART t=132477 us=132477124 seq=0 phase=0 stable=1 valid=7 heap=0
+133478620000	133485154206	HEART t=133477 us=133477008 seq=0 phase=0 stable=1 valid=7 heap=0
+134478821925	134485350881	HEART t=134477 us=134477223 seq=0 phase=0 stable=1 valid=7 heap=0

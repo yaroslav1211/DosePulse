@@ -1,6 +1,6 @@
 # Збірка та коротка перевірка
 
-У звичайному терміналі спочатку перейти до кореня саме цього проєкту командою `cd`. Далі всі шляхи відносні; jump-аліаси не потрібні.
+У звичайному терміналі спочатку перейти до кореня саме цього проєкту командою `cd`. Далі всі шляхи відносні.
 
 ```sh
 make build
@@ -8,7 +8,7 @@ make test
 make coverage
 ```
 
-`make build` створює disposable `media/demo-sd.img`, якщо його немає, та ARMартефакти в `firmware/build/`. Існуючий образ зберігається. У VS Code відкрити цейкорінь, F1 -> Wokwi: Start Simulator. Не активувати trial; використати наявну ліцензію.
+`make build` створює disposable `media/demo-sd.img`, якщо його немає, та ARMартефакти в `firmware/build/`. У VS Code відкрити цейкорінь, F1 -> Wokwi: Start Simulator.
 
 Для збору UART потрібен pyserial в обраному Pythonсередовищі. Після налаштування залежності виконувати зкореня:
 
@@ -26,4 +26,4 @@ python3 tools/analyze_capture.py docs/captures/lab2-final-sensor-checks.vcd --ou
 python3 tools/analyze_sd_capture.py docs/captures/lab2-sd-final.vcd --output docs/evidence/demo-sd-signals.json
 ```
 
-Не видавати hostтести за перевірку плати, а короткий benchзапуск - за S1/S2/S3. СценаріївідеотаопераційнийстанзберігаютьсявлокальномуGUIDE, позаGit.
+Короткий bench-сценарій перевіряє ЛР2; результати S1/S2/S3 до нього не належать.

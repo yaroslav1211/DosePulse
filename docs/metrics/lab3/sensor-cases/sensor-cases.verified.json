@@ -1,0 +1,97 @@
+{
+  "status": "verified",
+  "input": {
+    "port": 4311,
+    "gdb_port": 0,
+    "fixture": true,
+    "boot_delay_ms": 650,
+    "vcd_channels": [
+      "nucleo:PA3",
+      "nucleo:PA7",
+      "nucleo:PA6",
+      "stim:EVENT",
+      "nucleo:PB0",
+      "nucleo:PA2",
+      "nucleo:PA4",
+      "nucleo:PA10"
+    ],
+    "capture_plan": "full",
+    "sha256": {
+      "firmware.elf": "fad0f8a97d985e841f00f5a25209a22c61a51a3a7e6f38c0c88af6712044c7ad",
+      "firmware.hex": "47bd3134ba5628c1fe50d2190c456dc92613c3f58f9f56935aef31e66b8656b3",
+      "firmware.map": "858a2b32b993a19fc005cb8e237dcd6212e02a2fa4ce47f59f840b361d449921",
+      "initial_card": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "chip_header": "f72cbb878f7b54017b3eae0450a410905759934e00fbb508cad198951a016c57",
+      "fixture": "e470bf21b8b5da810ae1fd9f50c9b1d775049d5b5850249e7325a156d7e843d6"
+    }
+  },
+  "first_valid_ms": {
+    "adc": 15,
+    "hx": 771,
+    "imu": 878
+  },
+  "faults": {
+    "s": {
+      "invalidated_upper_ms": 10.739819444442748,
+      "recovered_upper_ms": 26.720219444442748
+    },
+    "h": {
+      "invalidated_upper_ms": 401.93316944444274,
+      "recovered_upper_ms": 154.66206944444275
+    },
+    "i": {
+      "invalidated_upper_ms": 14.486244444442749,
+      "recovered_upper_ms": 22.33231944444275
+    }
+  },
+  "i2c_during_sda_short_us": {
+    "n": 1,
+    "min": 171.75,
+    "avg": 171.75,
+    "max": 171.75,
+    "p99": 171.75
+  },
+  "uart_refusals": [
+    "ERR command t=9437",
+    "ERR command t=13437",
+    "ERR command t=16444",
+    "ERR command t=19417",
+    "ERR command t=22418",
+    "ERR command t=25418",
+    "ERR command t=29418",
+    "ERR command t=33418",
+    "ERR command t=37418",
+    "ERR command t=37423",
+    "ERR unstable t=38418",
+    "ERR command t=38423",
+    "ERR command t=40406",
+    "ERR unstable t=41418",
+    "ERR command t=41423",
+    "ERR command t=43407",
+    "ERR unstable t=44418",
+    "ERR command t=44423",
+    "ERR command t=46407",
+    "ERR unstable t=47418",
+    "ERR command t=47423",
+    "ERR command t=49407",
+    "ERR unstable t=50418",
+    "ERR command t=50423",
+    "ERR command t=52407",
+    "ERR unstable t=53418",
+    "ERR command t=53422",
+    "ERR command t=55422",
+    "ERR unstable t=56418",
+    "ERR command t=56423",
+    "ERR command t=58407",
+    "ERR command t=58423",
+    "ERR command t=58460",
+    "ERR command t=58864",
+    "ERR command t=59023",
+    "ERR command t=59048",
+    "ERR command t=59082",
+    "ERR length t=59097",
+    "ERR ascii t=59107",
+    "ERR unstable t=59117"
+  ],
+  "source": "physical UART VCD, no derived timestamps from collector state"
+}

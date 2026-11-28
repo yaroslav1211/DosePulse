@@ -1,0 +1,6 @@
+{
+  "name": "DosePulse bench stimulus",
+  "author": "DosePulse",
+  "pins": ["DT", "SCK", "SCL", "SDA", "CLAMP", "DAC", "HOST", "EVENT", "SDCS", "GND"],
+  "controls": []
+}

@@ -1,0 +1,1612 @@
+{
+  "rates": [
+    {
+      "rate_hz": 1,
+      "known_mcu_ms": 29541,
+      "observed": {
+        "window": {
+          "t": 37557,
+          "us": 7571127,
+          "busy_us": 2548454,
+          "stack": 796,
+          "heap": 0,
+          "rx_lost": 0,
+          "rx_error": 0,
+          "bus_error": 0,
+          "imu_edges": 0,
+          "clock_fix": 423,
+          "clock_back_us": 963
+        },
+        "tasks": {
+          "loop": {
+            "task": "loop",
+            "n": 17151,
+            "min": 229,
+            "avg": 405,
+            "max": 8050,
+            "period": 0,
+            "pmin": 263,
+            "pavg": 441,
+            "pmax": 8088,
+            "late": 0,
+            "missed": 0
+          },
+          "imu": {
+            "task": "imu",
+            "n": 379,
+            "min": 5946,
+            "avg": 5958,
+            "max": 5980,
+            "period": 20000,
+            "pmin": 16677,
+            "pavg": 19990,
+            "pmax": 22082,
+            "late": 3495,
+            "missed": 0
+          },
+          "hx": {
+            "task": "hx",
+            "n": 76,
+            "min": 41,
+            "avg": 148,
+            "max": 154,
+            "period": 100000,
+            "pmin": 93528,
+            "pavg": 100000,
+            "pmax": 106249,
+            "late": 6761,
+            "missed": 0
+          },
+          "adc": {
+            "task": "adc",
+            "n": 76,
+            "min": 93,
+            "avg": 103,
+            "max": 157,
+            "period": 100000,
+            "pmin": 93502,
+            "pavg": 100000,
+            "pmax": 106284,
+            "late": 7006,
+            "missed": 0
+          },
+          "dt": {
+            "task": "dt",
+            "n": 74,
+            "min": 882,
+            "avg": 892,
+            "max": 898,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "cmd": {
+            "task": "cmd",
+            "n": 16,
+            "min": 64,
+            "avg": 2018,
+            "max": 3997,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "tx": {
+            "task": "tx",
+            "n": 23,
+            "min": 3650,
+            "avg": 7730,
+            "max": 15334,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "sd_init": {
+            "task": "sd_init",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "scan": {
+            "task": "scan",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "write": {
+            "task": "write",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "verify": {
+            "task": "verify",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "export": {
+            "task": "export",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "unload": {
+            "task": "unload",
+            "n": 17152,
+            "min": 0,
+            "avg": 76,
+            "max": 114,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          }
+        },
+        "reply_us": {
+          "n": 9,
+          "min": 119,
+          "avg": 222,
+          "max": 356
+        },
+        "commit_us": {
+          "n": 0,
+          "min": 0,
+          "avg": 0,
+          "max": 0
+        },
+        "export_us": {
+          "n": 0,
+          "min": 0,
+          "avg": 0,
+          "max": 0
+        }
+      },
+      "scheduled_status": 10
+    },
+    {
+      "rate_hz": 5,
+      "known_mcu_ms": 37541,
+      "observed": {
+        "window": {
+          "t": 45557,
+          "us": 7812993,
+          "busy_us": 2736747,
+          "stack": 796,
+          "heap": 0,
+          "rx_lost": 0,
+          "rx_error": 0,
+          "bus_error": 0,
+          "imu_edges": 0,
+          "clock_fix": 405,
+          "clock_back_us": 963
+        },
+        "tasks": {
+          "loop": {
+            "task": "loop",
+            "n": 17353,
+            "min": 224,
+            "avg": 413,
+            "max": 8058,
+            "period": 0,
+            "pmin": 259,
+            "pavg": 449,
+            "pmax": 8098,
+            "late": 0,
+            "missed": 0
+          },
+          "imu": {
+            "task": "imu",
+            "n": 391,
+            "min": 4953,
+            "avg": 5955,
+            "max": 6001,
+            "period": 20000,
+            "pmin": 18083,
+            "pavg": 19995,
+            "pmax": 21290,
+            "late": 2117,
+            "missed": 0
+          },
+          "hx": {
+            "task": "hx",
+            "n": 78,
+            "min": 42,
+            "avg": 145,
+            "max": 154,
+            "period": 100000,
+            "pmin": 93449,
+            "pavg": 99998,
+            "pmax": 106668,
+            "late": 7415,
+            "missed": 0
+          },
+          "adc": {
+            "task": "adc",
+            "n": 78,
+            "min": 93,
+            "avg": 102,
+            "max": 109,
+            "period": 100000,
+            "pmin": 93459,
+            "pavg": 99999,
+            "pmax": 106668,
+            "late": 7645,
+            "missed": 0
+          },
+          "dt": {
+            "task": "dt",
+            "n": 77,
+            "min": 0,
+            "avg": 880,
+            "max": 900,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "cmd": {
+            "task": "cmd",
+            "n": 75,
+            "min": 45,
+            "avg": 1887,
+            "max": 4014,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "tx": {
+            "task": "tx",
+            "n": 50,
+            "min": 3652,
+            "avg": 5524,
+            "max": 15339,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "sd_init": {
+            "task": "sd_init",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "scan": {
+            "task": "scan",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "write": {
+            "task": "write",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "verify": {
+            "task": "verify",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "export": {
+            "task": "export",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "unload": {
+            "task": "unload",
+            "n": 17354,
+            "min": 0,
+            "avg": 76,
+            "max": 114,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          }
+        },
+        "reply_us": {
+          "n": 36,
+          "min": 110,
+          "avg": 301,
+          "max": 1416
+        },
+        "commit_us": {
+          "n": 0,
+          "min": 0,
+          "avg": 0,
+          "max": 0
+        },
+        "export_us": {
+          "n": 0,
+          "min": 0,
+          "avg": 0,
+          "max": 0
+        }
+      },
+      "scheduled_status": 35
+    },
+    {
+      "rate_hz": 10,
+      "known_mcu_ms": 45541,
+      "observed": {
+        "window": {
+          "t": 53557,
+          "us": 7812459,
+          "busy_us": 2880295,
+          "stack": 796,
+          "heap": 0,
+          "rx_lost": 0,
+          "rx_error": 0,
+          "bus_error": 0,
+          "imu_edges": 0,
+          "clock_fix": 389,
+          "clock_back_us": 963
+        },
+        "tasks": {
+          "loop": {
+            "task": "loop",
+            "n": 16886,
+            "min": 226,
+            "avg": 426,
+            "max": 10390,
+            "period": 0,
+            "pmin": 259,
+            "pavg": 462,
+            "pmax": 10427,
+            "late": 0,
+            "missed": 0
+          },
+          "imu": {
+            "task": "imu",
+            "n": 391,
+            "min": 5018,
+            "avg": 5954,
+            "max": 6027,
+            "period": 20000,
+            "pmin": 17788,
+            "pavg": 19994,
+            "pmax": 20926,
+            "late": 2233,
+            "missed": 0
+          },
+          "hx": {
+            "task": "hx",
+            "n": 78,
+            "min": 0,
+            "avg": 142,
+            "max": 154,
+            "period": 100000,
+            "pmin": 93544,
+            "pavg": 99997,
+            "pmax": 106234,
+            "late": 6472,
+            "missed": 0
+          },
+          "adc": {
+            "task": "adc",
+            "n": 78,
+            "min": 93,
+            "avg": 101,
+            "max": 109,
+            "period": 100000,
+            "pmin": 93513,
+            "pavg": 100084,
+            "pmax": 106504,
+            "late": 6537,
+            "missed": 0
+          },
+          "dt": {
+            "task": "dt",
+            "n": 76,
+            "min": 884,
+            "avg": 892,
+            "max": 899,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "cmd": {
+            "task": "cmd",
+            "n": 114,
+            "min": 46,
+            "avg": 2435,
+            "max": 4004,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "tx": {
+            "task": "tx",
+            "n": 84,
+            "min": 3654,
+            "avg": 4777,
+            "max": 15323,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "sd_init": {
+            "task": "sd_init",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "scan": {
+            "task": "scan",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "write": {
+            "task": "write",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "verify": {
+            "task": "verify",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "export": {
+            "task": "export",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "unload": {
+            "task": "unload",
+            "n": 16887,
+            "min": 0,
+            "avg": 76,
+            "max": 109,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          }
+        },
+        "reply_us": {
+          "n": 70,
+          "min": 109,
+          "avg": 1597,
+          "max": 4297
+        },
+        "commit_us": {
+          "n": 0,
+          "min": 0,
+          "avg": 0,
+          "max": 0
+        },
+        "export_us": {
+          "n": 0,
+          "min": 0,
+          "avg": 0,
+          "max": 0
+        }
+      },
+      "scheduled_status": 69
+    },
+    {
+      "rate_hz": 20,
+      "known_mcu_ms": 53541,
+      "observed": {
+        "window": {
+          "t": 61557,
+          "us": 7812696,
+          "busy_us": 3162461,
+          "stack": 796,
+          "heap": 0,
+          "rx_lost": 0,
+          "rx_error": 0,
+          "bus_error": 0,
+          "imu_edges": 0,
+          "clock_fix": 395,
+          "clock_back_us": 963
+        },
+        "tasks": {
+          "loop": {
+            "task": "loop",
+            "n": 15942,
+            "min": 225,
+            "avg": 454,
+            "max": 11644,
+            "period": 0,
+            "pmin": 259,
+            "pavg": 490,
+            "pmax": 11684,
+            "late": 0,
+            "missed": 0
+          },
+          "imu": {
+            "task": "imu",
+            "n": 391,
+            "min": 5935,
+            "avg": 5965,
+            "max": 6020,
+            "period": 20000,
+            "pmin": 17784,
+            "pavg": 19993,
+            "pmax": 20991,
+            "late": 2380,
+            "missed": 0
+          },
+          "hx": {
+            "task": "hx",
+            "n": 78,
+            "min": 30,
+            "avg": 144,
+            "max": 154,
+            "period": 100000,
+            "pmin": 93135,
+            "pavg": 99998,
+            "pmax": 106865,
+            "late": 6900,
+            "missed": 0
+          },
+          "adc": {
+            "task": "adc",
+            "n": 78,
+            "min": 98,
+            "avg": 103,
+            "max": 110,
+            "period": 100000,
+            "pmin": 92870,
+            "pavg": 100000,
+            "pmax": 107028,
+            "late": 7146,
+            "missed": 0
+          },
+          "dt": {
+            "task": "dt",
+            "n": 76,
+            "min": 885,
+            "avg": 892,
+            "max": 937,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "cmd": {
+            "task": "cmd",
+            "n": 229,
+            "min": 44,
+            "avg": 2410,
+            "max": 4035,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "tx": {
+            "task": "tx",
+            "n": 152,
+            "min": 3651,
+            "avg": 4279,
+            "max": 15327,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "sd_init": {
+            "task": "sd_init",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "scan": {
+            "task": "scan",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "write": {
+            "task": "write",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "verify": {
+            "task": "verify",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "export": {
+            "task": "export",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "unload": {
+            "task": "unload",
+            "n": 15943,
+            "min": 0,
+            "avg": 76,
+            "max": 113,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          }
+        },
+        "reply_us": {
+          "n": 138,
+          "min": 105,
+          "avg": 1133,
+          "max": 3912
+        },
+        "commit_us": {
+          "n": 0,
+          "min": 0,
+          "avg": 0,
+          "max": 0
+        },
+        "export_us": {
+          "n": 0,
+          "min": 0,
+          "avg": 0,
+          "max": 0
+        }
+      },
+      "scheduled_status": 137
+    },
+    {
+      "rate_hz": 50,
+      "known_mcu_ms": 61541,
+      "observed": {
+        "window": {
+          "t": 69559,
+          "us": 7813553,
+          "busy_us": 3992557,
+          "stack": 796,
+          "heap": 0,
+          "rx_lost": 0,
+          "rx_error": 0,
+          "bus_error": 0,
+          "imu_edges": 0,
+          "clock_fix": 381,
+          "clock_back_us": 1017
+        },
+        "tasks": {
+          "loop": {
+            "task": "loop",
+            "n": 13117,
+            "min": 223,
+            "avg": 559,
+            "max": 12105,
+            "period": 0,
+            "pmin": 259,
+            "pavg": 595,
+            "pmax": 12144,
+            "late": 0,
+            "missed": 0
+          },
+          "imu": {
+            "task": "imu",
+            "n": 391,
+            "min": 5016,
+            "avg": 5977,
+            "max": 6056,
+            "period": 20000,
+            "pmin": 16154,
+            "pavg": 19998,
+            "pmax": 23840,
+            "late": 4050,
+            "missed": 0
+          },
+          "hx": {
+            "task": "hx",
+            "n": 78,
+            "min": 0,
+            "avg": 143,
+            "max": 154,
+            "period": 100000,
+            "pmin": 93513,
+            "pavg": 99998,
+            "pmax": 106505,
+            "late": 6534,
+            "missed": 0
+          },
+          "adc": {
+            "task": "adc",
+            "n": 78,
+            "min": 93,
+            "avg": 101,
+            "max": 110,
+            "period": 100000,
+            "pmin": 93476,
+            "pavg": 100000,
+            "pmax": 106398,
+            "late": 6651,
+            "missed": 0
+          },
+          "dt": {
+            "task": "dt",
+            "n": 76,
+            "min": 881,
+            "avg": 893,
+            "max": 939,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "cmd": {
+            "task": "cmd",
+            "n": 494,
+            "min": 44,
+            "avg": 2779,
+            "max": 4025,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "tx": {
+            "task": "tx",
+            "n": 357,
+            "min": 3654,
+            "avg": 3925,
+            "max": 15440,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "sd_init": {
+            "task": "sd_init",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "scan": {
+            "task": "scan",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "write": {
+            "task": "write",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "verify": {
+            "task": "verify",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "export": {
+            "task": "export",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "unload": {
+            "task": "unload",
+            "n": 13118,
+            "min": 0,
+            "avg": 76,
+            "max": 116,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          }
+        },
+        "reply_us": {
+          "n": 343,
+          "min": 98,
+          "avg": 1940,
+          "max": 6391
+        },
+        "commit_us": {
+          "n": 0,
+          "min": 0,
+          "avg": 0,
+          "max": 0
+        },
+        "export_us": {
+          "n": 0,
+          "min": 0,
+          "avg": 0,
+          "max": 0
+        }
+      },
+      "scheduled_status": 342
+    },
+    {
+      "rate_hz": 100,
+      "known_mcu_ms": 69545,
+      "observed": {
+        "window": {
+          "t": 77560,
+          "us": 7813126,
+          "busy_us": 5313125,
+          "stack": 796,
+          "heap": 0,
+          "rx_lost": 0,
+          "rx_error": 0,
+          "bus_error": 0,
+          "imu_edges": 0,
+          "clock_fix": 351,
+          "clock_back_us": 1020
+        },
+        "tasks": {
+          "loop": {
+            "task": "loop",
+            "n": 8645,
+            "min": 223,
+            "avg": 866,
+            "max": 12987,
+            "period": 0,
+            "pmin": 260,
+            "pavg": 903,
+            "pmax": 13021,
+            "late": 0,
+            "missed": 0
+          },
+          "imu": {
+            "task": "imu",
+            "n": 391,
+            "min": 4947,
+            "avg": 5983,
+            "max": 6028,
+            "period": 20000,
+            "pmin": 16027,
+            "pavg": 20001,
+            "pmax": 23969,
+            "late": 4345,
+            "missed": 0
+          },
+          "hx": {
+            "task": "hx",
+            "n": 78,
+            "min": 34,
+            "avg": 142,
+            "max": 196,
+            "period": 100000,
+            "pmin": 92665,
+            "pavg": 99906,
+            "pmax": 107153,
+            "late": 8209,
+            "missed": 0
+          },
+          "adc": {
+            "task": "adc",
+            "n": 78,
+            "min": 99,
+            "avg": 102,
+            "max": 109,
+            "period": 100000,
+            "pmin": 92674,
+            "pavg": 99907,
+            "pmax": 107150,
+            "late": 8451,
+            "missed": 0
+          },
+          "dt": {
+            "task": "dt",
+            "n": 75,
+            "min": 882,
+            "avg": 895,
+            "max": 945,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "cmd": {
+            "task": "cmd",
+            "n": 1069,
+            "min": 0,
+            "avg": 2499,
+            "max": 4042,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "tx": {
+            "task": "tx",
+            "n": 679,
+            "min": 2672,
+            "avg": 3798,
+            "max": 15437,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "sd_init": {
+            "task": "sd_init",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "scan": {
+            "task": "scan",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "write": {
+            "task": "write",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "verify": {
+            "task": "verify",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "export": {
+            "task": "export",
+            "n": 0,
+            "min": 0,
+            "avg": 0,
+            "max": 0,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "unload": {
+            "task": "unload",
+            "n": 8646,
+            "min": 0,
+            "avg": 76,
+            "max": 133,
+            "period": 0,
+            "pmin": 0,
+            "pavg": 0,
+            "pmax": 0,
+            "late": 0,
+            "missed": 0
+          }
+        },
+        "reply_us": {
+          "n": 665,
+          "min": 100,
+          "avg": 1654,
+          "max": 11726
+        },
+        "commit_us": {
+          "n": 0,
+          "min": 0,
+          "avg": 0,
+          "max": 0
+        },
+        "export_us": {
+          "n": 0,
+          "min": 0,
+          "avg": 0,
+          "max": 0
+        }
+      },
+      "scheduled_status": 664
+    }
+  ],
+  "burst": {
+    "window": {
+      "t": 81560,
+      "us": 3812057,
+      "busy_us": 1440775,
+      "stack": 796,
+      "heap": 0,
+      "rx_lost": 105,
+      "rx_error": 0,
+      "bus_error": 0,
+      "imu_edges": 0,
+      "clock_fix": 173,
+      "clock_back_us": 963
+    },
+    "tasks": {
+      "loop": {
+        "task": "loop",
+        "n": 8109,
+        "min": 228,
+        "avg": 433,
+        "max": 11842,
+        "period": 0,
+        "pmin": 262,
+        "pavg": 469,
+        "pmax": 11876,
+        "late": 0,
+        "missed": 0
+      },
+      "imu": {
+        "task": "imu",
+        "n": 191,
+        "min": 5939,
+        "avg": 5966,
+        "max": 6512,
+        "period": 20000,
+        "pmin": 15757,
+        "pavg": 20005,
+        "pmax": 24203,
+        "late": 4283,
+        "missed": 0
+      },
+      "hx": {
+        "task": "hx",
+        "n": 38,
+        "min": 42,
+        "avg": 143,
+        "max": 153,
+        "period": 100000,
+        "pmin": 93536,
+        "pavg": 99836,
+        "pmax": 106464,
+        "late": 9855,
+        "missed": 0
+      },
+      "adc": {
+        "task": "adc",
+        "n": 38,
+        "min": 93,
+        "avg": 103,
+        "max": 112,
+        "period": 100000,
+        "pmin": 93516,
+        "pavg": 99839,
+        "pmax": 106406,
+        "late": 10106,
+        "missed": 0
+      },
+      "dt": {
+        "task": "dt",
+        "n": 37,
+        "min": 881,
+        "avg": 894,
+        "max": 928,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "cmd": {
+        "task": "cmd",
+        "n": 43,
+        "min": 2486,
+        "avg": 3934,
+        "max": 4087,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "tx": {
+        "task": "tx",
+        "n": 56,
+        "min": 2336,
+        "avg": 4964,
+        "max": 15506,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "sd_init": {
+        "task": "sd_init",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "scan": {
+        "task": "scan",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "write": {
+        "task": "write",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "verify": {
+        "task": "verify",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "export": {
+        "task": "export",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "unload": {
+        "task": "unload",
+        "n": 8110,
+        "min": 0,
+        "avg": 76,
+        "max": 106,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      }
+    },
+    "reply_us": {
+      "n": 44,
+      "min": 458,
+      "avg": 61762,
+      "max": 164595
+    },
+    "commit_us": {
+      "n": 0,
+      "min": 0,
+      "avg": 0,
+      "max": 0
+    },
+    "export_us": {
+      "n": 0,
+      "min": 0,
+      "avg": 0,
+      "max": 0
+    }
+  },
+  "first": [
+    {
+      "device": "imu",
+      "t": 23
+    },
+    {
+      "device": "adc",
+      "t": 30
+    },
+    {
+      "device": "hx",
+      "t": 160
+    },
+    {
+      "device": "imu",
+      "t": 23
+    },
+    {
+      "device": "adc",
+      "t": 30
+    },
+    {
+      "device": "hx",
+      "t": 116
+    }
+  ],
+  "refusals": [
+    "ERR state t=11864",
+    "ERR state t=17525",
+    "ERR state t=21275",
+    "ERR state t=24964",
+    "ERR state t=28661",
+    "ERR overflow t=79589",
+    "ERR length t=79592",
+    "ERR overflow t=79621",
+    "ERR length t=79623"
+  ],
+  "imu_transitions": [
+    {
+      "t": 23,
+      "us": 26492,
+      "r": 0,
+      "moving": 0
+    },
+    {
+      "t": 23,
+      "us": 26492,
+      "r": 0,
+      "moving": 0
+    }
+  ],
+  "journal": [
+    {
+      "t": 6336,
+      "ready": 1,
+      "seq": 0
+    },
+    {
+      "t": 11841,
+      "lag": 193662,
+      "seq": 1,
+      "schema": 1,
+      "ms": 11647,
+      "tare": 0,
+      "target": 500,
+      "net": 500000,
+      "stable_ms": 1037,
+      "result": "ACCEPTED",
+      "crc": "c664db42"
+    },
+    {
+      "t": 17494,
+      "lag": 196215,
+      "seq": 2,
+      "schema": 1,
+      "ms": 17300,
+      "tare": 0,
+      "target": 500,
+      "net": 488095,
+      "stable_ms": 1184,
+      "result": "TOLERANCE",
+      "crc": "8b5e71bd"
+    },
+    {
+      "t": 21252,
+      "lag": 195660,
+      "seq": 3,
+      "schema": 1,
+      "ms": 21058,
+      "tare": 0,
+      "target": 500,
+      "net": 490476,
+      "stable_ms": 1042,
+      "result": "ACCEPTED",
+      "crc": "d841bf51"
+    },
+    {
+      "t": 24941,
+      "lag": 193468,
+      "seq": 4,
+      "schema": 1,
+      "ms": 24748,
+      "tare": 0,
+      "target": 500,
+      "net": 509523,
+      "stable_ms": 1032,
+      "result": "ACCEPTED",
+      "crc": "58e77a75"
+    },
+    {
+      "t": 28638,
+      "lag": 206706,
+      "seq": 5,
+      "schema": 1,
+      "ms": 28437,
+      "tare": 0,
+      "target": 500,
+      "net": 511904,
+      "stable_ms": 1021,
+      "result": "TOLERANCE",
+      "crc": "bc1700d8"
+    },
+    {
+      "t": 81959,
+      "lag": 193675,
+      "seq": 6,
+      "schema": 1,
+      "ms": 81766,
+      "tare": 0,
+      "target": 500,
+      "net": 0,
+      "stable_ms": 0,
+      "result": "OPERATOR",
+      "crc": "85c7c274"
+    },
+    {
+      "t": 85466,
+      "seq": 7,
+      "sector": 4102,
+      "exchange": 96
+    }
+  ],
+  "boots": [
+    {
+      "build": "d0179a874d50422c",
+      "schema": 1,
+      "board": "C031C6",
+      "clock": "SysTick48MHz"
+    }
+  ]
+}

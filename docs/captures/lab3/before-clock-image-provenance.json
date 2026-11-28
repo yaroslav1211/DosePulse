@@ -1,0 +1,28 @@
+{
+  "source": "S3-before-clock.vcd.gz (original full capture)",
+  "event_ns": 42619713700,
+  "reaction_ns": 42732923075,
+  "latency_ns": 113209375,
+  "ack_start_ns": 42837482400,
+  "ack": "ACK t=42832 lag=258778 seq=39 schema=1 ms=42614 tare=0 target=500 net=500000 stable_ms=1900 result=ACCEPTED crc=c109f7df",
+  "motion_image": {
+    "crop_xywh": [
+      20,
+      246,
+      1940,
+      462
+    ],
+    "sha256": "ba05ee883d4dbee06dc71d3229ec121bfd2f9ee6dab14c7e373895a20239d2a5",
+    "original_sha256": "20dbd7152bd5d878d678f04418f9fa9338d94f3af22465471a9cba7e0b99206b"
+  },
+  "uart_image": {
+    "crop_xywh": [
+      20,
+      246,
+      1940,
+      307
+    ],
+    "sha256": "6f651b7e65a4767b7912a6ea8c43230fc8c9fce6f604614aa59a7fa1e237eb82",
+    "original_sha256": "a290c52ce568b105d378da0e34a6f92ea480749f40f38d7232b9480973afd24c"
+  }
+}

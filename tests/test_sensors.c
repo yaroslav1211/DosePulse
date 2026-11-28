@@ -40,6 +40,12 @@ int main(void){
  m.accel_mg[0]=150;dp_quality_motion(&q,&m,true,1340);assert(!q.moving);m.gyro_mdps[1]=-10001;dp_quality_motion(&q,&m,true,1360);assert(q.moving);
  dp_quality_motion(&q,&m,false,1380);assert(!q.motion_valid);dp_quality_mass(&q,100,false,1390);assert(!q.mass_valid&&q.count==0);
  q=(dp_quality){0};m=(dp_motion){.accel_mg={0,0,1000}};for(unsigned i=0;i<20;i++){dp_quality_motion(&q,&m,true,i*100);dp_quality_mass(&q,(int32_t)i*10000,true,i*100);}assert(!dp_quality_stable(&q,1900));
+ q=(dp_quality){0};m=(dp_motion){.accel_mg={0,0,1000}};
+ for(unsigned i=0;i<12;i++){dp_quality_motion(&q,&m,true,i*100);dp_quality_mass(&q,(int32_t)(i%2)*10000,true,i*100);}
+ assert(!dp_quality_stable(&q,1199));
+ dp_quality_motion(&q,&m,true,1200);dp_quality_mass(&q,0,true,1200);
+ assert(dp_quality_stable(&q,1200));
+ dp_quality_motion(&q,&m,false,1201);assert(!dp_quality_stable(&q,1201));
  q=(dp_quality){0};fill(&q,10,10000);dp_quality_motion(&q,&m,true,1410);dp_quality_mass(&q,900000,true,1410);assert(q.filtered_mg==10000);dp_quality_motion(&q,&m,true,1510);dp_quality_mass(&q,900000,true,1510);assert(q.filtered_mg==900000&&!dp_quality_stable(&q,1510));
  q=(dp_quality){0};assert(dp_quality_target(&q,2048)==2048);assert(dp_quality_target(&q,4095)==2559);assert(dp_quality_target(&q,0)==1920);
  puts("PASS DosePulse sensor conversion, bus errors, HX clocks, median, stability, freshness, rollover, target filter");

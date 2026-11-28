@@ -1,0 +1,144 @@
+docker build -t stm32c0-wokwi-build:local docker
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 331B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/ubuntu:24.04
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/library/ubuntu:24.04@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55
+#4 resolve docker.io/library/ubuntu:24.04@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55 0.0s done
+#4 DONE 0.0s
+
+#5 [2/3] RUN apt-get update && apt-get install -y --no-install-recommends     make     gcc-arm-none-eabi     binutils-arm-none-eabi     libnewlib-arm-none-eabi     ca-certificates     && rm -rf /var/lib/apt/lists/*
+#5 CACHED
+
+#6 [3/3] WORKDIR /workspace
+#6 CACHED
+
+#7 exporting to image
+#7 exporting layers
+#7 exporting layers done
+#7 exporting manifest sha256:5d55519566f42c5327d27275540b040a9f9edcf287f3bfbd0d43257da1b001ff done
+#7 exporting config sha256:cd499726b99492d1070e7bd430d3a22de5ce2e608113bea2b7d193ef4fc77742 done
+#7 exporting attestation manifest sha256:f196503657f6d2718923d214e7f8b285af742e8eae5c01c3c24fdc74864fa21c 0.0s done
+#7 exporting manifest list sha256:b929d2c8e9eba0370c310606bd2178c7c107830f4be1855aa1505fb17ce01369 done
+#7 naming to docker.io/library/stm32c0-wokwi-build:local done
+#7 unpacking to docker.io/library/stm32c0-wokwi-build:local done
+#7 DONE 0.1s
+python3 tools/init_demo_media.py
+Created disposable 8MiB media/demo-sd.img
+docker run --rm -v ".:/workspace" -w /workspace \
+		--user "501:20" stm32c0-wokwi-build:local \
+		make -C firmware all
+make: Entering directory '/workspace/firmware'
+mkdir -p build		
+arm-none-eabi-gcc -c -mcpu=cortex-m0plus -mthumb   -DUSE_HAL_DRIVER -DSTM32C031xx -DDP_BUILD_ID=\"lab3\" -IPlatform -IDevices -IApp -ICore/Inc -IDrivers/STM32C0xx_HAL_Driver/Inc -IDrivers/STM32C0xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32C0xx/Include -IDrivers/CMSIS/Include -Os -Wall -Wextra -fdata-sections -ffunction-sections -g -gdwarf-2 -fstack-usage -MMD -MP -MF"build/main.d" -Wa,-a,-ad,-alms=build/main.lst Core/Src/main.c -o build/main.o
+arm-none-eabi-gcc -c -mcpu=cortex-m0plus -mthumb   -DUSE_HAL_DRIVER -DSTM32C031xx -DDP_BUILD_ID=\"lab3\" -IPlatform -IDevices -IApp -ICore/Inc -IDrivers/STM32C0xx_HAL_Driver/Inc -IDrivers/STM32C0xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32C0xx/Include -IDrivers/CMSIS/Include -Os -Wall -Wextra -fdata-sections -ffunction-sections -g -gdwarf-2 -fstack-usage -MMD -MP -MF"build/dp_run.d" -Wa,-a,-ad,-alms=build/dp_run.lst Platform/dp_run.c -o build/dp_run.o
+In file included from Drivers/CMSIS/Device/ST/STM32C0xx/Include/stm32c0xx.h:99,
+                 from Drivers/STM32C0xx_HAL_Driver/Inc/stm32c0xx_ll_system.h:40,
+                 from Drivers/STM32C0xx_HAL_Driver/Inc/stm32c0xx_hal.h:29,
+                 from Core/Inc/main.h:30,
+                 from Platform/dp_run.c:1:
+Drivers/CMSIS/Device/ST/STM32C0xx/Include/stm32c031xx.h:598:29: error: expected identifier before '(' token
+  598 | #define ADC                 (ADC1_COMMON) /* Kept for legacy purpose */
+      |                             ^
+Platform/dp_run.c:18:31: note: in expansion of macro 'ADC'
+   18 | enum task_id { LOOP, IMU, HX, ADC, ACQUIRE, COMMAND, TX, SD_INIT, SCAN, WRITE, VERIFY, EXPORT, UNLOAD, NTASK };
+      |                               ^~~
+Platform/dp_run.c:26:25: error: 'NTASK' undeclared here (not in a function)
+   26 | static task_stats tasks[NTASK] = {
+      |                         ^~~~~
+Platform/dp_run.c:29:6: error: 'ACQUIRE' undeclared here (not in a function)
+   29 |     [ACQUIRE] = {.name="dt"}, [COMMAND] = {.name="cmd"}, [TX] = {.name="tx"},
+      |      ^~~~~~~
+Platform/dp_run.c:29:32: error: 'COMMAND' undeclared here (not in a function)
+   29 |     [ACQUIRE] = {.name="dt"}, [COMMAND] = {.name="cmd"}, [TX] = {.name="tx"},
+      |                                ^~~~~~~
+Platform/dp_run.c:29:59: error: 'TX' undeclared here (not in a function); did you mean 'HX'?
+   29 |     [ACQUIRE] = {.name="dt"}, [COMMAND] = {.name="cmd"}, [TX] = {.name="tx"},
+      |                                                           ^~
+      |                                                           HX
+Platform/dp_run.c:30:6: error: 'SD_INIT' undeclared here (not in a function)
+   30 |     [SD_INIT] = {.name="sd_init"}, [SCAN] = {.name="scan"}, [WRITE] = {.name="write"},
+      |      ^~~~~~~
+Platform/dp_run.c:30:37: error: 'SCAN' undeclared here (not in a function); did you mean 'SCAN_MS'?
+   30 |     [SD_INIT] = {.name="sd_init"}, [SCAN] = {.name="scan"}, [WRITE] = {.name="write"},
+      |                                     ^~~~
+      |                                     SCAN_MS
+Platform/dp_run.c:30:62: error: 'WRITE' undeclared here (not in a function)
+   30 |     [SD_INIT] = {.name="sd_init"}, [SCAN] = {.name="scan"}, [WRITE] = {.name="write"},
+      |                                                              ^~~~~
+Platform/dp_run.c:31:6: error: 'VERIFY' undeclared here (not in a function)
+   31 |     [VERIFY] = {.name="verify"}, [EXPORT] = {.name="export"}, [UNLOAD] = {.name="unload"},
+      |      ^~~~~~
+Platform/dp_run.c:31:35: error: 'EXPORT' undeclared here (not in a function)
+   31 |     [VERIFY] = {.name="verify"}, [EXPORT] = {.name="export"}, [UNLOAD] = {.name="unload"},
+      |                                   ^~~~~~
+Platform/dp_run.c:31:64: error: 'UNLOAD' undeclared here (not in a function)
+   31 |     [VERIFY] = {.name="verify"}, [EXPORT] = {.name="export"}, [UNLOAD] = {.name="unload"},
+      |                                                                ^~~~~~
+Platform/dp_run.c: In function 'work_end':
+Platform/dp_run.c:117:35: warning: parameter 'id' set but not used [-Wunused-but-set-parameter]
+  117 | static void work_end(enum task_id id, uint32_t since) {
+      |                      ~~~~~~~~~~~~~^~
+Platform/dp_run.c: In function 'release':
+Platform/dp_run.c:121:34: warning: parameter 'id' set but not used [-Wunused-but-set-parameter]
+  121 | static bool release(enum task_id id, uint32_t now) {
+      |                     ~~~~~~~~~~~~~^~
+Platform/dp_run.c: In function 'run_adc':
+Drivers/CMSIS/Device/ST/STM32C0xx/Include/stm32c031xx.h:598:29: error: incompatible type for argument 1 of 'work_end'
+  598 | #define ADC                 (ADC1_COMMON) /* Kept for legacy purpose */
+      |                             ^~~~~~~~~~~~~
+      |                             |
+      |                             ADC_Common_TypeDef *
+Platform/dp_run.c:295:14: note: in expansion of macro 'ADC'
+  295 |     work_end(ADC, t);
+      |              ^~~
+Platform/dp_run.c:117:35: note: expected 'enum task_id' but argument is of type 'ADC_Common_TypeDef *'
+  117 | static void work_end(enum task_id id, uint32_t since) {
+      |                      ~~~~~~~~~~~~~^~
+Platform/dp_run.c: In function 'metrics':
+Platform/dp_run.c:421:53: error: expected ')' before 'PRIu64'
+  421 |     say("MET t=%" PRIu32 " us=%" PRIu32 " busy_us=%" PRIu64 " stack=%u heap=%" PRIu32
+      |        ~                                            ^~~~~~~
+      |                                                     )
+Platform/dp_run.c:12:1: note: 'PRIu64' is defined in header '<inttypes.h>'; did you forget to '#include <inttypes.h>'?
+   11 | #include <string.h>
+  +++ |+#include <inttypes.h>
+   12 | 
+Platform/dp_run.c:420:14: warning: unused variable 'elapsed' [-Wunused-variable]
+  420 |     uint32_t elapsed = clock_us() - start_us;
+      |              ^~~~~~~
+Platform/dp_run.c: In function 'dp_run_start':
+Platform/dp_run.c:586:30: warning: comparison between pointer and integer
+  586 |     for (unsigned i = IMU; i <= ADC; ++i) tasks[i].due = now;
+      |                              ^~
+Platform/dp_run.c: In function 'dp_run_poll':
+Drivers/CMSIS/Device/ST/STM32C0xx/Include/stm32c031xx.h:598:29: error: incompatible type for argument 1 of 'release'
+  598 | #define ADC                 (ADC1_COMMON) /* Kept for legacy purpose */
+      |                             ^~~~~~~~~~~~~
+      |                             |
+      |                             ADC_Common_TypeDef *
+Platform/dp_run.c:600:17: note: in expansion of macro 'ADC'
+  600 |     if (release(ADC, clock_us())) run_adc();
+      |                 ^~~
+Platform/dp_run.c:121:34: note: expected 'enum task_id' but argument is of type 'ADC_Common_TypeDef *'
+  121 | static bool release(enum task_id id, uint32_t now) {
+      |                     ~~~~~~~~~~~~~^~
+Platform/dp_run.c: At top level:
+Platform/dp_run.c:157:17: warning: 'stack_bytes' defined but not used [-Wunused-function]
+  157 | static unsigned stack_bytes(void) {
+      |                 ^~~~~~~~~~~
+Platform/dp_run.c:26:19: warning: 'tasks' defined but not used [-Wunused-variable]
+   26 | static task_stats tasks[NTASK] = {
+      |                   ^~~~~
+make: Leaving directory '/workspace/firmware'
+make: *** [Makefile:175: build/dp_run.o] Error 1
+make: *** [build] Error 2

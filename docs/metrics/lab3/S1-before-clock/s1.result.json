@@ -1,0 +1,267 @@
+{
+  "mode": "s1",
+  "input": {
+    "port": 4305,
+    "fixture": false,
+    "boot_delay_ms": 0,
+    "vcd_channels": [
+      "nucleo:PA3",
+      "nucleo:PA7",
+      "nucleo:PA6",
+      "nucleo:PA9",
+      "nucleo:PB0",
+      "nucleo:PA2",
+      "nucleo:PA4",
+      "nucleo:PA10"
+    ],
+    "sha256": {
+      "firmware.elf": "0443393fc7353cf0edb138e0a4c700a7520d5824f41470e3a5715047523ae59e",
+      "firmware.hex": "dce014770391162034d9d9926f52a1a12749d9f6674bae28a8687758c2bebaf5",
+      "firmware.map": "c1c53c5aed68317756fe164294323dc7ea6523b72599ef31433a2f59f5ee7a13",
+      "initial_card": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74"
+    }
+  },
+  "start_mcu_ms": 9477,
+  "end_mcu_ms": 129477,
+  "duration_mcu_ms": 120000,
+  "final_seq": 0,
+  "metrics": {
+    "t": {
+      "t": 129497,
+      "us": 121003423,
+      "busy_us": 40143328,
+      "stack": 752,
+      "heap": 0,
+      "rx_lost": 0,
+      "rx_error": 0,
+      "bus_error": 0,
+      "imu_edges": 0
+    },
+    "tasks": {
+      "loop": {
+        "task": "loop",
+        "n": 295424,
+        "min": 184,
+        "avg": 378372,
+        "max": 4294966554,
+        "period": 0,
+        "pmin": 214,
+        "pavg": 409,
+        "pmax": 14307,
+        "late": 0,
+        "missed": 0
+      },
+      "imu": {
+        "task": "imu",
+        "n": 6051,
+        "min": 5943,
+        "avg": 5955,
+        "max": 6005,
+        "period": 20000,
+        "pmin": 16908,
+        "pavg": 19999,
+        "pmax": 20605,
+        "late": 3312,
+        "missed": 0
+      },
+      "hx": {
+        "task": "hx",
+        "n": 1210,
+        "min": 139,
+        "avg": 147,
+        "max": 151,
+        "period": 100000,
+        "pmin": 93550,
+        "pavg": 99999,
+        "pmax": 106448,
+        "late": 6461,
+        "missed": 0
+      },
+      "adc": {
+        "task": "adc",
+        "n": 1210,
+        "min": 91,
+        "avg": 102,
+        "max": 107,
+        "period": 100000,
+        "pmin": 93500,
+        "pavg": 99999,
+        "pmax": 106504,
+        "late": 6530,
+        "missed": 0
+      },
+      "dt": {
+        "task": "dt",
+        "n": 1210,
+        "min": 877,
+        "avg": 891,
+        "max": 897,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "cmd": {
+        "task": "cmd",
+        "n": 1,
+        "min": 61,
+        "avg": 61,
+        "max": 61,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "tx": {
+        "task": "tx",
+        "n": 128,
+        "min": 7450,
+        "avg": 7995,
+        "max": 13273,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "sd_init": {
+        "task": "sd_init",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "scan": {
+        "task": "scan",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "write": {
+        "task": "write",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "verify": {
+        "task": "verify",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "export": {
+        "task": "export",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "unload": {
+        "task": "unload",
+        "n": 295425,
+        "min": 64,
+        "avg": 3053109,
+        "max": 4294966375,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      }
+    },
+    "reply_us": {
+      "n": 1,
+      "min": 6108,
+      "avg": 6108,
+      "max": 6108
+    },
+    "commit_us": {
+      "n": 0,
+      "min": 0,
+      "avg": 0,
+      "max": 0
+    },
+    "export_us": {
+      "n": 0,
+      "min": 0,
+      "avg": 0,
+      "max": 0
+    },
+    "end": {}
+  },
+  "boots": 1,
+  "first_valid_ms": {
+    "imu": 23,
+    "adc": 30,
+    "hx": 160
+  },
+  "first_valid_previous": [],
+  "output_lines": {
+    "BOOT": 1,
+    "FIRST": 3,
+    "IMU": 1,
+    "SD": 1,
+    "HEART": 130,
+    "JOURNAL": 1,
+    "ACK": 1,
+    "MET": 18
+  },
+  "status_replies": 0,
+  "last_heart": {
+    "t": 129477,
+    "us": 129477070,
+    "seq": 0,
+    "phase": 0,
+    "stable": 1,
+    "valid": 7,
+    "heap": 0
+  },
+  "observed_commits": 0,
+  "card_crc": {},
+  "sha256": {
+    "firmware.elf": "0443393fc7353cf0edb138e0a4c700a7520d5824f41470e3a5715047523ae59e",
+    "uart.raw": "0d49edd2f4cdd752438654c3069124f629b224cd048900f30491c2f6e42a537f",
+    "host.jsonl": "79047b2746379f785ff153888c44ebe7e60665dbeda1485c11592eee6d907499",
+    "card.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74"
+  },
+  "status": "verified"
+}

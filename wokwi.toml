@@ -2,8 +2,8 @@
 version = 1
 firmware = 'firmware/build/firmware.hex'
 elf = 'firmware/build/firmware.elf'
-rfc2217ServerPort = 4192
-vcdFile = 'docs/captures/lab2-latest.vcd'
+rfc2217ServerPort = 4294
+vcdFile = 'docs/captures/lab3-latest.vcd'
 
 [[sdcard]]
 part = 'sd'

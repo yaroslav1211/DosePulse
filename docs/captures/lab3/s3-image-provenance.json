@@ -1,0 +1,29 @@
+{
+  "source": "S3.vcd.gz",
+  "uart_source": "S3-UART.vcd.gz",
+  "event_ns": 42636517650,
+  "reaction_ns": 42749746225,
+  "latency_ns": 113228575,
+  "ack_start_ns": 12836584425,
+  "ack": "ACK t=12830 lag=257547 seq=33 schema=1 ms=12613 tare=0 target=500 net=500000 stable_ms=1900 result=ACCEPTED crc=e7ca7b7a",
+  "motion_image": {
+    "crop_xywh": [
+      20,
+      246,
+      1940,
+      462
+    ],
+    "sha256": "5a07c26aa10f1810f58bf63fa7ddb83dc8ec8fcbee52b0906df99ad8db4a04cd",
+    "original_sha256": "b7ce48916247be04c214a0c5af0b5253f1972ba89be5ab8ec94cca2b326bafd6"
+  },
+  "uart_image": {
+    "crop_xywh": [
+      20,
+      246,
+      1940,
+      307
+    ],
+    "sha256": "fd996fd115d19608b5e4519d7069db3de4703eb6f6e2208320e6230e2df67cd7",
+    "original_sha256": "2cca2e6f822edba17dd8eace320b990cb9c462ecaca166044f754ab52ba592b3"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "port": 4318,
+  "gdb_port": 4319,
+  "fixture": true,
+  "boot_delay_ms": 0,
+  "vcd_channels": [
+    "nucleo:PA3",
+    "nucleo:PA7",
+    "nucleo:PA6",
+    "stim:EVENT",
+    "nucleo:PB0",
+    "nucleo:PA2",
+    "nucleo:PA4",
+    "nucleo:PA10"
+  ],
+  "capture_plan": "full",
+  "sha256": {
+    "firmware.elf": "fad0f8a97d985e841f00f5a25209a22c61a51a3a7e6f38c0c88af6712044c7ad",
+    "firmware.hex": "47bd3134ba5628c1fe50d2190c456dc92613c3f58f9f56935aef31e66b8656b3",
+    "firmware.map": "858a2b32b993a19fc005cb8e237dcd6212e02a2fa4ce47f59f840b361d449921",
+    "initial_card": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+    "chip_header": "f72cbb878f7b54017b3eae0450a410905759934e00fbb508cad198951a016c57",
+    "fixture": "e470bf21b8b5da810ae1fd9f50c9b1d775049d5b5850249e7325a156d7e843d6"
+  }
+}

@@ -1,0 +1,15 @@
+[wokwi]
+version = 1
+firmware = 'firmware.hex'
+elf = 'firmware.elf'
+rfc2217ServerPort = 4297
+
+[[sdcard]]
+part = 'sd'
+image = 'card.img'
+size = '8M'
+writeback = true
+
+[[chip]]
+name = 'dose-stimulus'
+binary = 'dose-stimulus.chip.wasm'

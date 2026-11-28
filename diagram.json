@@ -190,54 +190,6 @@
       []
     ],
     [
-      "nucleo:PB8",
-      "logic:D0",
-      "green",
-      []
-    ],
-    [
-      "nucleo:PB9",
-      "logic:D1",
-      "green",
-      []
-    ],
-    [
-      "nucleo:PA8",
-      "logic:D2",
-      "green",
-      []
-    ],
-    [
-      "nucleo:PA1",
-      "logic:D3",
-      "green",
-      []
-    ],
-    [
-      "nucleo:PB0",
-      "logic:D4",
-      "green",
-      []
-    ],
-    [
-      "nucleo:PA2",
-      "logic:D5",
-      "green",
-      []
-    ],
-    [
-      "nucleo:PB3",
-      "logic:D6",
-      "green",
-      []
-    ],
-    [
-      "nucleo:PA4",
-      "logic:D7",
-      "green",
-      []
-    ],
-    [
       "nucleo:GND.1",
       "logic:GND",
       "black",
@@ -265,6 +217,54 @@
       "nucleo:3V3.1",
       "pull1:2",
       "red",
+      []
+    ],
+    [
+      "nucleo:PA3",
+      "logic:D0",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PA7",
+      "logic:D1",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PA6",
+      "logic:D2",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PA9",
+      "logic:D3",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PB0",
+      "logic:D4",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PA2",
+      "logic:D5",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PA4",
+      "logic:D6",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PA10",
+      "logic:D7",
+      "green",
       []
     ]
   ],

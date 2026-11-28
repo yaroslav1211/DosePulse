@@ -1,0 +1,71 @@
+{
+  "imu": {
+    "interval_us": {
+      "n": 9740,
+      "min": 6327.325,
+      "avg": 22225.423993840246,
+      "max": 206212.45,
+      "p99": 97897.975
+    },
+    "duration_us": {
+      "n": 9741,
+      "min": 5907.025,
+      "avg": 5926.414544194581,
+      "max": 13024.425,
+      "p99": 5981.8
+    }
+  },
+  "sd_cs": {
+    "interval_us": {
+      "n": 135,
+      "min": 1696.2,
+      "avg": 1603669.72537037,
+      "max": 48805902.175,
+      "p99": 6341335.2
+    },
+    "duration_us": {
+      "n": 135,
+      "min": 0.0,
+      "avg": 86105.26185185189,
+      "max": 93110.3,
+      "p99": 93098.575
+    }
+  },
+  "motion": {
+    "physical_events": 32,
+    "inside_sd_cs": 32,
+    "no_reaction_within_200ms": 0,
+    "lag_us": {
+      "n": 32,
+      "min": 85483.6,
+      "avg": 98703.30468750006,
+      "max": 113228.575,
+      "p99": 113228.575
+    },
+    "over_100ms": 15
+  },
+  "epoch_ns": 0,
+  "end_ns": 216495412925,
+  "rx_framing_errors": 0,
+  "tx_framing_errors": 0,
+  "rx_lines": 0,
+  "tx_lines": 0,
+  "input": {},
+  "clock_delta_abs_us": {
+    "n": 0
+  },
+  "status": {
+    "requests": 0,
+    "replies": 0,
+    "end_to_end_us": {
+      "n": 0
+    }
+  },
+  "commit": {
+    "requests": 0,
+    "replies": 0,
+    "end_to_end_us": {
+      "n": 0
+    }
+  }
+}

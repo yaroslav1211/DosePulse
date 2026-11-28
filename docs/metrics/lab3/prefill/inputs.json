@@ -1,0 +1,14 @@
+{
+  "port": 4297,
+  "fixture": true,
+  "boot_delay_ms": 0,
+  "vcd_channels": [],
+  "sha256": {
+    "firmware.elf": "e13cd4ce4ccf4ab99a9f1fa78331efad76bc10987f929b516b35d5367ecc69c2",
+    "firmware.hex": "66387cfe2ce4d7347fcbb88082e016f2ae47c9efdefdb0089cb3baf38d060bda",
+    "firmware.map": "f287b1787a6c41f3391907e2bc58c0b630ec81be959c07607150a639b2ee9ede",
+    "initial_card": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+    "chip_header": "f72cbb878f7b54017b3eae0450a410905759934e00fbb508cad198951a016c57",
+    "fixture": "e470bf21b8b5da810ae1fd9f50c9b1d775049d5b5850249e7325a156d7e843d6"
+  }
+}

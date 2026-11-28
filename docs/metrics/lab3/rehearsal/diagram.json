@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "author": "DosePulse",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-st-nucleo-c031c6",
+      "id": "nucleo",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-microsd-card",
+      "id": "sd",
+      "top": 250,
+      "left": 260,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "logic",
+      "top": -220,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "pull0",
+      "top": -150,
+      "left": 210,
+      "attrs": {
+        "value": "4700"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "pull1",
+      "top": -150,
+      "left": 240,
+      "attrs": {
+        "value": "4700"
+      }
+    },
+    {
+      "type": "chip-dose-stimulus",
+      "id": "stim",
+      "top": -100,
+      "left": -250,
+      "attrs": {
+        "bootDelayMs": "0"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "$serialMonitor:TX",
+      "nucleo:PA3",
+      "green",
+      []
+    ],
+    [
+      "$serialMonitor:RX",
+      "nucleo:PA2",
+      "green",
+      []
+    ],
+    [
+      "nucleo:3V3.1",
+      "sd:VCC",
+      "red",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "sd:GND",
+      "black",
+      []
+    ],
+    [
+      "nucleo:PB3",
+      "sd:SCK",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PB4",
+      "sd:DO",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PB5",
+      "sd:DI",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PA4",
+      "sd:CS",
+      "green",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "logic:GND",
+      "black",
+      []
+    ],
+    [
+      "nucleo:PB8",
+      "pull0:1",
+      "red",
+      []
+    ],
+    [
+      "nucleo:3V3.1",
+      "pull0:2",
+      "red",
+      []
+    ],
+    [
+      "nucleo:PB9",
+      "pull1:1",
+      "red",
+      []
+    ],
+    [
+      "nucleo:3V3.1",
+      "pull1:2",
+      "red",
+      []
+    ],
+    [
+      "nucleo:PA6",
+      "logic:D2",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PA9",
+      "logic:D3",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PB0",
+      "logic:D4",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PA4",
+      "logic:D6",
+      "green",
+      []
+    ],
+    [
+      "stim:DT",
+      "nucleo:PA1",
+      "green",
+      []
+    ],
+    [
+      "stim:SCK",
+      "nucleo:PA8",
+      "green",
+      []
+    ],
+    [
+      "stim:SCL",
+      "nucleo:PB8",
+      "green",
+      []
+    ],
+    [
+      "stim:SDA",
+      "nucleo:PB9",
+      "green",
+      []
+    ],
+    [
+      "stim:CLAMP",
+      "nucleo:PB9",
+      "green",
+      []
+    ],
+    [
+      "stim:DAC",
+      "nucleo:PA0",
+      "green",
+      []
+    ],
+    [
+      "stim:HOST",
+      "nucleo:PA3",
+      "green",
+      []
+    ],
+    [
+      "stim:SDCS",
+      "nucleo:PA4",
+      "green",
+      []
+    ],
+    [
+      "stim:GND",
+      "nucleo:GND.1",
+      "green",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

@@ -23,7 +23,7 @@
 /* USER CODE BEGIN Includes */
 
 #include <stdio.h>
-#include "dp_bench.h"
+#include "dp_run.h"
 
 /* USER CODE END Includes */
 
@@ -112,7 +112,7 @@ int main(void)
   MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
 
-  dp_bench_start();
+  dp_run_start();
 
   /* USER CODE END 2 */
 
@@ -123,7 +123,7 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
-    dp_bench_poll();
+    dp_run_poll();
   }
   /* USER CODE END 3 */
 }

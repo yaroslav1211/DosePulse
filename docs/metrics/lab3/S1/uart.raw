@@ -1,0 +1,156 @@
+BOOT DosePulse build=d0179a874d50422c schema=1 board=C031C6 clock=SysTick48MHz
+FIRST device=imu t=23
+IMU t=23 us=26492 r=0 moving=0
+FIRST device=adc t=30
+SD t=47 init=0
+HEART t=49 us=49762 seq=0 phase=0 stable=0 valid=5 heap=0
+FIRST device=hx t=160
+HEART t=1135 us=1135946 seq=0 phase=0 stable=0 valid=7 heap=0
+HEART t=2221 us=2221416 seq=0 phase=0 stable=0 valid=7 heap=0
+HEART t=3306 us=3306998 seq=0 phase=0 stable=0 valid=7 heap=0
+HEART t=4390 us=4390528 seq=0 phase=0 stable=0 valid=7 heap=0
+HEART t=5476 us=5476008 seq=0 phase=0 stable=0 valid=7 heap=0
+JOURNAL t=6365 ready=1 seq=0
+HEART t=6476 us=6476991 seq=0 phase=0 stable=0 valid=7 heap=0
+HEART t=7476 us=7476911 seq=0 phase=0 stable=0 valid=7 heap=0
+HEART t=8477 us=8477032 seq=0 phase=0 stable=1 valid=7 heap=0
+ACK zero-metrics t=8490
+HEART t=9477 us=9477256 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=10477 us=10477055 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=11477 us=11477055 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=12477 us=12477060 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=13477 us=13477104 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=14477 us=14477093 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=15477 us=15477256 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=16477 us=16477168 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=17477 us=17477243 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=18477 us=18477060 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=19477 us=19477104 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=20477 us=20477032 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=21477 us=21477092 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=22477 us=22477037 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=23477 us=23477055 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=24477 us=24477060 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=25477 us=25477039 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=26477 us=26477032 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=27477 us=27477256 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=28477 us=28477243 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=29477 us=29477030 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=30477 us=30477101 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=31477 us=31477039 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=32477 us=32477069 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=33477 us=33477039 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=34477 us=34477136 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=35477 us=35477030 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=36477 us=36477028 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=37477 us=37477265 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=38477 us=38477034 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=39477 us=39477039 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=40477 us=40477243 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=41477 us=41477030 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=42477 us=42477196 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=43477 us=43477265 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=44477 us=44477032 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=45477 us=45477201 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=46477 us=46477243 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=47477 us=47477055 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=48477 us=48477196 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=49477 us=49477243 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=50477 us=50477032 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=51477 us=51477256 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=52477 us=52477243 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=53477 us=53477172 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=54477 us=54477060 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=55477 us=55477051 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=56477 us=56477032 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=57477 us=57477039 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=58477 us=58477055 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=59477 us=59477030 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=60477 us=60477060 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=61477 us=61477039 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=62477 us=62477032 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=63477 us=63477256 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=64477 us=64477140 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=65477 us=65477149 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=66477 us=66477236 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=67477 us=67477168 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=68477 us=68477147 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=69477 us=69477256 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=70477 us=70477055 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=71477 us=71477030 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=72477 us=72477060 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=73477 us=73477114 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=74477 us=74477060 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=75477 us=75477039 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=76477 us=76477037 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=77477 us=77477136 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=78477 us=78477060 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=79477 us=79477104 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=80477 us=80477032 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=81477 us=81477256 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=82477 us=82477037 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=83477 us=83477055 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=84477 us=84477236 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=85477 us=85477265 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=86477 us=86477093 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=87477 us=87477256 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=88477 us=88477168 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=89477 us=89477030 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=90477 us=90477060 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=91477 us=91477039 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=92477 us=92477095 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=93477 us=93477256 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=94477 us=94477243 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=95477 us=95477030 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=96477 us=96477201 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=97477 us=97477168 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=98477 us=98477032 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=99477 us=99477039 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=100477 us=100477026 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=101477 us=101477265 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=102477 us=102477236 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=103477 us=103477144 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=104477 us=104477032 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=105477 us=105477256 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=106477 us=106477104 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=107477 us=107477030 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=108477 us=108477139 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=109477 us=109477039 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=110477 us=110477139 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=111477 us=111477039 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=112477 us=112477243 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=113477 us=113477030 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=114477 us=114477060 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=115477 us=115477104 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=116477 us=116477032 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=117477 us=117477256 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=118477 us=118477055 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=119477 us=119477030 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=120477 us=120477139 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=121477 us=121477039 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=122477 us=122477032 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=123477 us=123477200 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=124477 us=124477104 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=125477 us=125477030 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=126477 us=126477060 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=127477 us=127477030 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=128477 us=128477044 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=129477 us=129477092 seq=0 phase=0 stable=1 valid=7 heap=0
+MET t=129487 us=120993527 busy_us=40250316 stack=752 heap=0 rx_lost=0 rx_error=0 bus_error=0 imu_edges=0 clock_fix=18042 clock_back_us=963
+MET task=loop n=276333 min=229 avg=401 max=14306 period=0 pmin=261 pavg=437 pmax=14340 late=0 missed=0
+MET task=imu n=6050 min=5936 avg=5958 max=5983 period=20000 pmin=16913 pavg=19999 pmax=20646 late=3505 missed=0
+MET task=hx n=1210 min=143 avg=150 max=154 period=100000 pmin=93539 pavg=99999 pmax=106469 late=6485 missed=0
+MET task=adc n=1210 min=93 avg=100 max=110 period=100000 pmin=93495 pavg=100005 pmax=106504 late=6521 missed=0
+MET task=dt n=1210 min=0 avg=892 max=899 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=cmd n=2 min=52 avg=93 max=134 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=tx n=128 min=6722 avg=7995 max=16044 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=sd_init n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=scan n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=write n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=verify n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=export n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=unload n=276334 min=0 avg=77 max=109 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET reply_us n=1 min=408 avg=408 max=408
+MET commit_us n=0 min=0 avg=0 max=0
+MET export_us n=0 min=0 avg=0 max=0
+MET end

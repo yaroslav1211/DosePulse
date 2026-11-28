@@ -1,0 +1,14 @@
+digraph G {
+  graph [rankdir=TB, bgcolor="white", nodesep=0.45, ranksep=0.5];
+  node [shape=box, fontname="Helvetica", fontsize=11, margin=0.11];
+  edge [fontname="Helvetica", fontsize=10];
+  start [shape=point, label=""];
+  subgraph cluster_running {
+    label="running — SAMPLE_READY, CARD_READY, експорт, heartbeat"; serving; recording;
+  }
+  start -> serving;
+  serving -> recording [label="accept або reject: STORE_REQ"];
+  recording -> serving [label="STORE_DONE: очікуваний seq / ACK"];
+  recording -> recording [label="STORE_FAULT: ERR; очікування повтору"];
+  recording -> recording [label="інший seq: ігнорувати"];
+}

@@ -1,0 +1,17 @@
+digraph G {
+  graph [rankdir=TB, bgcolor="white", nodesep=0.45, ranksep=0.5];
+  node [shape=box, fontname="Helvetica", fontsize=11, margin=0.11];
+  edge [fontname="Helvetica", fontsize=10];
+  start [shape=point, label=""];
+  subgraph cluster_operational {
+    label="operational — ARM_CUT, EXPORT_REQ"; online; writing; verifying;
+  }
+  start -> mounting;
+  mounting -> scanning [label="SDHC готова"];
+  scanning -> mounting [label="помилка читання під час сканування"];
+  scanning -> online [label="64 сектори / CARD_READY"];
+  online -> writing [label="STORE_REQ / CMD24"];
+  writing -> verifying [label="завершено спробу запису / CMD17"];
+  verifying -> online [label="правильний CRC та вміст / STORE_DONE"];
+  verifying -> writing [label="помилка / STORE_FAULT, повтор"];
+}

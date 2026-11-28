@@ -1,0 +1,12 @@
+digraph G {
+  graph [rankdir=TB, bgcolor="white", nodesep=0.45, ranksep=0.5];
+  node [shape=box, fontname="Helvetica", fontsize=11, margin=0.11];
+  edge [fontname="Helvetica", fontsize=10];
+  irq [label="USART2 IRQ"]; weigh [label="Weigh (3)"]; portion [label="Portion (2)"]; archive [label="Archive (1)"]; card [label="microSD"];
+  irq -> portion [label="LINE_READY (FromISR)"];
+  weigh -> portion [label="SAMPLE_READY"];
+  portion -> archive [label="STORE_REQ, EXPORT_REQ, ARM_CUT"];
+  archive -> portion [label="CARD_READY, STORE_DONE, STORE_FAULT"];
+  archive -> portion [label="EXPORT_BEGIN, EXPORT_REC, EXPORT_END, EXPORT_BUSY"];
+  archive -> card [label="CMD17, CMD24"];
+}

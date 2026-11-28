@@ -38,7 +38,7 @@ test:
 	mkdir -p build-host
 	$(HOST_CC) -std=c11 -Wall -Wextra -Werror -Ifirmware/Devices -Ifirmware/App tests/test_sensors.c firmware/Devices/dp_sensors.c firmware/App/dp_quality.c -o build-host/test-sensors
 	./build-host/test-sensors
-	$(HOST_CC) -std=c11 -Wall -Wextra -Werror -Ifirmware/Devices tests/test_sd.c firmware/Devices/dp_sd.c -o build-host/test-sd
+	$(HOST_CC) -std=c11 -Wall -Wextra -Werror -Ifirmware/Devices tests/test_sd.c firmware/Devices/dp_sd.c firmware/Devices/dp_card_step.c -o build-host/test-sd
 	./build-host/test-sd
 	$(HOST_CC) -std=c11 -Wall -Wextra -Werror -Ifirmware/App tests/test_portion.c firmware/App/dp_portion.c firmware/App/dp_journal.c -o build-host/test-portion
 	./build-host/test-portion

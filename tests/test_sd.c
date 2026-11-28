@@ -1,4 +1,5 @@
 #include "dp_sd.h"
+#include "dp_card_step.h"
 #include <assert.h>
 #include <stdio.h>
 #include <string.h>
@@ -35,7 +36,38 @@ static uint8_t exchange(void *ctx,uint8_t value){
  }
  return 0xff;
 }
+static dp_result run_steps(dp_card_io *io, dp_spi *spi, uint8_t data[512], uint32_t start) {
+ for (unsigned tick=0; tick<1800; ++tick) {
+  dp_result result=dp_card_step(io,spi,data,start+tick);
+  if(result!=DP_NOT_READY)return result;
+ }
+ assert(!"cooperative SD operation exceeded its deadline");
+ return DP_TIMEOUT;
+}
+static void cooperative_transfers(void) {
+ fake_sd f={0};
+ dp_spi spi={&f,exchange,select_card,0};
+ uint8_t source[512],observed[512];
+ for(unsigned i=0;i<sizeof(source);++i)source[i]=(uint8_t)(i*71+5);
+ dp_card_io io;
+ uint32_t start=UINT32_MAX-4;
+ dp_card_init(&io,start);
+ assert(run_steps(&io,&spi,source,start)==DP_OK);
+ dp_card_transfer(&io,true,4096,start);
+ assert(run_steps(&io,&spi,source,start)==DP_OK);
+ dp_card_transfer(&io,false,4096,start);
+ assert(run_steps(&io,&spi,observed,start)==DP_OK);
+ assert(memcmp(source,observed,sizeof(source))==0);
+ for(int mode=1;mode<=8;mode++){
+  f=(fake_sd){.mode=mode};dp_card_init(&io,start);
+  assert(run_steps(&io,&spi,source,start)==(mode==1||mode==6?DP_TIMEOUT:DP_ID));
+ }
+ f=(fake_sd){.mode=14};
+ dp_card_transfer(&io,true,4096,start);
+ assert(run_steps(&io,&spi,source,start)==DP_TIMEOUT && !f.selected);
+}
 int main(void){
+ cooperative_transfers();
  fake_sd f={0};dp_spi spi={&f,exchange,select_card,delay};assert(dp_sd_start(&spi)==DP_OK);
  const unsigned expected[]={0,8,55,41,55,41,58};assert(f.count==7&&!memcmp(f.commands,expected,sizeof expected));
  uint8_t input[512],output[512];for(unsigned i=0;i<512;i++)input[i]=(uint8_t)(i*37+19);

@@ -1,12 +1,12 @@
 [wokwi]
-version = 1
-firmware = 'firmware/build/firmware.hex'
-elf = 'firmware/build/firmware.elf'
-rfc2217ServerPort = 4294
-vcdFile = 'docs/captures/lab3-latest.vcd'
+version=1
+firmware='firmware/build-pollirq/firmware.hex'
+elf='firmware/build-pollirq/firmware.elf'
+rfc2217ServerPort=4294
+vcdFile='docs/captures/lab4-latest.vcd'
 
 [[sdcard]]
-part = 'sd'
-image = 'media/demo-sd.img'
-size = '8M'
-writeback = true
+part='sd'
+image='media/demo-sd.img'
+size='8M'
+writeback=true

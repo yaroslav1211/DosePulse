@@ -1,0 +1,21 @@
+BOOT DosePulse build=dp4-pollirq100 schema=1 board=C031C6 clock=SysTick48MHz
+FIRST device=imu t=24
+IMU t=24 us=26000 r=0 moving=0
+FIRST device=adc t=30
+HEART t=33 us=33000 seq=0 phase=0 stable=0 valid=5 heap=0
+SD t=68 init=0
+OS tick=100 switches=21 tx_error=0 heap_total=256 free=248 min=232
+OS sensor_stage=5 loops=8 due=110000 period=20000
+FIRST device=hx t=117
+Q mass=101 motion=117 since=0 n=0 raw=0 valid=1/1
+TASK name=sensor priority=3 free_words=92 runtime_ms=67 state=2
+TASK name=control priority=2 free_words=180 runtime_ms=35 state=0
+TASK name=storage priority=1 free_words=118 runtime_ms=32 state=1
+TASK name=IDLE priority=0 free_words=44 runtime_ms=1 state=1
+OS end
+HEART t=1037 us=1037000 seq=6 phase=0 stable=0 valid=7 heap=0
+HEART t=2037 us=2037000 seq=13 phase=0 stable=1 valid=7 heap=0
+HEART t=3037 us=3037000 seq=19 phase=0 stable=1 valid=7 heap=0
+HEART t=4037 us=4037000 seq=26 phase=0 stable=1 valid=7 heap=0
+HEART t=5037 us=5037000 seq=32 phase=0 stable=1 valid=7 heap=0
+HEART t=6037 us=6037000 seq=32 phase=0 stable=1 valid=7 heap=0

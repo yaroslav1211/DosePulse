@@ -1,0 +1,28 @@
+{
+  "expected_build_id": "dp4-pollirq",
+  "rtos": true,
+  "port": 48505,
+  "gdb_port": 0,
+  "fixture": false,
+  "boot_delay_ms": 0,
+  "vcd_channels": [
+    "nucleo:PA3",
+    "nucleo:PA7",
+    "nucleo:PA6",
+    "nucleo:PA9",
+    "nucleo:PB0",
+    "nucleo:PA2",
+    "nucleo:PA4",
+    "nucleo:PA10"
+  ],
+  "capture_plan": "full",
+  "sha256": {
+    "firmware.elf": "2b18ce6e432f7648f1db265a25ac9dfaff96e1c6613c668841fe7fffc7e02ea7",
+    "firmware.hex": "8e211dc4f7eb6b42c62593ce62ef760d1e792935fac75476b790150e960c51bf",
+    "firmware.map": "f5fc091464bd1727b86b224d564583717d766b7802c4ef7f7f3b4167f003e2cb",
+    "initial_card": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74"
+  },
+  "os_snapshot_at_ready": true,
+  "timing_reference": "VCD+HALms",
+  "reason": "measuretaskruntimeafterinitialSDscan,notmixbootinS1runtime"
+}

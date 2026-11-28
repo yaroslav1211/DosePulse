@@ -1,0 +1,3 @@
+BOOT DosePulse OS_DIAG=7 tick=1000 heap=256 check=2
+DIAG queue produced=100 sent=4 lost=96 received=4 timeout=1
+DIAG done queue

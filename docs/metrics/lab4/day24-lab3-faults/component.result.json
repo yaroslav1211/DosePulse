@@ -1,0 +1,634 @@
+{
+  "mode": "faults",
+  "input": {
+    "expected_build_id": "d0179a874d50422c",
+    "rtos": false,
+    "port": 48505,
+    "gdb_port": 0,
+    "fixture": true,
+    "boot_delay_ms": 650,
+    "vcd_channels": [
+      "nucleo:PA3",
+      "nucleo:PA7",
+      "nucleo:PA6",
+      "stim:EVENT",
+      "nucleo:PB0",
+      "nucleo:PA2",
+      "nucleo:PA4",
+      "nucleo:PA10"
+    ],
+    "capture_plan": "full",
+    "sha256": {
+      "firmware.elf": "fad0f8a97d985e841f00f5a25209a22c61a51a3a7e6f38c0c88af6712044c7ad",
+      "firmware.hex": "47bd3134ba5628c1fe50d2190c456dc92613c3f58f9f56935aef31e66b8656b3",
+      "firmware.map": "858a2b32b993a19fc005cb8e237dcd6212e02a2fa4ce47f59f840b361d449921",
+      "initial_card": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "chip_header": "f72cbb878f7b54017b3eae0450a410905759934e00fbb508cad198951a016c57",
+      "fixture": "e470bf21b8b5da810ae1fd9f50c9b1d775049d5b5850249e7325a156d7e843d6"
+    },
+    "timing_reference": "VCD+HALms",
+    "scenario": "30fault/recovery pairs fromstable startup;SDAshort,HXdisconnect,I2CNACK,10each;doesnotwaitforjournal"
+  },
+  "start_mcu_ms": 8397,
+  "failures": [],
+  "faults": [
+    {
+      "repeat": 0,
+      "fault": "s",
+      "invalidated_upper_ms": 72,
+      "recovered_upper_ms": 751
+    },
+    {
+      "repeat": 0,
+      "fault": "h",
+      "invalidated_upper_ms": 258,
+      "recovered_upper_ms": 142
+    },
+    {
+      "repeat": 0,
+      "fault": "i",
+      "invalidated_upper_ms": 71,
+      "recovered_upper_ms": 251
+    },
+    {
+      "repeat": 1,
+      "fault": "s",
+      "invalidated_upper_ms": 9,
+      "recovered_upper_ms": 23
+    },
+    {
+      "repeat": 1,
+      "fault": "h",
+      "invalidated_upper_ms": 357,
+      "recovered_upper_ms": 143
+    },
+    {
+      "repeat": 1,
+      "fault": "i",
+      "invalidated_upper_ms": 3,
+      "recovered_upper_ms": 20
+    },
+    {
+      "repeat": 2,
+      "fault": "s",
+      "invalidated_upper_ms": 75,
+      "recovered_upper_ms": 258
+    },
+    {
+      "repeat": 2,
+      "fault": "h",
+      "invalidated_upper_ms": 330,
+      "recovered_upper_ms": 207
+    },
+    {
+      "repeat": 2,
+      "fault": "i",
+      "invalidated_upper_ms": 73,
+      "recovered_upper_ms": 267
+    },
+    {
+      "repeat": 3,
+      "fault": "s",
+      "invalidated_upper_ms": 10,
+      "recovered_upper_ms": 25
+    },
+    {
+      "repeat": 3,
+      "fault": "h",
+      "invalidated_upper_ms": 352,
+      "recovered_upper_ms": 209
+    },
+    {
+      "repeat": 3,
+      "fault": "i",
+      "invalidated_upper_ms": 73,
+      "recovered_upper_ms": 280
+    },
+    {
+      "repeat": 4,
+      "fault": "s",
+      "invalidated_upper_ms": 9,
+      "recovered_upper_ms": 24
+    },
+    {
+      "repeat": 4,
+      "fault": "h",
+      "invalidated_upper_ms": 358,
+      "recovered_upper_ms": 219
+    },
+    {
+      "repeat": 4,
+      "fault": "i",
+      "invalidated_upper_ms": 12,
+      "recovered_upper_ms": 76
+    },
+    {
+      "repeat": 5,
+      "fault": "s",
+      "invalidated_upper_ms": 75,
+      "recovered_upper_ms": 745
+    },
+    {
+      "repeat": 5,
+      "fault": "h",
+      "invalidated_upper_ms": 284,
+      "recovered_upper_ms": 206
+    },
+    {
+      "repeat": 5,
+      "fault": "i",
+      "invalidated_upper_ms": 13,
+      "recovered_upper_ms": 21
+    },
+    {
+      "repeat": 6,
+      "fault": "s",
+      "invalidated_upper_ms": 9,
+      "recovered_upper_ms": 26
+    },
+    {
+      "repeat": 6,
+      "fault": "h",
+      "invalidated_upper_ms": 334,
+      "recovered_upper_ms": 147
+    },
+    {
+      "repeat": 6,
+      "fault": "i",
+      "invalidated_upper_ms": 9,
+      "recovered_upper_ms": 24
+    },
+    {
+      "repeat": 7,
+      "fault": "s",
+      "invalidated_upper_ms": 75,
+      "recovered_upper_ms": 748
+    },
+    {
+      "repeat": 7,
+      "fault": "h",
+      "invalidated_upper_ms": 331,
+      "recovered_upper_ms": 219
+    },
+    {
+      "repeat": 7,
+      "fault": "i",
+      "invalidated_upper_ms": 73,
+      "recovered_upper_ms": 268
+    },
+    {
+      "repeat": 8,
+      "fault": "s",
+      "invalidated_upper_ms": 13,
+      "recovered_upper_ms": 77
+    },
+    {
+      "repeat": 8,
+      "fault": "h",
+      "invalidated_upper_ms": 354,
+      "recovered_upper_ms": 142
+    },
+    {
+      "repeat": 8,
+      "fault": "i",
+      "invalidated_upper_ms": 4,
+      "recovered_upper_ms": 21
+    },
+    {
+      "repeat": 9,
+      "fault": "s",
+      "invalidated_upper_ms": 75,
+      "recovered_upper_ms": 272
+    },
+    {
+      "repeat": 9,
+      "fault": "h",
+      "invalidated_upper_ms": 284,
+      "recovered_upper_ms": 207
+    },
+    {
+      "repeat": 9,
+      "fault": "i",
+      "invalidated_upper_ms": 73,
+      "recovered_upper_ms": 279
+    }
+  ],
+  "records": [],
+  "final_seq": 0,
+  "end_mcu_ms": 57402,
+  "metrics": {
+    "t": {
+      "t": 58277,
+      "us": 49867810,
+      "busy_us": 17260156,
+      "stack": 760,
+      "heap": 0,
+      "rx_lost": 0,
+      "rx_error": 0,
+      "bus_error": 20,
+      "imu_edges": 42,
+      "clock_fix": 857,
+      "clock_back_us": 984
+    },
+    "tasks": {
+      "loop": {
+        "task": "loop",
+        "n": 112310,
+        "min": 221,
+        "avg": 407,
+        "max": 22227,
+        "period": 0,
+        "pmin": 254,
+        "pavg": 443,
+        "pmax": 22268,
+        "late": 0,
+        "missed": 0
+      },
+      "imu": {
+        "task": "imu",
+        "n": 2494,
+        "min": 53,
+        "avg": 5481,
+        "max": 13127,
+        "period": 20000,
+        "pmin": 16025,
+        "pavg": 19999,
+        "pmax": 24077,
+        "late": 4104,
+        "missed": 0
+      },
+      "hx": {
+        "task": "hx",
+        "n": 499,
+        "min": 0,
+        "avg": 124,
+        "max": 164,
+        "period": 100000,
+        "pmin": 88087,
+        "pavg": 99999,
+        "pmax": 117680,
+        "late": 18035,
+        "missed": 0
+      },
+      "adc": {
+        "task": "adc",
+        "n": 499,
+        "min": 0,
+        "avg": 103,
+        "max": 156,
+        "period": 100000,
+        "pmin": 81810,
+        "pavg": 100012,
+        "pmax": 118211,
+        "late": 18243,
+        "missed": 0
+      },
+      "dt": {
+        "task": "dt",
+        "n": 454,
+        "min": 0,
+        "avg": 890,
+        "max": 937,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "cmd": {
+        "task": "cmd",
+        "n": 809,
+        "min": 44,
+        "avg": 2146,
+        "max": 3798,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "tx": {
+        "task": "tx",
+        "n": 574,
+        "min": 2194,
+        "avg": 3863,
+        "max": 15816,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "sd_init": {
+        "task": "sd_init",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "scan": {
+        "task": "scan",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "write": {
+        "task": "write",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "verify": {
+        "task": "verify",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "export": {
+        "task": "export",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "unload": {
+        "task": "unload",
+        "n": 112311,
+        "min": 0,
+        "avg": 74,
+        "max": 114,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      }
+    },
+    "reply_us": {
+      "n": 478,
+      "min": 97,
+      "avg": 1519,
+      "max": 17631
+    },
+    "commit_us": {
+      "n": 0,
+      "min": 0,
+      "avg": 0,
+      "max": 0
+    },
+    "export_us": {
+      "n": 0,
+      "min": 0,
+      "avg": 0,
+      "max": 0
+    },
+    "end": {}
+  },
+  "boots": 1,
+  "first_valid_ms": {
+    "adc": 15,
+    "hx": 771,
+    "imu": 878
+  },
+  "first_valid_previous": [],
+  "os_snapshots": [],
+  "observed_commits": 0,
+  "status_replies": 417,
+  "last_heart": {
+    "t": 57402,
+    "us": 57402103,
+    "seq": 0,
+    "phase": 0,
+    "stable": 0,
+    "valid": 7,
+    "heap": 0
+  },
+  "fault_results": [
+    {
+      "repeat": 0,
+      "fault": "s",
+      "invalidated_upper_ms": 72,
+      "recovered_upper_ms": 751
+    },
+    {
+      "repeat": 0,
+      "fault": "h",
+      "invalidated_upper_ms": 258,
+      "recovered_upper_ms": 142
+    },
+    {
+      "repeat": 0,
+      "fault": "i",
+      "invalidated_upper_ms": 71,
+      "recovered_upper_ms": 251
+    },
+    {
+      "repeat": 1,
+      "fault": "s",
+      "invalidated_upper_ms": 9,
+      "recovered_upper_ms": 23
+    },
+    {
+      "repeat": 1,
+      "fault": "h",
+      "invalidated_upper_ms": 357,
+      "recovered_upper_ms": 143
+    },
+    {
+      "repeat": 1,
+      "fault": "i",
+      "invalidated_upper_ms": 3,
+      "recovered_upper_ms": 20
+    },
+    {
+      "repeat": 2,
+      "fault": "s",
+      "invalidated_upper_ms": 75,
+      "recovered_upper_ms": 258
+    },
+    {
+      "repeat": 2,
+      "fault": "h",
+      "invalidated_upper_ms": 330,
+      "recovered_upper_ms": 207
+    },
+    {
+      "repeat": 2,
+      "fault": "i",
+      "invalidated_upper_ms": 73,
+      "recovered_upper_ms": 267
+    },
+    {
+      "repeat": 3,
+      "fault": "s",
+      "invalidated_upper_ms": 10,
+      "recovered_upper_ms": 25
+    },
+    {
+      "repeat": 3,
+      "fault": "h",
+      "invalidated_upper_ms": 352,
+      "recovered_upper_ms": 209
+    },
+    {
+      "repeat": 3,
+      "fault": "i",
+      "invalidated_upper_ms": 73,
+      "recovered_upper_ms": 280
+    },
+    {
+      "repeat": 4,
+      "fault": "s",
+      "invalidated_upper_ms": 9,
+      "recovered_upper_ms": 24
+    },
+    {
+      "repeat": 4,
+      "fault": "h",
+      "invalidated_upper_ms": 358,
+      "recovered_upper_ms": 219
+    },
+    {
+      "repeat": 4,
+      "fault": "i",
+      "invalidated_upper_ms": 12,
+      "recovered_upper_ms": 76
+    },
+    {
+      "repeat": 5,
+      "fault": "s",
+      "invalidated_upper_ms": 75,
+      "recovered_upper_ms": 745
+    },
+    {
+      "repeat": 5,
+      "fault": "h",
+      "invalidated_upper_ms": 284,
+      "recovered_upper_ms": 206
+    },
+    {
+      "repeat": 5,
+      "fault": "i",
+      "invalidated_upper_ms": 13,
+      "recovered_upper_ms": 21
+    },
+    {
+      "repeat": 6,
+      "fault": "s",
+      "invalidated_upper_ms": 9,
+      "recovered_upper_ms": 26
+    },
+    {
+      "repeat": 6,
+      "fault": "h",
+      "invalidated_upper_ms": 334,
+      "recovered_upper_ms": 147
+    },
+    {
+      "repeat": 6,
+      "fault": "i",
+      "invalidated_upper_ms": 9,
+      "recovered_upper_ms": 24
+    },
+    {
+      "repeat": 7,
+      "fault": "s",
+      "invalidated_upper_ms": 75,
+      "recovered_upper_ms": 748
+    },
+    {
+      "repeat": 7,
+      "fault": "h",
+      "invalidated_upper_ms": 331,
+      "recovered_upper_ms": 219
+    },
+    {
+      "repeat": 7,
+      "fault": "i",
+      "invalidated_upper_ms": 73,
+      "recovered_upper_ms": 268
+    },
+    {
+      "repeat": 8,
+      "fault": "s",
+      "invalidated_upper_ms": 13,
+      "recovered_upper_ms": 77
+    },
+    {
+      "repeat": 8,
+      "fault": "h",
+      "invalidated_upper_ms": 354,
+      "recovered_upper_ms": 142
+    },
+    {
+      "repeat": 8,
+      "fault": "i",
+      "invalidated_upper_ms": 4,
+      "recovered_upper_ms": 21
+    },
+    {
+      "repeat": 9,
+      "fault": "s",
+      "invalidated_upper_ms": 75,
+      "recovered_upper_ms": 272
+    },
+    {
+      "repeat": 9,
+      "fault": "h",
+      "invalidated_upper_ms": 284,
+      "recovered_upper_ms": 207
+    },
+    {
+      "repeat": 9,
+      "fault": "i",
+      "invalidated_upper_ms": 73,
+      "recovered_upper_ms": 279
+    }
+  ],
+  "card_crc": {},
+  "sha256": {
+    "uart.raw": "87bf83c780c55f5562f9a74d4bba0941c74f69645e41aa5853ee9a6ffd6fbec0",
+    "host.jsonl": "ac88c348f523792a4329d0455c8f1bf9682ca46e36797272ffb948e6098b2f46",
+    "card.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+    "firmware.elf": "fad0f8a97d985e841f00f5a25209a22c61a51a3a7e6f38c0c88af6712044c7ad",
+    "capture.vcd": "b2e0d8c2f308160769b08511eb4cbef73c843a3fee4fed8b7b35f390f5329b6b"
+  },
+  "status": "verified"
+}

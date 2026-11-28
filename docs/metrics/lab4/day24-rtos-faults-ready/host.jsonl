@@ -1,0 +1,15 @@
+{"send": "tasks", "known_mcu_ms": 17, "host_s": 0.8005227079993347}
+{"send": "zero-metrics", "known_mcu_ms": 2017, "host_s": 2.7698756249992584}
+{"send": "@s1", "known_mcu_ms": 2017, "host_s": 2.7853401659995143}
+{"send": "status", "known_mcu_ms": 2017, "host_s": 2.794318332998955}
+{"send": "@s0", "known_mcu_ms": 2017, "host_s": 2.803019499999209}
+{"send": "status", "known_mcu_ms": 2017, "host_s": 2.8110076249977283}
+{"fault_result": {"repeat": 0, "fault": "s", "invalidated_upper_ms": 9, "recovered_upper_ms": 25}}
+{"send": "status", "known_mcu_ms": 2017, "host_s": 2.84435483299967}
+{"send": "status", "known_mcu_ms": 2017, "host_s": 3.0570349160007027}
+{"send": "status", "known_mcu_ms": 2017, "host_s": 3.2768269999978656}
+{"send": "status", "known_mcu_ms": 2017, "host_s": 3.4938649579999037}
+{"send": "status", "known_mcu_ms": 2017, "host_s": 3.708540625000751}
+{"send": "status", "known_mcu_ms": 3017, "host_s": 3.9332847080004285}
+{"send": "status", "known_mcu_ms": 3017, "host_s": 4.150916957998561}
+{"send": "@h1", "known_mcu_ms": 3017, "host_s": 4.168647708000208}

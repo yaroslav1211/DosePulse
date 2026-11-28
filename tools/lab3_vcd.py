@@ -125,26 +125,60 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("vcd", type=Path)
     p.add_argument("--event", action="store_true")
+    p.add_argument("--inputs", type=Path, help="actual capture channel mapping from this run")
+    p.add_argument("--window-ms", type=int, help="fixed common MCU/VCD interval after zero-metrics ACK")
     p.add_argument("--out", type=Path, required=True)
     args = p.parse_args()
     waves, stop = parse(args.vcd)
+    raw_waves = waves
+    mapped = {}
+    if args.inputs:
+        config = json.loads(args.inputs.read_text())
+        mapped = {pin: raw_waves.get(f'D{i}', [])
+                  for i, pin in enumerate(config['vcd_channels']) if pin}
+        canonical = {'D0':'nucleo:PA3', 'D1':'nucleo:PA7', 'D2':'nucleo:PA6',
+                     'D3':'stim:EVENT' if args.event else 'nucleo:PA9',
+                     'D4':'nucleo:PB0', 'D5':'nucleo:PA2', 'D6':'nucleo:PA4',
+                     'D7':'nucleo:PA10'}
+        waves = {channel:mapped[pin] for channel,pin in canonical.items() if pin in mapped}
     rx, rx_bad = uart(waves.get("D0", []))
     tx, tx_bad = uart(waves.get("D5", []))
     epoch = next((f.end for f in tx if f.text.startswith("ACK zero-metrics")), 0)
     end = next((f.start for f in tx if f.text.startswith("MET t=") and f.start > epoch), stop)
+    if args.window_ms:
+        end = min(end, epoch + args.window_ms*1_000_000)
     relevant = [f for f in rx if epoch < f.end < end]
     result = summarize(waves, epoch, end, args.event)
+    last_imu = next((t for t,bit in reversed(waves.get('D2', [])) if bit == 1), None)
+    if last_imu is not None:
+        silence = max(0, stop-last_imu)
+        result['imu_capture_tail'] = {'last_start_ns':last_imu, 'capture_end_ns':stop,
+                                      'silence_us':silence/1000,
+                                      'unobserved_20ms_releases_lower_bound':max(0, int(silence//20_000_000)-1)}
     result.update(epoch_ns=epoch, end_ns=end, rx_framing_errors=rx_bad, tx_framing_errors=tx_bad,
                   rx_lines=len(rx), tx_lines=len(tx), input=dict(Counter(f.text.split()[0] for f in relevant if f.text.split())))
-    heart = [(f.start, int(m[1])) for f in tx if (m := re.match(r"HEART t=(\d+)", f.text))]
+    if 'nucleo:PB2' in mapped:
+        tick = [(t, bit) for t, bit in mapped['nucleo:PB2'] if epoch <= t <= end]
+        durations = [b-a for (a,x),(b,y) in zip(tick,tick[1:]) if x == 1 and y == 0]
+        result['kernel_tick_gpio_us'] = stats_us(durations)
+        result['kernel_tick_gpio_fraction_pct'] = 100*sum(durations)/(end-epoch) if end > epoch else None
+        result['kernel_tick_scope'] = 'xPortSysTickHandler GPIO interval; excludes HAL, exception entry/exit and GPIO instrumentation'
+    if 'nucleo:PB1' in mapped:
+        result['switch_marker_edges'] = sum(epoch < t < end for t,bit in mapped['nucleo:PB1'])
+    heart = [(f.start, int(m[1])) for f in tx if epoch <= f.start <= end and (m := re.match(r"HEART t=(\d+)", f.text))]
     comparable = [((b-a)/1000 - (z-y)*1000) for (a,y),(b,z) in zip(heart,heart[1:]) if z > y]
     result["clock_delta_abs_us"] = stats_us(abs(x)*1000 for x in comparable)
-    for name, inp, out in (("status", r"status$", "S "), ("commit", r"(?:accept|reject)$", "ACK t=")):
+    for name, inp, out in (("status", r"status$", "S "), ("commit", r"(?:accept|reject)$", "ACK t="),
+                           ('tare', r'tare$', 'ACK tare'), ('portion', r'portion$', 'ACK portion')):
         sent = [f for f in relevant if re.fullmatch(inp, f.text)]
         received = [f for f in tx if epoch < f.start < end and f.text.startswith(out)]
         comparable = len(sent) == len(received) and all(a.end < b.end for a,b in zip(sent, received))
         result[name] = {"requests": len(sent), "replies": len(received),
                         "end_to_end_us": stats_us(b.end-a.end for a,b in zip(sent,received)) if comparable else None}
+        tail = [frame for frame in sent if frame.end > max((x.end for x in received), default=epoch)]
+        result[name]['unanswered_tail_requests'] = len(tail)
+        if tail:
+            result[name]['oldest_tail_wait_at_capture_end_us'] = max(0, stop-tail[0].end)/1000
     args.out.write_text(json.dumps(result, indent=2) + "\n")
     for name, data in [("rx", rx), ("tx", tx)]:
         path = args.out.with_suffix(f".{name}.tsv")

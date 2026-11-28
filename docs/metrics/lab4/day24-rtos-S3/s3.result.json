@@ -1,0 +1,43 @@
+{
+  "mode": "s3",
+  "input": {
+    "expected_build_id": "dp4-pollirq",
+    "rtos": true,
+    "port": 48505,
+    "gdb_port": 0,
+    "fixture": true,
+    "boot_delay_ms": 0,
+    "vcd_channels": [
+      "nucleo:PA3",
+      "nucleo:PB1",
+      "nucleo:PA6",
+      "stim:EVENT",
+      "nucleo:PB2",
+      "nucleo:PA2",
+      "nucleo:PA4",
+      "nucleo:PA10"
+    ],
+    "capture_plan": "full",
+    "sha256": {
+      "firmware.elf": "2b18ce6e432f7648f1db265a25ac9dfaff96e1c6613c668841fe7fffc7e02ea7",
+      "firmware.hex": "8e211dc4f7eb6b42c62593ce62ef760d1e792935fac75476b790150e960c51bf",
+      "firmware.map": "f5fc091464bd1727b86b224d564583717d766b7802c4ef7f7f3b4167f003e2cb",
+      "initial_card": "e007c3ac942391725349f6a827af6a866a8c85088ebb2d4f6ee7d17be4173bad",
+      "chip_header": "f72cbb878f7b54017b3eae0450a410905759934e00fbb508cad198951a016c57",
+      "fixture": "e470bf21b8b5da810ae1fd9f50c9b1d775049d5b5850249e7325a156d7e843d6"
+    },
+    "trace_scope": "single analyzer:RX,switch,IMU,EVENT,kernelTick,TX,SDCS,motionReaction;UART-vcd separate run retainsCMD/ADCmarkers"
+  },
+  "last_heart": {
+    "t": 14035,
+    "us": 14035000,
+    "seq": 32,
+    "phase": 5,
+    "stable": 1,
+    "valid": 7,
+    "heap": 0
+  },
+  "observed_commits": 0,
+  "status": "failed",
+  "error": "TimeoutError: no matching UART record at MCU t=14035 ms"
+}

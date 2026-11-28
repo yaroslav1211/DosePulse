@@ -1,0 +1,81 @@
+BOOT DosePulse build=d0179a874d50422c schema=1 board=C031C6 clock=SysTick48MHz
+FIRST device=imu t=23
+IMU t=23 us=26492 r=0 moving=0
+FIRST device=adc t=30
+SD t=47 init=0
+HEART t=49 us=49759 seq=0 phase=0 stable=0 valid=5 heap=0
+FIRST device=hx t=162
+S 165 0 0 500 0 7 0
+S 266 0 0 500 0 7 0
+S 368 0 0 500 0 7 0
+S 469 0 0 500 0 7 0
+S 571 0 0 500 0 7 0
+S 672 0 0 500 0 7 0
+S 773 0 0 500 0 7 0
+S 875 0 0 500 0 7 0
+S 976 0 0 500 0 7 0
+HEART t=1070 us=1070307 seq=0 phase=0 stable=0 valid=7 heap=0
+S 1085 0 0 500 0 7 0
+S 1187 0 0 500 0 7 0
+S 1288 0 0 500 0 7 0
+S 1390 0 0 500 0 7 0
+S 1491 0 0 500 0 7 0
+S 1593 0 0 500 0 7 0
+S 1694 0 0 500 0 7 0
+S 1796 0 0 500 0 7 0
+S 1897 0 0 500 0 7 0
+S 1999 0 0 500 0 7 0
+HEART t=2092 us=2092985 seq=0 phase=0 stable=0 valid=7 heap=0
+S 2108 0 0 500 0 7 0
+S 2209 0 0 500 0 7 0
+S 2311 0 0 500 0 7 0
+S 2412 0 0 500 0 7 0
+S 2514 0 0 500 0 7 0
+S 2615 0 0 500 0 7 0
+S 2717 0 0 500 0 7 0
+S 2818 0 0 500 0 7 0
+S 2920 0 0 500 0 7 0
+S 3022 0 0 500 0 7 0
+HEART t=3115 us=3115779 seq=0 phase=0 stable=0 valid=7 heap=0
+S 3131 0 0 500 0 7 0
+ERR overflow t=3235
+HEART t=4204 us=4204147 seq=0 phase=0 stable=0 valid=7 heap=0
+HEART t=5283 us=5283963 seq=0 phase=0 stable=0 valid=7 heap=0
+ERR length t=5299
+MET t=5593 us=5592747 busy_us=5571308 stack=728 heap=0 rx_lost=445 rx_error=0 bus_error=0 imu_edges=0 clock_fix=3 clock_back_us=958
+MET task=loop n=56 min=46109 avg=99538 max=109023 period=0 pmin=46148 pavg=99576 pmax=109061 late=0 missed=0
+MET task=imu n=57 min=4955 avg=6042 max=13062 period=20000 pmin=46155 pavg=99576 pmax=109069 late=19976 missed=222
+MET task=hx n=55 min=34 avg=96 max=130 period=100000 pmin=96708 pavg=103012 pmax=194653 late=99914 missed=1
+MET task=adc n=55 min=99 avg=104 max=108 period=100000 pmin=96628 pavg=103011 pmax=194664 late=98582 missed=1
+MET task=dt n=43 min=882 avg=891 max=897 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=cmd n=31 min=2330 avg=3449 max=3535 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=tx n=51 min=1891 avg=4977 max=15198 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=sd_init n=1 min=14342 avg=14342 max=14342 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=scan n=55 min=90000 avg=90427 max=93350 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=write n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=verify n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=export n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=unload n=57 min=68 avg=74 max=79 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET reply_us n=32 min=1910 avg=1451518 max=3021637
+MET commit_us n=0 min=0 avg=0 max=0
+MET export_us n=0 min=0 avg=0 max=0
+MET end
+S 5873 0 0 500 0 7 0
+MET t=5975 us=5974185 busy_us=5951480 stack=740 heap=0 rx_lost=445 rx_error=0 bus_error=0 imu_edges=0 clock_fix=3 clock_back_us=958
+MET task=loop n=58 min=46109 avg=102663 max=278737 period=0 pmin=46148 pavg=102701 pmax=278777 late=0 missed=0
+MET task=imu n=59 min=4955 avg=6039 max=13062 period=20000 pmin=46155 pavg=102717 pmax=279700 late=19976 missed=239
+MET task=hx n=57 min=34 avg=97 max=130 period=100000 pmin=96708 pavg=106142 pmax=279719 late=99914 missed=3
+MET task=adc n=57 min=99 avg=104 max=108 period=100000 pmin=96628 pavg=106144 pmax=279812 late=98582 missed=3
+MET task=dt n=45 min=882 avg=891 max=897 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=cmd n=33 min=2330 avg=8855 max=181760 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=tx n=70 min=908 avg=6233 max=15211 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=sd_init n=1 min=14342 avg=14342 max=14342 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=scan n=57 min=90000 avg=90426 max=93350 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=write n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=verify n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=export n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=unload n=59 min=68 avg=74 max=79 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET reply_us n=34 min=1910 avg=1371624 max=3021637
+MET commit_us n=0 min=0 avg=0 max=0
+MET export_us n=0 min=0 avg=0 max=0
+MET end

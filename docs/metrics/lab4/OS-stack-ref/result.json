@@ -1,0 +1,15 @@
+{
+  "status": "executed",
+  "name": "stack-ref",
+  "elf_sha256": "c357cc3faf4dccd518c93f1c8c406e3b8aa10096a182b9d32bfa3cf77661c943",
+  "lines": [
+    "BOOT DosePulse OS_DIAG=3 tick=1000 heap=256 check=2",
+    "DIAG stack_done free_words=111"
+  ],
+  "host_started_unix": 1794758780.367197,
+  "terminal_line": "DIAG stack_done free_words=111",
+  "uart_sha256": "7f06286a8d922f6a833e3546269427cd986bcf3487fd51bce30e961d6266611b",
+  "isr_inputs": 0,
+  "host_finished_unix": 1794758780.675422,
+  "validated": true
+}

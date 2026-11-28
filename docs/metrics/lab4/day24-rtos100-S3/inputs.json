@@ -1,0 +1,30 @@
+{
+  "expected_build_id": "dp4-pollirq100",
+  "rtos": true,
+  "port": 48505,
+  "gdb_port": 0,
+  "fixture": true,
+  "boot_delay_ms": 0,
+  "vcd_channels": [
+    "nucleo:PA3",
+    "nucleo:PB1",
+    "nucleo:PA6",
+    "stim:EVENT",
+    "nucleo:PB2",
+    "nucleo:PA2",
+    "nucleo:PA4",
+    "nucleo:PA10"
+  ],
+  "capture_plan": "full",
+  "sha256": {
+    "firmware.elf": "60e92d783279c8e7238c6a70933cf5636eef32db7ef0337d8dae0a5de9128bb0",
+    "firmware.hex": "c7c569de448b55ecc545984bae9747a6f818f0ed27fad6a38b1a0ed787208d94",
+    "firmware.map": "b712adc3c69026efa4528f2861c787f15f3b1e883c485aa8b3e4eb11052e9a41",
+    "initial_card": "e007c3ac942391725349f6a827af6a866a8c85088ebb2d4f6ee7d17be4173bad",
+    "chip_header": "f72cbb878f7b54017b3eae0450a410905759934e00fbb508cad198951a016c57",
+    "fixture": "e470bf21b8b5da810ae1fd9f50c9b1d775049d5b5850249e7325a156d7e843d6"
+  },
+  "trace_scope": "same singleanalyzer mapping as1000HzS3",
+  "timing_reference": "VCD+HALms",
+  "capture_buffer_size": 10000000
+}

@@ -1,0 +1,16 @@
+{
+  "status": "executed",
+  "name": "queue",
+  "elf_sha256": "f58ccc388781fbb10a07ac40f4164f72b468a589645451ad2d02aae87cbdb89a",
+  "lines": [
+    "BOOT DosePulse OS_DIAG=7 tick=1000 heap=256 check=2",
+    "DIAG queue produced=100 sent=4 lost=96 received=4 timeout=1",
+    "DIAG done queue"
+  ],
+  "host_started_unix": 1795535091.9033868,
+  "terminal_line": "DIAG done queue",
+  "uart_sha256": "ece37bcf0665fc8eadc1bd54b1352b239918343873ec8a0f22c69774ededea05",
+  "isr_inputs": 0,
+  "host_finished_unix": 1795535092.111047,
+  "validated": true
+}

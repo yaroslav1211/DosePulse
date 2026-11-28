@@ -1,5 +1,11 @@
 IMAGE ?= stm32c0-wokwi-build:local
-DP_BUILD_ID ?= lab3
+DP_BUILD_ID ?= lab4
+DP_RTOS ?= 1
+DP_TICK_HZ ?= 1000
+DP_HEAP_SIZE ?= 256
+DP_STACK_CHECK ?= 2
+DP_DIAG ?= 0
+BUILD_DIR ?= build
 
 .PHONY: image build clean
 
@@ -9,7 +15,7 @@ image:
 build: image demo-media
 	docker run --rm -v "$(CURDIR):/workspace" -w /workspace \
 		--user "$(shell id -u):$(shell id -g)" $(IMAGE) \
-		make -C firmware all DP_BUILD_ID="$(DP_BUILD_ID)"
+		make -C firmware all DP_BUILD_ID="$(DP_BUILD_ID)" DP_RTOS=$(DP_RTOS) DP_DIAG=$(DP_DIAG) DP_TICK_HZ=$(DP_TICK_HZ) DP_HEAP_SIZE=$(DP_HEAP_SIZE) DP_STACK_CHECK=$(DP_STACK_CHECK) BUILD_DIR=$(BUILD_DIR)
 
 clean:
 	$(MAKE) -C firmware clean
@@ -36,6 +42,8 @@ test:
 	./build-host/test-sd
 	$(HOST_CC) -std=c11 -Wall -Wextra -Werror -Ifirmware/App tests/test_portion.c firmware/App/dp_portion.c firmware/App/dp_journal.c -o build-host/test-portion
 	./build-host/test-portion
+	$(HOST_CC) -std=c11 -Wall -Wextra -Werror -Ifirmware/App tests/test_powercut.c firmware/App/dp_journal.c -o build-host/test-powercut
+	./build-host/test-powercut
 
 .PHONY: coverage
 coverage:

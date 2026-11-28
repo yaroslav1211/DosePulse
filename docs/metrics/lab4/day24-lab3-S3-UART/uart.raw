@@ -1,0 +1,683 @@
+BOOT DosePulse build=d0179a874d50422c schema=1 board=C031C6 clock=SysTick48MHz
+FIRST device=imu t=23
+IMU t=23 us=26492 r=0 moving=0
+FIRST device=adc t=30
+SD t=47 init=0
+HEART t=49 us=49759 seq=0 phase=0 stable=0 valid=5 heap=0
+FIRST device=hx t=161
+HEART t=1141 us=1141057 seq=11 phase=0 stable=0 valid=7 heap=0
+HEART t=2230 us=2230459 seq=22 phase=0 stable=0 valid=7 heap=0
+HEART t=3319 us=3319106 seq=32 phase=0 stable=0 valid=7 heap=0
+HEART t=4398 us=4398411 seq=32 phase=0 stable=0 valid=7 heap=0
+HEART t=5478 us=5478586 seq=32 phase=0 stable=0 valid=7 heap=0
+JOURNAL t=6363 ready=1 seq=32
+HEART t=6478 us=6478243 seq=32 phase=5 stable=0 valid=7 heap=0
+HEART t=7478 us=7478088 seq=32 phase=1 stable=0 valid=7 heap=0
+HEART t=8478 us=8478232 seq=32 phase=1 stable=1 valid=7 heap=0
+ACK zero-metrics t=8490
+HEART t=9478 us=9478276 seq=32 phase=1 stable=1 valid=7 heap=0
+ACK tare t=9489 lag=466 tare=0 target=500
+S 9501 1 0 500 500 55 32
+ACK portion t=9505 lag=8086 tare=0 target=500
+ERR command t=9519
+S 9523 3 0 500 500 55 32
+S 9617 3 0 500 500 55 32
+S 9723 3 0 500 500 55 32
+S 9817 2 500000 500 500 39 32
+S 9923 2 500000 500 500 39 32
+S 10017 2 500000 500 500 39 32
+S 10117 2 500000 500 500 39 32
+S 10222 2 500000 500 500 39 32
+S 10317 2 500000 500 500 39 32
+S 10417 2 500000 500 500 39 32
+HEART t=10478 us=10478129 seq=32 phase=2 stable=0 valid=7 heap=0
+BEGIN export t=10489 n=32
+REC t=10493 lag=0 seq=1 schema=1 ms=12523 tare=0 target=500 net=500000 stable_ms=1907 result=ACCEPTED crc=ae7119d1
+S 10514 2 500000 500 500 39 32
+REC t=10519 lag=0 seq=2 schema=1 ms=17477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=da7ce010
+REC t=10540 lag=0 seq=3 schema=1 ms=22479 tare=0 target=500 net=500000 stable_ms=1863 result=ACCEPTED crc=7da0100d
+REC t=10561 lag=0 seq=4 schema=1 ms=27477 tare=0 target=500 net=500000 stable_ms=1761 result=ACCEPTED crc=2c571dda
+REC t=10582 lag=0 seq=5 schema=1 ms=32477 tare=0 target=500 net=500000 stable_ms=1867 result=ACCEPTED crc=5584cb85
+REC t=10603 lag=0 seq=6 schema=1 ms=37477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f0012a25
+S 10624 2 500000 500 500 39 32
+REC t=10629 lag=0 seq=7 schema=1 ms=42477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f8f61fc9
+REC t=10650 lag=0 seq=8 schema=1 ms=48637 tare=0 target=500 net=500000 stable_ms=2721 result=ACCEPTED crc=b003dc96
+REC t=10671 lag=0 seq=9 schema=1 ms=54499 tare=0 target=500 net=500000 stable_ms=1683 result=ACCEPTED crc=2eef975c
+REC t=10692 lag=0 seq=10 schema=1 ms=59489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=df471917
+REC t=10713 lag=0 seq=11 schema=1 ms=64508 tare=0 target=500 net=500000 stable_ms=1798 result=ACCEPTED crc=85ca1b2c
+S 10735 2 500000 500 500 39 32
+REC t=10739 lag=0 seq=12 schema=1 ms=69542 tare=0 target=500 net=500000 stable_ms=1926 result=ACCEPTED crc=3f45f308
+REC t=10760 lag=0 seq=13 schema=1 ms=74599 tare=0 target=500 net=500000 stable_ms=1983 result=ACCEPTED crc=ce609c0b
+REC t=10782 lag=0 seq=14 schema=1 ms=79477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=7865a8f9
+REC t=10803 lag=0 seq=15 schema=1 ms=84559 tare=0 target=500 net=500000 stable_ms=1843 result=ACCEPTED crc=823cd8df
+S 10824 2 500000 500 500 39 32
+REC t=10829 lag=0 seq=16 schema=1 ms=89657 tare=0 target=500 net=500000 stable_ms=1841 result=ACCEPTED crc=058094a5
+REC t=10849 lag=0 seq=17 schema=1 ms=95546 tare=0 target=500 net=500000 stable_ms=1730 result=ACCEPTED crc=326e820e
+REC t=10870 lag=0 seq=18 schema=1 ms=100522 tare=0 target=500 net=500000 stable_ms=1906 result=ACCEPTED crc=28030ddb
+REC t=10892 lag=0 seq=19 schema=1 ms=105939 tare=0 target=500 net=500000 stable_ms=2223 result=ACCEPTED crc=6cf24ef9
+REC t=10914 lag=0 seq=20 schema=1 ms=112525 tare=0 target=500 net=500000 stable_ms=1709 result=ACCEPTED crc=6a2ab13b
+S 10935 2 500000 500 500 39 32
+REC t=10939 lag=0 seq=21 schema=1 ms=117477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=043cc05a
+REC t=10960 lag=0 seq=22 schema=1 ms=122477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=5022c904
+REC t=10981 lag=0 seq=23 schema=1 ms=127864 tare=0 target=500 net=500000 stable_ms=2254 result=ACCEPTED crc=3ae04735
+REC t=11003 lag=0 seq=24 schema=1 ms=132546 tare=0 target=500 net=500000 stable_ms=1830 result=ACCEPTED crc=9239d63d
+S 11025 2 500000 500 500 39 32
+REC t=11030 lag=0 seq=25 schema=1 ms=137722 tare=0 target=500 net=500000 stable_ms=2012 result=ACCEPTED crc=6ead4328
+REC t=11051 lag=0 seq=26 schema=1 ms=144509 tare=0 target=500 net=500000 stable_ms=1893 result=ACCEPTED crc=cdd3eb84
+REC t=11072 lag=0 seq=27 schema=1 ms=149498 tare=0 target=500 net=500000 stable_ms=1782 result=ACCEPTED crc=b3ec6bfe
+REC t=11093 lag=0 seq=28 schema=1 ms=154485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=ada0e445
+S 11115 2 500000 500 500 39 32
+REC t=11120 lag=0 seq=29 schema=1 ms=159485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=d1e3d758
+REC t=11141 lag=0 seq=30 schema=1 ms=164497 tare=0 target=500 net=500000 stable_ms=1881 result=ACCEPTED crc=bbe02145
+REC t=11162 lag=0 seq=31 schema=1 ms=169489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=6eaa1a49
+REC t=11183 lag=0 seq=32 schema=1 ms=174557 tare=0 target=500 net=500000 stable_ms=1941 result=ACCEPTED crc=0e4bef97
+END export t=11204 n=32 lag=714563
+S 11217 2 500000 500 500 39 32
+S 11317 2 500000 500 500 39 32
+S 11423 2 500000 500 500 39 32
+HEART t=11478 us=11478072 seq=32 phase=2 stable=0 valid=7 heap=0
+S 11523 2 500000 500 500 39 32
+S 11623 2 500000 500 500 39 32
+S 11717 3 500000 500 500 55 32
+S 11823 3 500000 500 500 55 32
+S 11917 3 500000 500 500 55 32
+S 12017 3 500000 500 500 55 32
+S 12117 3 500000 500 500 55 32
+S 12217 3 500000 500 500 55 32
+S 12323 3 500000 500 500 55 32
+S 12417 3 500000 500 500 55 32
+HEART t=12478 us=12478072 seq=32 phase=3 stable=1 valid=7 heap=0
+BEGIN export t=12488 n=32
+REC t=12492 lag=0 seq=1 schema=1 ms=12523 tare=0 target=500 net=500000 stable_ms=1907 result=ACCEPTED crc=ae7119d1
+S 12514 3 500000 500 500 55 32
+REC t=12518 lag=0 seq=2 schema=1 ms=17477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=da7ce010
+S 12539 3 500000 500 500 55 32
+REC t=12543 lag=0 seq=3 schema=1 ms=22479 tare=0 target=500 net=500000 stable_ms=1863 result=ACCEPTED crc=7da0100d
+ERR command t=12565
+REC t=12568 lag=0 seq=4 schema=1 ms=27477 tare=0 target=500 net=500000 stable_ms=1761 result=ACCEPTED crc=2c571dda
+ERR busy t=12589
+REC t=12591 lag=0 seq=5 schema=1 ms=32477 tare=0 target=500 net=500000 stable_ms=1867 result=ACCEPTED crc=5584cb85
+REC t=12707 lag=0 seq=6 schema=1 ms=37477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f0012a25
+IMU t=12728 us=12728913 r=0 moving=1
+S 12734 4 500000 500 500 47 32
+ACK t=12830 lag=257091 seq=33 schema=1 ms=12612 tare=0 target=500 net=500000 stable_ms=1899 result=ACCEPTED crc=1f7a7885
+REC t=12845 lag=0 seq=7 schema=1 ms=42477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f8f61fc9
+IMU t=12866 us=12866827 r=0 moving=0
+S 12872 5 500000 500 500 39 33
+REC t=12876 lag=0 seq=8 schema=1 ms=48637 tare=0 target=500 net=500000 stable_ms=2721 result=ACCEPTED crc=b003dc96
+S 12897 5 500000 500 500 39 33
+REC t=12902 lag=0 seq=9 schema=1 ms=54499 tare=0 target=500 net=500000 stable_ms=1683 result=ACCEPTED crc=2eef975c
+S 12923 5 500000 500 500 39 33
+REC t=12928 lag=0 seq=10 schema=1 ms=59489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=df471917
+ERR command t=12948
+REC t=12951 lag=0 seq=11 schema=1 ms=64508 tare=0 target=500 net=500000 stable_ms=1798 result=ACCEPTED crc=85ca1b2c
+S 12973 5 500000 500 500 39 33
+REC t=12977 lag=0 seq=12 schema=1 ms=69542 tare=0 target=500 net=500000 stable_ms=1926 result=ACCEPTED crc=3f45f308
+REC t=12998 lag=0 seq=13 schema=1 ms=74599 tare=0 target=500 net=500000 stable_ms=1983 result=ACCEPTED crc=ce609c0b
+S 13020 5 0 500 500 39 33
+REC t=13024 lag=0 seq=14 schema=1 ms=79477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=7865a8f9
+REC t=13045 lag=0 seq=15 schema=1 ms=84559 tare=0 target=500 net=500000 stable_ms=1843 result=ACCEPTED crc=823cd8df
+REC t=13066 lag=0 seq=16 schema=1 ms=89657 tare=0 target=500 net=500000 stable_ms=1841 result=ACCEPTED crc=058094a5
+REC t=13087 lag=0 seq=17 schema=1 ms=95546 tare=0 target=500 net=500000 stable_ms=1730 result=ACCEPTED crc=326e820e
+REC t=13108 lag=0 seq=18 schema=1 ms=100522 tare=0 target=500 net=500000 stable_ms=1906 result=ACCEPTED crc=28030ddb
+S 13130 5 0 500 500 39 33
+REC t=13134 lag=0 seq=19 schema=1 ms=105939 tare=0 target=500 net=500000 stable_ms=2223 result=ACCEPTED crc=6cf24ef9
+REC t=13155 lag=0 seq=20 schema=1 ms=112525 tare=0 target=500 net=500000 stable_ms=1709 result=ACCEPTED crc=6a2ab13b
+REC t=13176 lag=0 seq=21 schema=1 ms=117477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=043cc05a
+REC t=13198 lag=0 seq=22 schema=1 ms=122477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=5022c904
+S 13219 5 0 500 500 39 33
+REC t=13223 lag=0 seq=23 schema=1 ms=127864 tare=0 target=500 net=500000 stable_ms=2254 result=ACCEPTED crc=3ae04735
+REC t=13244 lag=0 seq=24 schema=1 ms=132546 tare=0 target=500 net=500000 stable_ms=1830 result=ACCEPTED crc=9239d63d
+REC t=13265 lag=0 seq=25 schema=1 ms=137722 tare=0 target=500 net=500000 stable_ms=2012 result=ACCEPTED crc=6ead4328
+REC t=13286 lag=0 seq=26 schema=1 ms=144509 tare=0 target=500 net=500000 stable_ms=1893 result=ACCEPTED crc=cdd3eb84
+REC t=13308 lag=0 seq=27 schema=1 ms=149498 tare=0 target=500 net=500000 stable_ms=1782 result=ACCEPTED crc=b3ec6bfe
+S 13329 5 0 500 500 39 33
+REC t=13333 lag=0 seq=28 schema=1 ms=154485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=ada0e445
+REC t=13354 lag=0 seq=29 schema=1 ms=159485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=d1e3d758
+REC t=13375 lag=0 seq=30 schema=1 ms=164497 tare=0 target=500 net=500000 stable_ms=1881 result=ACCEPTED crc=bbe02145
+REC t=13396 lag=0 seq=31 schema=1 ms=169489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=6eaa1a49
+S 13419 5 0 500 500 39 33
+REC t=13423 lag=0 seq=32 schema=1 ms=174557 tare=0 target=500 net=500000 stable_ms=1941 result=ACCEPTED crc=0e4bef97
+END export t=13444 n=32 lag=955392
+HEART t=13478 us=13478207 seq=33 phase=5 stable=0 valid=7 heap=0
+S 13517 5 0 500 500 39 33
+S 13623 5 0 500 500 39 33
+S 13722 5 0 500 500 39 33
+S 13817 5 0 500 500 39 33
+S 13917 5 0 500 500 39 33
+S 14022 1 0 500 500 39 33
+S 14117 1 0 500 500 39 33
+S 14217 1 0 500 500 55 33
+S 14317 1 0 500 500 55 33
+S 14422 1 0 500 500 55 33
+HEART t=14478 us=14478072 seq=33 phase=1 stable=1 valid=7 heap=0
+BEGIN export t=14489 n=32
+REC t=14493 lag=0 seq=2 schema=1 ms=17477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=da7ce010
+ACK tare t=14514 lag=24815 tare=0 target=500
+REC t=14520 lag=0 seq=3 schema=1 ms=22479 tare=0 target=500 net=500000 stable_ms=1863 result=ACCEPTED crc=7da0100d
+S 14541 1 0 500 500 55 33
+REC t=14545 lag=0 seq=4 schema=1 ms=27477 tare=0 target=500 net=500000 stable_ms=1761 result=ACCEPTED crc=2c571dda
+ACK portion t=14567 lag=44183 tare=0 target=500
+REC t=14573 lag=0 seq=5 schema=1 ms=32477 tare=0 target=500 net=500000 stable_ms=1867 result=ACCEPTED crc=5584cb85
+ERR command t=14593
+REC t=14596 lag=0 seq=6 schema=1 ms=37477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f0012a25
+S 14617 3 0 500 500 55 33
+REC t=14621 lag=0 seq=7 schema=1 ms=42477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f8f61fc9
+REC t=14642 lag=0 seq=8 schema=1 ms=48637 tare=0 target=500 net=500000 stable_ms=2721 result=ACCEPTED crc=b003dc96
+REC t=14663 lag=0 seq=9 schema=1 ms=54499 tare=0 target=500 net=500000 stable_ms=1683 result=ACCEPTED crc=2eef975c
+REC t=14685 lag=0 seq=10 schema=1 ms=59489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=df471917
+REC t=14705 lag=0 seq=11 schema=1 ms=64508 tare=0 target=500 net=500000 stable_ms=1798 result=ACCEPTED crc=85ca1b2c
+S 14727 3 0 500 500 55 33
+REC t=14731 lag=0 seq=12 schema=1 ms=69542 tare=0 target=500 net=500000 stable_ms=1926 result=ACCEPTED crc=3f45f308
+REC t=14752 lag=0 seq=13 schema=1 ms=74599 tare=0 target=500 net=500000 stable_ms=1983 result=ACCEPTED crc=ce609c0b
+REC t=14773 lag=0 seq=14 schema=1 ms=79477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=7865a8f9
+REC t=14795 lag=0 seq=15 schema=1 ms=84559 tare=0 target=500 net=500000 stable_ms=1843 result=ACCEPTED crc=823cd8df
+S 14816 2 500000 500 500 39 33
+REC t=14821 lag=0 seq=16 schema=1 ms=89657 tare=0 target=500 net=500000 stable_ms=1841 result=ACCEPTED crc=058094a5
+REC t=14841 lag=0 seq=17 schema=1 ms=95546 tare=0 target=500 net=500000 stable_ms=1730 result=ACCEPTED crc=326e820e
+REC t=14862 lag=0 seq=18 schema=1 ms=100522 tare=0 target=500 net=500000 stable_ms=1906 result=ACCEPTED crc=28030ddb
+REC t=14883 lag=0 seq=19 schema=1 ms=105939 tare=0 target=500 net=500000 stable_ms=2223 result=ACCEPTED crc=6cf24ef9
+REC t=14905 lag=0 seq=20 schema=1 ms=112525 tare=0 target=500 net=500000 stable_ms=1709 result=ACCEPTED crc=6a2ab13b
+S 14927 2 500000 500 500 39 33
+REC t=14931 lag=0 seq=21 schema=1 ms=117477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=043cc05a
+REC t=14952 lag=0 seq=22 schema=1 ms=122477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=5022c904
+REC t=14973 lag=0 seq=23 schema=1 ms=127864 tare=0 target=500 net=500000 stable_ms=2254 result=ACCEPTED crc=3ae04735
+REC t=14994 lag=0 seq=24 schema=1 ms=132546 tare=0 target=500 net=500000 stable_ms=1830 result=ACCEPTED crc=9239d63d
+S 15017 2 500000 500 500 39 33
+REC t=15022 lag=0 seq=25 schema=1 ms=137722 tare=0 target=500 net=500000 stable_ms=2012 result=ACCEPTED crc=6ead4328
+REC t=15043 lag=0 seq=26 schema=1 ms=144509 tare=0 target=500 net=500000 stable_ms=1893 result=ACCEPTED crc=cdd3eb84
+REC t=15064 lag=0 seq=27 schema=1 ms=149498 tare=0 target=500 net=500000 stable_ms=1782 result=ACCEPTED crc=b3ec6bfe
+REC t=15085 lag=0 seq=28 schema=1 ms=154485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=ada0e445
+REC t=15106 lag=0 seq=29 schema=1 ms=159485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=d1e3d758
+S 15128 2 500000 500 500 39 33
+REC t=15133 lag=0 seq=30 schema=1 ms=164497 tare=0 target=500 net=500000 stable_ms=1881 result=ACCEPTED crc=bbe02145
+REC t=15154 lag=0 seq=31 schema=1 ms=169489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=6eaa1a49
+REC t=15175 lag=0 seq=32 schema=1 ms=174557 tare=0 target=500 net=500000 stable_ms=1941 result=ACCEPTED crc=0e4bef97
+REC t=15196 lag=0 seq=33 schema=1 ms=12612 tare=0 target=500 net=500000 stable_ms=1899 result=ACCEPTED crc=1f7a7885
+S 15217 2 500000 500 500 39 33
+END export t=15221 n=32 lag=732330
+S 15317 2 500000 500 500 39 33
+S 15417 2 500000 500 500 39 33
+HEART t=15478 us=15478237 seq=33 phase=2 stable=0 valid=7 heap=0
+S 15517 2 500000 500 500 39 33
+S 15617 2 500000 500 500 39 33
+S 15723 2 500000 500 500 39 33
+S 15822 2 500000 500 500 39 33
+S 15906 2 500000 500 500 39 33
+S 16017 2 500000 500 500 39 33
+S 16117 2 500000 500 500 39 33
+S 16217 2 500000 500 500 39 33
+S 16317 2 500000 500 500 39 33
+S 16417 2 500000 500 500 39 33
+HEART t=16478 us=16478072 seq=33 phase=2 stable=0 valid=7 heap=0
+BEGIN export t=16489 n=32
+REC t=16492 lag=0 seq=2 schema=1 ms=17477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=da7ce010
+REC t=16514 lag=0 seq=3 schema=1 ms=22479 tare=0 target=500 net=500000 stable_ms=1863 result=ACCEPTED crc=7da0100d
+S 16535 2 500000 500 500 39 33
+REC t=16539 lag=0 seq=4 schema=1 ms=27477 tare=0 target=500 net=500000 stable_ms=1761 result=ACCEPTED crc=2c571dda
+REC t=16561 lag=0 seq=5 schema=1 ms=32477 tare=0 target=500 net=500000 stable_ms=1867 result=ACCEPTED crc=5584cb85
+REC t=16582 lag=0 seq=6 schema=1 ms=37477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f0012a25
+REC t=16602 lag=0 seq=7 schema=1 ms=42477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f8f61fc9
+S 16624 2 500000 500 500 39 33
+REC t=16628 lag=0 seq=8 schema=1 ms=48637 tare=0 target=500 net=500000 stable_ms=2721 result=ACCEPTED crc=b003dc96
+REC t=16649 lag=0 seq=9 schema=1 ms=54499 tare=0 target=500 net=500000 stable_ms=1683 result=ACCEPTED crc=2eef975c
+REC t=16671 lag=0 seq=10 schema=1 ms=59489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=df471917
+REC t=16692 lag=0 seq=11 schema=1 ms=64508 tare=0 target=500 net=500000 stable_ms=1798 result=ACCEPTED crc=85ca1b2c
+REC t=16713 lag=0 seq=12 schema=1 ms=69542 tare=0 target=500 net=500000 stable_ms=1926 result=ACCEPTED crc=3f45f308
+S 16734 2 500000 500 500 39 33
+REC t=16739 lag=0 seq=13 schema=1 ms=74599 tare=0 target=500 net=500000 stable_ms=1983 result=ACCEPTED crc=ce609c0b
+REC t=16760 lag=0 seq=14 schema=1 ms=79477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=7865a8f9
+REC t=16781 lag=0 seq=15 schema=1 ms=84559 tare=0 target=500 net=500000 stable_ms=1843 result=ACCEPTED crc=823cd8df
+REC t=16802 lag=0 seq=16 schema=1 ms=89657 tare=0 target=500 net=500000 stable_ms=1841 result=ACCEPTED crc=058094a5
+S 16824 3 500000 500 500 55 33
+REC t=16828 lag=0 seq=17 schema=1 ms=95546 tare=0 target=500 net=500000 stable_ms=1730 result=ACCEPTED crc=326e820e
+REC t=16849 lag=0 seq=18 schema=1 ms=100522 tare=0 target=500 net=500000 stable_ms=1906 result=ACCEPTED crc=28030ddb
+REC t=16870 lag=0 seq=19 schema=1 ms=105939 tare=0 target=500 net=500000 stable_ms=2223 result=ACCEPTED crc=6cf24ef9
+REC t=16892 lag=0 seq=20 schema=1 ms=112525 tare=0 target=500 net=500000 stable_ms=1709 result=ACCEPTED crc=6a2ab13b
+REC t=16914 lag=0 seq=21 schema=1 ms=117477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=043cc05a
+S 16935 3 500000 500 500 55 33
+REC t=16939 lag=0 seq=22 schema=1 ms=122477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=5022c904
+REC t=16960 lag=0 seq=23 schema=1 ms=127864 tare=0 target=500 net=500000 stable_ms=2254 result=ACCEPTED crc=3ae04735
+REC t=16981 lag=0 seq=24 schema=1 ms=132546 tare=0 target=500 net=500000 stable_ms=1830 result=ACCEPTED crc=9239d63d
+REC t=17003 lag=0 seq=25 schema=1 ms=137722 tare=0 target=500 net=500000 stable_ms=2012 result=ACCEPTED crc=6ead4328
+S 17025 3 500000 500 500 55 33
+REC t=17029 lag=0 seq=26 schema=1 ms=144509 tare=0 target=500 net=500000 stable_ms=1893 result=ACCEPTED crc=cdd3eb84
+REC t=17051 lag=0 seq=27 schema=1 ms=149498 tare=0 target=500 net=500000 stable_ms=1782 result=ACCEPTED crc=b3ec6bfe
+REC t=17072 lag=0 seq=28 schema=1 ms=154485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=ada0e445
+REC t=17093 lag=0 seq=29 schema=1 ms=159485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=d1e3d758
+S 17115 3 500000 500 500 55 33
+REC t=17120 lag=0 seq=30 schema=1 ms=164497 tare=0 target=500 net=500000 stable_ms=1881 result=ACCEPTED crc=bbe02145
+REC t=17141 lag=0 seq=31 schema=1 ms=169489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=6eaa1a49
+REC t=17162 lag=0 seq=32 schema=1 ms=174557 tare=0 target=500 net=500000 stable_ms=1941 result=ACCEPTED crc=0e4bef97
+REC t=17183 lag=0 seq=33 schema=1 ms=12612 tare=0 target=500 net=500000 stable_ms=1899 result=ACCEPTED crc=1f7a7885
+END export t=17204 n=32 lag=715263
+S 17217 3 500000 500 500 55 33
+S 17317 3 500000 500 500 55 33
+S 17418 3 500000 500 500 55 33
+HEART t=17478 us=17478074 seq=33 phase=3 stable=1 valid=7 heap=0
+S 17490 3 500000 500 500 55 33
+ERR command t=17501
+BEGIN export t=17506 n=32
+REC t=17510 lag=0 seq=2 schema=1 ms=17477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=da7ce010
+REC t=17627 lag=0 seq=3 schema=1 ms=22479 tare=0 target=500 net=500000 stable_ms=1863 result=ACCEPTED crc=7da0100d
+IMU t=17648 us=17648801 r=0 moving=1
+S 17654 4 500000 500 500 47 33
+ACK t=17750 lag=243118 seq=34 schema=1 ms=17532 tare=0 target=500 net=500000 stable_ms=1716 result=ACCEPTED crc=19341345
+REC t=17765 lag=0 seq=4 schema=1 ms=27477 tare=0 target=500 net=500000 stable_ms=1761 result=ACCEPTED crc=2c571dda
+IMU t=17786 us=17786699 r=0 moving=0
+S 17792 5 500000 500 500 39 34
+REC t=17796 lag=0 seq=5 schema=1 ms=32477 tare=0 target=500 net=500000 stable_ms=1867 result=ACCEPTED crc=5584cb85
+S 17817 5 500000 500 500 39 34
+REC t=17822 lag=0 seq=6 schema=1 ms=37477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f0012a25
+S 17843 5 500000 500 500 39 34
+REC t=17847 lag=0 seq=7 schema=1 ms=42477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f8f61fc9
+S 17868 5 500000 500 500 39 34
+REC t=17873 lag=0 seq=8 schema=1 ms=48637 tare=0 target=500 net=500000 stable_ms=2721 result=ACCEPTED crc=b003dc96
+S 17895 5 500000 500 500 39 34
+REC t=17899 lag=0 seq=9 schema=1 ms=54499 tare=0 target=500 net=500000 stable_ms=1683 result=ACCEPTED crc=2eef975c
+S 17921 5 0 500 500 39 34
+REC t=17925 lag=0 seq=10 schema=1 ms=59489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=df471917
+S 17946 5 0 500 500 39 34
+REC t=17950 lag=0 seq=11 schema=1 ms=64508 tare=0 target=500 net=500000 stable_ms=1798 result=ACCEPTED crc=85ca1b2c
+S 17971 5 0 500 500 39 34
+REC t=17975 lag=0 seq=12 schema=1 ms=69542 tare=0 target=500 net=500000 stable_ms=1926 result=ACCEPTED crc=3f45f308
+S 17997 5 0 500 500 39 34
+REC t=18001 lag=0 seq=13 schema=1 ms=74599 tare=0 target=500 net=500000 stable_ms=1983 result=ACCEPTED crc=ce609c0b
+S 18022 5 0 500 500 39 34
+REC t=18026 lag=0 seq=14 schema=1 ms=79477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=7865a8f9
+S 18047 5 0 500 500 39 34
+REC t=18051 lag=0 seq=15 schema=1 ms=84559 tare=0 target=500 net=500000 stable_ms=1843 result=ACCEPTED crc=823cd8df
+S 18072 5 0 500 500 39 34
+REC t=18076 lag=0 seq=16 schema=1 ms=89657 tare=0 target=500 net=500000 stable_ms=1841 result=ACCEPTED crc=058094a5
+S 18098 5 0 500 500 39 34
+REC t=18102 lag=0 seq=17 schema=1 ms=95546 tare=0 target=500 net=500000 stable_ms=1730 result=ACCEPTED crc=326e820e
+S 18123 5 0 500 500 39 34
+REC t=18127 lag=0 seq=18 schema=1 ms=100522 tare=0 target=500 net=500000 stable_ms=1906 result=ACCEPTED crc=28030ddb
+S 18148 5 0 500 500 39 34
+REC t=18152 lag=0 seq=19 schema=1 ms=105939 tare=0 target=500 net=500000 stable_ms=2223 result=ACCEPTED crc=6cf24ef9
+S 18173 5 0 500 500 39 34
+REC t=18177 lag=0 seq=20 schema=1 ms=112525 tare=0 target=500 net=500000 stable_ms=1709 result=ACCEPTED crc=6a2ab13b
+S 18199 5 0 500 500 39 34
+REC t=18203 lag=0 seq=21 schema=1 ms=117477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=043cc05a
+S 18225 5 0 500 500 39 34
+REC t=18229 lag=0 seq=22 schema=1 ms=122477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=5022c904
+S 18250 5 0 500 500 39 34
+REC t=18254 lag=0 seq=23 schema=1 ms=127864 tare=0 target=500 net=500000 stable_ms=2254 result=ACCEPTED crc=3ae04735
+S 18275 5 0 500 500 39 34
+REC t=18279 lag=0 seq=24 schema=1 ms=132546 tare=0 target=500 net=500000 stable_ms=1830 result=ACCEPTED crc=9239d63d
+S 18301 5 0 500 500 39 34
+REC t=18305 lag=0 seq=25 schema=1 ms=137722 tare=0 target=500 net=500000 stable_ms=2012 result=ACCEPTED crc=6ead4328
+S 18326 5 0 500 500 39 34
+REC t=18330 lag=0 seq=26 schema=1 ms=144509 tare=0 target=500 net=500000 stable_ms=1893 result=ACCEPTED crc=cdd3eb84
+S 18352 5 0 500 500 39 34
+REC t=18356 lag=0 seq=27 schema=1 ms=149498 tare=0 target=500 net=500000 stable_ms=1782 result=ACCEPTED crc=b3ec6bfe
+S 18377 5 0 500 500 39 34
+REC t=18381 lag=0 seq=28 schema=1 ms=154485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=ada0e445
+S 18403 5 0 500 500 39 34
+REC t=18407 lag=0 seq=29 schema=1 ms=159485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=d1e3d758
+S 18428 5 0 500 500 39 34
+REC t=18432 lag=0 seq=30 schema=1 ms=164497 tare=0 target=500 net=500000 stable_ms=1881 result=ACCEPTED crc=bbe02145
+S 18453 5 0 500 500 39 34
+REC t=18457 lag=0 seq=31 schema=1 ms=169489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=6eaa1a49
+S 18479 5 0 500 500 39 34
+REC t=18482 lag=0 seq=32 schema=1 ms=174557 tare=0 target=500 net=500000 stable_ms=1941 result=ACCEPTED crc=0e4bef97
+HEART t=18497 us=18497560 seq=34 phase=5 stable=0 valid=7 heap=0
+S 18513 5 0 500 500 39 34
+REC t=18517 lag=0 seq=33 schema=1 ms=12612 tare=0 target=500 net=500000 stable_ms=1899 result=ACCEPTED crc=1f7a7885
+S 18538 5 0 500 500 39 34
+END export t=18542 n=32 lag=1035922
+S 18547 5 0 500 500 39 34
+S 18557 5 0 500 500 39 34
+ERR command t=18561
+S 18564 5 0 500 500 39 34
+S 18569 5 0 500 500 39 34
+S 18579 5 0 500 500 39 34
+S 18584 5 0 500 500 39 34
+S 18588 5 0 500 500 39 34
+S 18599 5 0 500 500 39 34
+S 18603 5 0 500 500 39 34
+S 18608 5 0 500 500 39 34
+BEGIN export t=18619 n=32
+REC t=18623 lag=0 seq=3 schema=1 ms=22479 tare=0 target=500 net=500000 stable_ms=1863 result=ACCEPTED crc=7da0100d
+S 18644 5 0 500 500 39 34
+REC t=18648 lag=0 seq=4 schema=1 ms=27477 tare=0 target=500 net=500000 stable_ms=1761 result=ACCEPTED crc=2c571dda
+REC t=18669 lag=0 seq=5 schema=1 ms=32477 tare=0 target=500 net=500000 stable_ms=1867 result=ACCEPTED crc=5584cb85
+REC t=18689 lag=0 seq=6 schema=1 ms=37477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f0012a25
+REC t=18710 lag=0 seq=7 schema=1 ms=42477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f8f61fc9
+S 18732 5 0 500 500 39 34
+REC t=18736 lag=0 seq=8 schema=1 ms=48637 tare=0 target=500 net=500000 stable_ms=2721 result=ACCEPTED crc=b003dc96
+REC t=18757 lag=0 seq=9 schema=1 ms=54499 tare=0 target=500 net=500000 stable_ms=1683 result=ACCEPTED crc=2eef975c
+REC t=18778 lag=0 seq=10 schema=1 ms=59489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=df471917
+REC t=18799 lag=0 seq=11 schema=1 ms=64508 tare=0 target=500 net=500000 stable_ms=1798 result=ACCEPTED crc=85ca1b2c
+S 18820 5 0 500 500 39 34
+REC t=18824 lag=0 seq=12 schema=1 ms=69542 tare=0 target=500 net=500000 stable_ms=1926 result=ACCEPTED crc=3f45f308
+REC t=18846 lag=0 seq=13 schema=1 ms=74599 tare=0 target=500 net=500000 stable_ms=1983 result=ACCEPTED crc=ce609c0b
+REC t=18867 lag=0 seq=14 schema=1 ms=79477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=7865a8f9
+REC t=18888 lag=0 seq=15 schema=1 ms=84559 tare=0 target=500 net=500000 stable_ms=1843 result=ACCEPTED crc=823cd8df
+REC t=18908 lag=0 seq=16 schema=1 ms=89657 tare=0 target=500 net=500000 stable_ms=1841 result=ACCEPTED crc=058094a5
+S 18930 1 0 500 500 39 34
+REC t=18934 lag=0 seq=17 schema=1 ms=95546 tare=0 target=500 net=500000 stable_ms=1730 result=ACCEPTED crc=326e820e
+REC t=18956 lag=0 seq=18 schema=1 ms=100522 tare=0 target=500 net=500000 stable_ms=1906 result=ACCEPTED crc=28030ddb
+REC t=18977 lag=0 seq=19 schema=1 ms=105939 tare=0 target=500 net=500000 stable_ms=2223 result=ACCEPTED crc=6cf24ef9
+REC t=18998 lag=0 seq=20 schema=1 ms=112525 tare=0 target=500 net=500000 stable_ms=1709 result=ACCEPTED crc=6a2ab13b
+S 19019 1 0 500 500 39 34
+REC t=19023 lag=0 seq=21 schema=1 ms=117477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=043cc05a
+REC t=19044 lag=0 seq=22 schema=1 ms=122477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=5022c904
+REC t=19066 lag=0 seq=23 schema=1 ms=127864 tare=0 target=500 net=500000 stable_ms=2254 result=ACCEPTED crc=3ae04735
+REC t=19087 lag=0 seq=24 schema=1 ms=132546 tare=0 target=500 net=500000 stable_ms=1830 result=ACCEPTED crc=9239d63d
+REC t=19108 lag=0 seq=25 schema=1 ms=137722 tare=0 target=500 net=500000 stable_ms=2012 result=ACCEPTED crc=6ead4328
+S 19129 1 0 500 500 55 34
+REC t=19133 lag=0 seq=26 schema=1 ms=144509 tare=0 target=500 net=500000 stable_ms=1893 result=ACCEPTED crc=cdd3eb84
+REC t=19154 lag=0 seq=27 schema=1 ms=149498 tare=0 target=500 net=500000 stable_ms=1782 result=ACCEPTED crc=b3ec6bfe
+REC t=19176 lag=0 seq=28 schema=1 ms=154485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=ada0e445
+REC t=19197 lag=0 seq=29 schema=1 ms=159485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=d1e3d758
+S 19219 1 0 500 500 55 34
+REC t=19223 lag=0 seq=30 schema=1 ms=164497 tare=0 target=500 net=500000 stable_ms=1881 result=ACCEPTED crc=bbe02145
+REC t=19244 lag=0 seq=31 schema=1 ms=169489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=6eaa1a49
+REC t=19265 lag=0 seq=32 schema=1 ms=174557 tare=0 target=500 net=500000 stable_ms=1941 result=ACCEPTED crc=0e4bef97
+REC t=19287 lag=0 seq=33 schema=1 ms=12612 tare=0 target=500 net=500000 stable_ms=1899 result=ACCEPTED crc=1f7a7885
+REC t=19308 lag=0 seq=34 schema=1 ms=17532 tare=0 target=500 net=500000 stable_ms=1716 result=ACCEPTED crc=19341345
+S 19329 1 0 500 500 55 34
+END export t=19333 n=32 lag=818923
+S 19417 1 0 500 500 55 34
+HEART t=19497 us=19497173 seq=34 phase=1 stable=1 valid=7 heap=0
+ACK tare t=19506 lag=341 tare=0 target=500
+S 19518 1 0 500 500 55 34
+ACK portion t=19523 lag=8007 tare=0 target=500
+ERR command t=19537
+S 19617 3 0 500 500 55 34
+S 19717 2 500000 500 500 39 34
+S 19817 2 500000 500 500 39 34
+S 19917 2 500000 500 500 39 34
+S 20017 2 500000 500 500 39 34
+S 20117 2 500000 500 500 39 34
+S 20217 2 500000 500 500 39 34
+S 20317 2 500000 500 500 39 34
+S 20417 2 500000 500 500 39 34
+HEART t=20497 us=20497229 seq=34 phase=2 stable=0 valid=7 heap=0
+BEGIN export t=20506 n=32
+REC t=20510 lag=0 seq=3 schema=1 ms=22479 tare=0 target=500 net=500000 stable_ms=1863 result=ACCEPTED crc=7da0100d
+S 20531 2 500000 500 500 39 34
+REC t=20536 lag=0 seq=4 schema=1 ms=27477 tare=0 target=500 net=500000 stable_ms=1761 result=ACCEPTED crc=2c571dda
+REC t=20557 lag=0 seq=5 schema=1 ms=32477 tare=0 target=500 net=500000 stable_ms=1867 result=ACCEPTED crc=5584cb85
+REC t=20577 lag=0 seq=6 schema=1 ms=37477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f0012a25
+REC t=20598 lag=0 seq=7 schema=1 ms=42477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f8f61fc9
+S 20621 2 500000 500 500 39 34
+REC t=20625 lag=0 seq=8 schema=1 ms=48637 tare=0 target=500 net=500000 stable_ms=2721 result=ACCEPTED crc=b003dc96
+REC t=20646 lag=0 seq=9 schema=1 ms=54499 tare=0 target=500 net=500000 stable_ms=1683 result=ACCEPTED crc=2eef975c
+REC t=20667 lag=0 seq=10 schema=1 ms=59489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=df471917
+REC t=20688 lag=0 seq=11 schema=1 ms=64508 tare=0 target=500 net=500000 stable_ms=1798 result=ACCEPTED crc=85ca1b2c
+REC t=20708 lag=0 seq=12 schema=1 ms=69542 tare=0 target=500 net=500000 stable_ms=1926 result=ACCEPTED crc=3f45f308
+S 20731 2 500000 500 500 39 34
+REC t=20736 lag=0 seq=13 schema=1 ms=74599 tare=0 target=500 net=500000 stable_ms=1983 result=ACCEPTED crc=ce609c0b
+REC t=20756 lag=0 seq=14 schema=1 ms=79477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=7865a8f9
+REC t=20777 lag=0 seq=15 schema=1 ms=84559 tare=0 target=500 net=500000 stable_ms=1843 result=ACCEPTED crc=823cd8df
+REC t=20798 lag=0 seq=16 schema=1 ms=89657 tare=0 target=500 net=500000 stable_ms=1841 result=ACCEPTED crc=058094a5
+S 20820 2 500000 500 500 39 34
+REC t=20824 lag=0 seq=17 schema=1 ms=95546 tare=0 target=500 net=500000 stable_ms=1730 result=ACCEPTED crc=326e820e
+REC t=20846 lag=0 seq=18 schema=1 ms=100522 tare=0 target=500 net=500000 stable_ms=1906 result=ACCEPTED crc=28030ddb
+REC t=20867 lag=0 seq=19 schema=1 ms=105939 tare=0 target=500 net=500000 stable_ms=2223 result=ACCEPTED crc=6cf24ef9
+REC t=20888 lag=0 seq=20 schema=1 ms=112525 tare=0 target=500 net=500000 stable_ms=1709 result=ACCEPTED crc=6a2ab13b
+REC t=20909 lag=0 seq=21 schema=1 ms=117477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=043cc05a
+S 20930 2 500000 500 500 39 34
+REC t=20935 lag=0 seq=22 schema=1 ms=122477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=5022c904
+REC t=20957 lag=0 seq=23 schema=1 ms=127864 tare=0 target=500 net=500000 stable_ms=2254 result=ACCEPTED crc=3ae04735
+REC t=20978 lag=0 seq=24 schema=1 ms=132546 tare=0 target=500 net=500000 stable_ms=1830 result=ACCEPTED crc=9239d63d
+REC t=20999 lag=0 seq=25 schema=1 ms=137722 tare=0 target=500 net=500000 stable_ms=2012 result=ACCEPTED crc=6ead4328
+S 21020 2 500000 500 500 39 34
+REC t=21025 lag=0 seq=26 schema=1 ms=144509 tare=0 target=500 net=500000 stable_ms=1893 result=ACCEPTED crc=cdd3eb84
+REC t=21046 lag=0 seq=27 schema=1 ms=149498 tare=0 target=500 net=500000 stable_ms=1782 result=ACCEPTED crc=b3ec6bfe
+REC t=21068 lag=0 seq=28 schema=1 ms=154485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=ada0e445
+REC t=21089 lag=0 seq=29 schema=1 ms=159485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=d1e3d758
+REC t=21110 lag=0 seq=30 schema=1 ms=164497 tare=0 target=500 net=500000 stable_ms=1881 result=ACCEPTED crc=bbe02145
+S 21131 2 500000 500 500 39 34
+REC t=21136 lag=0 seq=31 schema=1 ms=169489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=6eaa1a49
+REC t=21157 lag=0 seq=32 schema=1 ms=174557 tare=0 target=500 net=500000 stable_ms=1941 result=ACCEPTED crc=0e4bef97
+REC t=21179 lag=0 seq=33 schema=1 ms=12612 tare=0 target=500 net=500000 stable_ms=1899 result=ACCEPTED crc=1f7a7885
+REC t=21200 lag=0 seq=34 schema=1 ms=17532 tare=0 target=500 net=500000 stable_ms=1716 result=ACCEPTED crc=19341345
+S 21221 2 500000 500 500 39 34
+END export t=21226 n=32 lag=719773
+S 21317 2 500000 500 500 39 34
+S 21417 2 500000 500 500 39 34
+HEART t=21497 us=21497239 seq=34 phase=2 stable=0 valid=7 heap=0
+S 21517 2 500000 500 500 39 34
+S 21617 2 500000 500 500 39 34
+S 21717 3 500000 500 500 55 34
+S 21806 3 500000 500 500 55 34
+S 21917 3 500000 500 500 55 34
+S 22017 3 500000 500 500 55 34
+S 22117 3 500000 500 500 55 34
+S 22217 3 500000 500 500 55 34
+S 22306 3 500000 500 500 55 34
+S 22406 3 500000 500 500 55 34
+HEART t=22497 us=22497060 seq=34 phase=3 stable=1 valid=7 heap=0
+BEGIN export t=22506 n=32
+REC t=22510 lag=0 seq=3 schema=1 ms=22479 tare=0 target=500 net=500000 stable_ms=1863 result=ACCEPTED crc=7da0100d
+S 22531 3 500000 500 500 55 34
+REC t=22536 lag=0 seq=4 schema=1 ms=27477 tare=0 target=500 net=500000 stable_ms=1761 result=ACCEPTED crc=2c571dda
+S 22557 3 500000 500 500 55 34
+REC t=22561 lag=0 seq=5 schema=1 ms=32477 tare=0 target=500 net=500000 stable_ms=1867 result=ACCEPTED crc=5584cb85
+ERR command t=22582
+REC t=22585 lag=0 seq=6 schema=1 ms=37477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f0012a25
+ERR busy t=22607
+REC t=22609 lag=0 seq=7 schema=1 ms=42477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f8f61fc9
+REC t=22725 lag=0 seq=8 schema=1 ms=48637 tare=0 target=500 net=500000 stable_ms=2721 result=ACCEPTED crc=b003dc96
+IMU t=22746 us=22746924 r=0 moving=1
+S 22752 4 500000 500 500 47 34
+ACK t=22848 lag=257693 seq=35 schema=1 ms=22630 tare=0 target=500 net=500000 stable_ms=2010 result=ACCEPTED crc=0672bc13
+REC t=22863 lag=0 seq=9 schema=1 ms=54499 tare=0 target=500 net=500000 stable_ms=1683 result=ACCEPTED crc=2eef975c
+IMU t=22884 us=22884889 r=0 moving=0
+S 22890 5 500000 500 500 39 35
+REC t=22894 lag=0 seq=10 schema=1 ms=59489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=df471917
+S 22916 5 500000 500 500 39 35
+REC t=22920 lag=0 seq=11 schema=1 ms=64508 tare=0 target=500 net=500000 stable_ms=1798 result=ACCEPTED crc=85ca1b2c
+S 22941 5 500000 500 500 39 35
+REC t=22946 lag=0 seq=12 schema=1 ms=69542 tare=0 target=500 net=500000 stable_ms=1926 result=ACCEPTED crc=3f45f308
+ERR command t=22967
+REC t=22969 lag=0 seq=13 schema=1 ms=74599 tare=0 target=500 net=500000 stable_ms=1983 result=ACCEPTED crc=ce609c0b
+S 22992 5 500000 500 500 39 35
+REC t=22996 lag=0 seq=14 schema=1 ms=79477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=7865a8f9
+S 23017 5 0 500 500 39 35
+REC t=23021 lag=0 seq=15 schema=1 ms=84559 tare=0 target=500 net=500000 stable_ms=1843 result=ACCEPTED crc=823cd8df
+REC t=23042 lag=0 seq=16 schema=1 ms=89657 tare=0 target=500 net=500000 stable_ms=1841 result=ACCEPTED crc=058094a5
+REC t=23063 lag=0 seq=17 schema=1 ms=95546 tare=0 target=500 net=500000 stable_ms=1730 result=ACCEPTED crc=326e820e
+REC t=23084 lag=0 seq=18 schema=1 ms=100522 tare=0 target=500 net=500000 stable_ms=1906 result=ACCEPTED crc=28030ddb
+REC t=23106 lag=0 seq=19 schema=1 ms=105939 tare=0 target=500 net=500000 stable_ms=2223 result=ACCEPTED crc=6cf24ef9
+S 23127 5 0 500 500 39 35
+REC t=23131 lag=0 seq=20 schema=1 ms=112525 tare=0 target=500 net=500000 stable_ms=1709 result=ACCEPTED crc=6a2ab13b
+REC t=23152 lag=0 seq=21 schema=1 ms=117477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=043cc05a
+REC t=23173 lag=0 seq=22 schema=1 ms=122477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=5022c904
+REC t=23194 lag=0 seq=23 schema=1 ms=127864 tare=0 target=500 net=500000 stable_ms=2254 result=ACCEPTED crc=3ae04735
+S 23217 5 0 500 500 39 35
+REC t=23221 lag=0 seq=24 schema=1 ms=132546 tare=0 target=500 net=500000 stable_ms=1830 result=ACCEPTED crc=9239d63d
+REC t=23242 lag=0 seq=25 schema=1 ms=137722 tare=0 target=500 net=500000 stable_ms=2012 result=ACCEPTED crc=6ead4328
+REC t=23263 lag=0 seq=26 schema=1 ms=144509 tare=0 target=500 net=500000 stable_ms=1893 result=ACCEPTED crc=cdd3eb84
+REC t=23284 lag=0 seq=27 schema=1 ms=149498 tare=0 target=500 net=500000 stable_ms=1782 result=ACCEPTED crc=b3ec6bfe
+REC t=23305 lag=0 seq=28 schema=1 ms=154485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=ada0e445
+S 23327 5 0 500 500 39 35
+REC t=23331 lag=0 seq=29 schema=1 ms=159485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=d1e3d758
+REC t=23352 lag=0 seq=30 schema=1 ms=164497 tare=0 target=500 net=500000 stable_ms=1881 result=ACCEPTED crc=bbe02145
+REC t=23373 lag=0 seq=31 schema=1 ms=169489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=6eaa1a49
+REC t=23394 lag=0 seq=32 schema=1 ms=174557 tare=0 target=500 net=500000 stable_ms=1941 result=ACCEPTED crc=0e4bef97
+S 23416 5 0 500 500 39 35
+REC t=23420 lag=0 seq=33 schema=1 ms=12612 tare=0 target=500 net=500000 stable_ms=1899 result=ACCEPTED crc=1f7a7885
+REC t=23441 lag=0 seq=34 schema=1 ms=17532 tare=0 target=500 net=500000 stable_ms=1716 result=ACCEPTED crc=19341345
+END export t=23462 n=32 lag=956236
+HEART t=23497 us=23497072 seq=35 phase=5 stable=0 valid=7 heap=0
+S 23517 5 0 500 500 39 35
+S 23617 5 0 500 500 39 35
+S 23706 5 0 500 500 39 35
+S 23817 5 0 500 500 39 35
+S 23906 5 0 500 500 39 35
+S 24017 1 0 500 500 39 35
+S 24117 1 0 500 500 39 35
+S 24217 1 0 500 500 55 35
+S 24306 1 0 500 500 55 35
+S 24417 1 0 500 500 55 35
+HEART t=24497 us=24497264 seq=35 phase=1 stable=1 valid=7 heap=0
+BEGIN export t=24506 n=32
+REC t=24510 lag=0 seq=4 schema=1 ms=27477 tare=0 target=500 net=500000 stable_ms=1761 result=ACCEPTED crc=2c571dda
+S 24531 1 0 500 500 55 35
+REC t=24535 lag=0 seq=5 schema=1 ms=32477 tare=0 target=500 net=500000 stable_ms=1867 result=ACCEPTED crc=5584cb85
+REC t=24557 lag=0 seq=6 schema=1 ms=37477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f0012a25
+REC t=24577 lag=0 seq=7 schema=1 ms=42477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f8f61fc9
+REC t=24598 lag=0 seq=8 schema=1 ms=48637 tare=0 target=500 net=500000 stable_ms=2721 result=ACCEPTED crc=b003dc96
+S 24620 1 0 500 500 55 35
+REC t=24624 lag=0 seq=9 schema=1 ms=54499 tare=0 target=500 net=500000 stable_ms=1683 result=ACCEPTED crc=2eef975c
+REC t=24644 lag=0 seq=10 schema=1 ms=59489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=df471917
+REC t=24666 lag=0 seq=11 schema=1 ms=64508 tare=0 target=500 net=500000 stable_ms=1798 result=ACCEPTED crc=85ca1b2c
+REC t=24687 lag=0 seq=12 schema=1 ms=69542 tare=0 target=500 net=500000 stable_ms=1926 result=ACCEPTED crc=3f45f308
+REC t=24708 lag=0 seq=13 schema=1 ms=74599 tare=0 target=500 net=500000 stable_ms=1983 result=ACCEPTED crc=ce609c0b
+S 24729 1 0 500 500 55 35
+REC t=24733 lag=0 seq=14 schema=1 ms=79477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=7865a8f9
+REC t=24754 lag=0 seq=15 schema=1 ms=84559 tare=0 target=500 net=500000 stable_ms=1843 result=ACCEPTED crc=823cd8df
+REC t=24776 lag=0 seq=16 schema=1 ms=89657 tare=0 target=500 net=500000 stable_ms=1841 result=ACCEPTED crc=058094a5
+REC t=24797 lag=0 seq=17 schema=1 ms=95546 tare=0 target=500 net=500000 stable_ms=1730 result=ACCEPTED crc=326e820e
+S 24818 1 0 500 500 55 35
+REC t=24822 lag=0 seq=18 schema=1 ms=100522 tare=0 target=500 net=500000 stable_ms=1906 result=ACCEPTED crc=28030ddb
+REC t=24843 lag=0 seq=19 schema=1 ms=105939 tare=0 target=500 net=500000 stable_ms=2223 result=ACCEPTED crc=6cf24ef9
+REC t=24864 lag=0 seq=20 schema=1 ms=112525 tare=0 target=500 net=500000 stable_ms=1709 result=ACCEPTED crc=6a2ab13b
+REC t=24886 lag=0 seq=21 schema=1 ms=117477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=043cc05a
+REC t=24907 lag=0 seq=22 schema=1 ms=122477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=5022c904
+S 24929 1 0 500 500 55 35
+REC t=24933 lag=0 seq=23 schema=1 ms=127864 tare=0 target=500 net=500000 stable_ms=2254 result=ACCEPTED crc=3ae04735
+REC t=24954 lag=0 seq=24 schema=1 ms=132546 tare=0 target=500 net=500000 stable_ms=1830 result=ACCEPTED crc=9239d63d
+REC t=24975 lag=0 seq=25 schema=1 ms=137722 tare=0 target=500 net=500000 stable_ms=2012 result=ACCEPTED crc=6ead4328
+REC t=24997 lag=0 seq=26 schema=1 ms=144509 tare=0 target=500 net=500000 stable_ms=1893 result=ACCEPTED crc=cdd3eb84
+S 25018 1 0 500 500 55 35
+REC t=25022 lag=0 seq=27 schema=1 ms=149498 tare=0 target=500 net=500000 stable_ms=1782 result=ACCEPTED crc=b3ec6bfe
+REC t=25043 lag=0 seq=28 schema=1 ms=154485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=ada0e445
+REC t=25064 lag=0 seq=29 schema=1 ms=159485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=d1e3d758
+REC t=25085 lag=0 seq=30 schema=1 ms=164497 tare=0 target=500 net=500000 stable_ms=1881 result=ACCEPTED crc=bbe02145
+REC t=25107 lag=0 seq=31 schema=1 ms=169489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=6eaa1a49
+S 25129 1 0 500 500 55 35
+REC t=25133 lag=0 seq=32 schema=1 ms=174557 tare=0 target=500 net=500000 stable_ms=1941 result=ACCEPTED crc=0e4bef97
+REC t=25154 lag=0 seq=33 schema=1 ms=12612 tare=0 target=500 net=500000 stable_ms=1899 result=ACCEPTED crc=1f7a7885
+REC t=25175 lag=0 seq=34 schema=1 ms=17532 tare=0 target=500 net=500000 stable_ms=1716 result=ACCEPTED crc=19341345
+REC t=25195 lag=0 seq=35 schema=1 ms=22630 tare=0 target=500 net=500000 stable_ms=2010 result=ACCEPTED crc=0672bc13
+S 25218 1 0 500 500 55 35
+END export t=25222 n=32 lag=715795
+S 25306 1 0 500 500 55 35
+S 25407 1 0 500 500 55 35
+HEART t=25497 us=25497257 seq=35 phase=1 stable=1 valid=7 heap=0
+S 25506 1 0 500 500 55 35
+S 25617 1 0 500 500 55 35
+S 25706 1 0 500 500 55 35
+S 25807 1 0 500 500 55 35
+S 25917 1 0 500 500 55 35
+S 26017 1 0 500 500 55 35
+S 26117 1 0 500 500 55 35
+S 26217 1 0 500 500 55 35
+S 26317 1 0 500 500 55 35
+S 26417 1 0 500 500 55 35
+HEART t=26497 us=26497169 seq=35 phase=1 stable=1 valid=7 heap=0
+BEGIN export t=26506 n=32
+REC t=26510 lag=0 seq=4 schema=1 ms=27477 tare=0 target=500 net=500000 stable_ms=1761 result=ACCEPTED crc=2c571dda
+S 26531 1 0 500 500 55 35
+REC t=26535 lag=0 seq=5 schema=1 ms=32477 tare=0 target=500 net=500000 stable_ms=1867 result=ACCEPTED crc=5584cb85
+REC t=26557 lag=0 seq=6 schema=1 ms=37477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f0012a25
+REC t=26578 lag=0 seq=7 schema=1 ms=42477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f8f61fc9
+REC t=26598 lag=0 seq=8 schema=1 ms=48637 tare=0 target=500 net=500000 stable_ms=2721 result=ACCEPTED crc=b003dc96
+S 26620 1 0 500 500 55 35
+REC t=26624 lag=0 seq=9 schema=1 ms=54499 tare=0 target=500 net=500000 stable_ms=1683 result=ACCEPTED crc=2eef975c
+REC t=26645 lag=0 seq=10 schema=1 ms=59489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=df471917
+REC t=26666 lag=0 seq=11 schema=1 ms=64508 tare=0 target=500 net=500000 stable_ms=1798 result=ACCEPTED crc=85ca1b2c
+REC t=26687 lag=0 seq=12 schema=1 ms=69542 tare=0 target=500 net=500000 stable_ms=1926 result=ACCEPTED crc=3f45f308
+S 26709 1 0 500 500 55 35
+REC t=26712 lag=0 seq=13 schema=1 ms=74599 tare=0 target=500 net=500000 stable_ms=1983 result=ACCEPTED crc=ce609c0b
+REC t=26734 lag=0 seq=14 schema=1 ms=79477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=7865a8f9
+REC t=26755 lag=0 seq=15 schema=1 ms=84559 tare=0 target=500 net=500000 stable_ms=1843 result=ACCEPTED crc=823cd8df
+REC t=26776 lag=0 seq=16 schema=1 ms=89657 tare=0 target=500 net=500000 stable_ms=1841 result=ACCEPTED crc=058094a5
+REC t=26797 lag=0 seq=17 schema=1 ms=95546 tare=0 target=500 net=500000 stable_ms=1730 result=ACCEPTED crc=326e820e
+S 26819 1 0 500 500 55 35
+REC t=26823 lag=0 seq=18 schema=1 ms=100522 tare=0 target=500 net=500000 stable_ms=1906 result=ACCEPTED crc=28030ddb
+REC t=26844 lag=0 seq=19 schema=1 ms=105939 tare=0 target=500 net=500000 stable_ms=2223 result=ACCEPTED crc=6cf24ef9
+REC t=26865 lag=0 seq=20 schema=1 ms=112525 tare=0 target=500 net=500000 stable_ms=1709 result=ACCEPTED crc=6a2ab13b
+REC t=26887 lag=0 seq=21 schema=1 ms=117477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=043cc05a
+REC t=26908 lag=0 seq=22 schema=1 ms=122477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=5022c904
+S 26929 1 0 500 500 55 35
+REC t=26933 lag=0 seq=23 schema=1 ms=127864 tare=0 target=500 net=500000 stable_ms=2254 result=ACCEPTED crc=3ae04735
+REC t=26954 lag=0 seq=24 schema=1 ms=132546 tare=0 target=500 net=500000 stable_ms=1830 result=ACCEPTED crc=9239d63d
+REC t=26975 lag=0 seq=25 schema=1 ms=137722 tare=0 target=500 net=500000 stable_ms=2012 result=ACCEPTED crc=6ead4328
+REC t=26997 lag=0 seq=26 schema=1 ms=144509 tare=0 target=500 net=500000 stable_ms=1893 result=ACCEPTED crc=cdd3eb84
+S 27019 1 0 500 500 55 35
+REC t=27023 lag=0 seq=27 schema=1 ms=149498 tare=0 target=500 net=500000 stable_ms=1782 result=ACCEPTED crc=b3ec6bfe
+REC t=27044 lag=0 seq=28 schema=1 ms=154485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=ada0e445
+REC t=27065 lag=0 seq=29 schema=1 ms=159485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=d1e3d758
+REC t=27086 lag=0 seq=30 schema=1 ms=164497 tare=0 target=500 net=500000 stable_ms=1881 result=ACCEPTED crc=bbe02145
+REC t=27108 lag=0 seq=31 schema=1 ms=169489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=6eaa1a49
+S 27129 1 0 500 500 55 35
+REC t=27133 lag=0 seq=32 schema=1 ms=174557 tare=0 target=500 net=500000 stable_ms=1941 result=ACCEPTED crc=0e4bef97
+REC t=27154 lag=0 seq=33 schema=1 ms=12612 tare=0 target=500 net=500000 stable_ms=1899 result=ACCEPTED crc=1f7a7885
+REC t=27175 lag=0 seq=34 schema=1 ms=17532 tare=0 target=500 net=500000 stable_ms=1716 result=ACCEPTED crc=19341345
+REC t=27196 lag=0 seq=35 schema=1 ms=22630 tare=0 target=500 net=500000 stable_ms=2010 result=ACCEPTED crc=0672bc13
+S 27218 1 0 500 500 55 35
+END export t=27222 n=32 lag=715915
+S 27306 1 0 500 500 55 35
+S 27406 1 0 500 500 55 35
+HEART t=27497 us=27497139 seq=35 phase=1 stable=1 valid=7 heap=0
+S 27517 1 0 500 500 55 35
+S 27606 1 0 500 500 55 35
+S 27717 1 0 500 500 55 35
+S 27817 1 0 500 500 55 35
+S 27906 1 0 500 500 55 35
+S 28017 1 0 500 500 55 35
+S 28117 1 0 500 500 55 35
+S 28206 1 0 500 500 55 35
+S 28317 1 0 500 500 55 35
+S 28417 1 0 500 500 55 35
+HEART t=28497 us=28497270 seq=35 phase=1 stable=1 valid=7 heap=0
+S 28506 1 0 500 500 55 35
+BEGIN export t=28517 n=32
+REC t=28521 lag=0 seq=4 schema=1 ms=27477 tare=0 target=500 net=500000 stable_ms=1761 result=ACCEPTED crc=2c571dda
+REC t=28542 lag=0 seq=5 schema=1 ms=32477 tare=0 target=500 net=500000 stable_ms=1867 result=ACCEPTED crc=5584cb85
+REC t=28563 lag=0 seq=6 schema=1 ms=37477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f0012a25
+REC t=28584 lag=0 seq=7 schema=1 ms=42477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=f8f61fc9
+REC t=28605 lag=0 seq=8 schema=1 ms=48637 tare=0 target=500 net=500000 stable_ms=2721 result=ACCEPTED crc=b003dc96
+REC t=28626 lag=0 seq=9 schema=1 ms=54499 tare=0 target=500 net=500000 stable_ms=1683 result=ACCEPTED crc=2eef975c
+REC t=28648 lag=0 seq=10 schema=1 ms=59489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=df471917
+REC t=28669 lag=0 seq=11 schema=1 ms=64508 tare=0 target=500 net=500000 stable_ms=1798 result=ACCEPTED crc=85ca1b2c
+REC t=28689 lag=0 seq=12 schema=1 ms=69542 tare=0 target=500 net=500000 stable_ms=1926 result=ACCEPTED crc=3f45f308
+REC t=28711 lag=0 seq=13 schema=1 ms=74599 tare=0 target=500 net=500000 stable_ms=1983 result=ACCEPTED crc=ce609c0b
+REC t=28732 lag=0 seq=14 schema=1 ms=79477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=7865a8f9
+REC t=28753 lag=0 seq=15 schema=1 ms=84559 tare=0 target=500 net=500000 stable_ms=1843 result=ACCEPTED crc=823cd8df
+REC t=28774 lag=0 seq=16 schema=1 ms=89657 tare=0 target=500 net=500000 stable_ms=1841 result=ACCEPTED crc=058094a5
+REC t=28795 lag=0 seq=17 schema=1 ms=95546 tare=0 target=500 net=500000 stable_ms=1730 result=ACCEPTED crc=326e820e
+REC t=28817 lag=0 seq=18 schema=1 ms=100522 tare=0 target=500 net=500000 stable_ms=1906 result=ACCEPTED crc=28030ddb
+REC t=28838 lag=0 seq=19 schema=1 ms=105939 tare=0 target=500 net=500000 stable_ms=2223 result=ACCEPTED crc=6cf24ef9
+REC t=28859 lag=0 seq=20 schema=1 ms=112525 tare=0 target=500 net=500000 stable_ms=1709 result=ACCEPTED crc=6a2ab13b
+REC t=28881 lag=0 seq=21 schema=1 ms=117477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=043cc05a
+REC t=28901 lag=0 seq=22 schema=1 ms=122477 tare=0 target=500 net=500000 stable_ms=1861 result=ACCEPTED crc=5022c904
+REC t=28923 lag=0 seq=23 schema=1 ms=127864 tare=0 target=500 net=500000 stable_ms=2254 result=ACCEPTED crc=3ae04735
+REC t=28944 lag=0 seq=24 schema=1 ms=132546 tare=0 target=500 net=500000 stable_ms=1830 result=ACCEPTED crc=9239d63d
+REC t=28966 lag=0 seq=25 schema=1 ms=137722 tare=0 target=500 net=500000 stable_ms=2012 result=ACCEPTED crc=6ead4328
+REC t=28987 lag=0 seq=26 schema=1 ms=144509 tare=0 target=500 net=500000 stable_ms=1893 result=ACCEPTED crc=cdd3eb84
+REC t=29008 lag=0 seq=27 schema=1 ms=149498 tare=0 target=500 net=500000 stable_ms=1782 result=ACCEPTED crc=b3ec6bfe
+REC t=29029 lag=0 seq=28 schema=1 ms=154485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=ada0e445
+REC t=29050 lag=0 seq=29 schema=1 ms=159485 tare=0 target=500 net=500000 stable_ms=1869 result=ACCEPTED crc=d1e3d758
+REC t=29072 lag=0 seq=30 schema=1 ms=164497 tare=0 target=500 net=500000 stable_ms=1881 result=ACCEPTED crc=bbe02145
+REC t=29093 lag=0 seq=31 schema=1 ms=169489 tare=0 target=500 net=500000 stable_ms=1873 result=ACCEPTED crc=6eaa1a49
+REC t=29114 lag=0 seq=32 schema=1 ms=174557 tare=0 target=500 net=500000 stable_ms=1941 result=ACCEPTED crc=0e4bef97
+REC t=29135 lag=0 seq=33 schema=1 ms=12612 tare=0 target=500 net=500000 stable_ms=1899 result=ACCEPTED crc=1f7a7885
+REC t=29156 lag=0 seq=34 schema=1 ms=17532 tare=0 target=500 net=500000 stable_ms=1716 result=ACCEPTED crc=19341345
+REC t=29178 lag=0 seq=35 schema=1 ms=22630 tare=0 target=500 net=500000 stable_ms=2010 result=ACCEPTED crc=0672bc13
+END export t=29199 n=32 lag=692627
+HEART t=29497 us=29497104 seq=35 phase=1 stable=1 valid=7 heap=0
+MET t=29507 us=21013382 busy_us=13386167 stack=840 heap=0 rx_lost=0 rx_error=0 bus_error=0 imu_edges=6 clock_fix=780 clock_back_us=963
+MET task=loop n=26338 min=225 avg=761 max=137937 period=0 pmin=258 pavg=797 pmax=137978 late=0 missed=0
+MET task=imu n=969 min=4953 avg=5960 max=6239 period=20000 pmin=12757 pavg=21691 pmax=137977 late=19986 missed=82
+MET task=hx n=210 min=40 avg=181 max=249 period=100000 pmin=25953 pavg=100029 pmax=137969 late=80693 missed=0
+MET task=adc n=210 min=0 avg=102 max=137 period=100000 pmin=25782 pavg=100029 pmax=137977 late=80995 missed=0
+MET task=dt n=199 min=0 avg=888 max=986 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=cmd n=312 min=48 avg=3517 max=6097 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=tx n=655 min=2128 avg=9467 max=15574 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=sd_init n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=scan n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=write n=3 min=94279 avg=94292 max=94317 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=verify n=3 min=91242 avg=91250 max=91257 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=export n=363 min=4295 avg=14243 max=14671 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=unload n=26339 min=0 avg=76 max=117 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET reply_us n=256 min=0 avg=111752 max=1006968
+MET commit_us n=3 min=258203 avg=267716 max=272779
+MET export_us n=11 min=696892 avg=801783 max=1040279
+MET end

@@ -1,0 +1,14 @@
+{
+  "name": "heap",
+  "vcd_sha256": "4b2402af69da1d71114a799669811a30be1a8e54adc0328b5414e17f211e9625",
+  "capture_mcu_ms": 23741.6235,
+  "kernel_tick_gpio_us": {
+    "n": 23732,
+    "min": 11.825,
+    "avg": 11.999968397100961,
+    "max": 12.0,
+    "p99": 12.0
+  },
+  "tick_scope": "GPIO encloses xPortSysTickHandler; excludes HAL_IncTick, exception entry/exit, GPIO overhead",
+  "switch_trace_edges": 3
+}

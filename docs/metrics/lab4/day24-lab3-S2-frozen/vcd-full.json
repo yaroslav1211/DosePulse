@@ -1,0 +1,114 @@
+{
+  "imu": {
+    "interval_us": {
+      "n": 181969,
+      "min": 9382.725,
+      "avg": 20085.315192947062,
+      "max": 203312.925,
+      "p99": 20989.975
+    },
+    "duration_us": {
+      "n": 181969,
+      "min": 5905.65,
+      "avg": 5921.67566151271,
+      "max": 13024.425,
+      "p99": 5939.375
+    }
+  },
+  "hx": {
+    "interval_us": {
+      "n": 36545,
+      "min": 3654.825,
+      "avg": 100008.4875092862,
+      "max": 268256.15,
+      "p99": 106439.025
+    },
+    "duration_us": {
+      "n": 36546,
+      "min": 5.65,
+      "avg": 141.02936641491564,
+      "max": 212.5,
+      "p99": 212.25
+    }
+  },
+  "adc": {
+    "interval_us": {
+      "n": 36546,
+      "min": 3460.4,
+      "avg": 100007.85764930936,
+      "max": 268233.15,
+      "p99": 106496.775
+    },
+    "duration_us": {
+      "n": 36546,
+      "min": 62.925,
+      "avg": 65.01675833197913,
+      "max": 99.25,
+      "p99": 67.175
+    }
+  },
+  "sd_cs": {
+    "interval_us": {
+      "n": 190,
+      "min": 1696.2,
+      "avg": 18829028.66618421,
+      "max": 59910619.15,
+      "p99": 59908543.175
+    },
+    "duration_us": {
+      "n": 191,
+      "min": 0.0,
+      "avg": 87670.07041884825,
+      "max": 93072.3,
+      "p99": 93070.075
+    }
+  },
+  "imu_capture_tail": {
+    "last_start_ns": 3654918415225,
+    "capture_end_ns": 3654920656675,
+    "silence_us": 2241.45,
+    "unobserved_20ms_releases_lower_bound": 0
+  },
+  "epoch_ns": 0,
+  "end_ns": 3654920656675,
+  "rx_framing_errors": 0,
+  "tx_framing_errors": 0,
+  "rx_lines": 0,
+  "tx_lines": 0,
+  "input": {},
+  "clock_delta_abs_us": {
+    "n": 0
+  },
+  "status": {
+    "requests": 0,
+    "replies": 0,
+    "end_to_end_us": {
+      "n": 0
+    },
+    "unanswered_tail_requests": 0
+  },
+  "commit": {
+    "requests": 0,
+    "replies": 0,
+    "end_to_end_us": {
+      "n": 0
+    },
+    "unanswered_tail_requests": 0
+  },
+  "tare": {
+    "requests": 0,
+    "replies": 0,
+    "end_to_end_us": {
+      "n": 0
+    },
+    "unanswered_tail_requests": 0
+  },
+  "portion": {
+    "requests": 0,
+    "replies": 0,
+    "end_to_end_us": {
+      "n": 0
+    },
+    "unanswered_tail_requests": 0
+  }
+}

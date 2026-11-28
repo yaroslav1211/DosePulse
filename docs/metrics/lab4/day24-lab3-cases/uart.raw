@@ -1,0 +1,190 @@
+BOOT DosePulse build=d0179a874d50422c schema=1 board=C031C6 clock=SysTick48MHz
+FIRST device=imu t=23
+IMU t=23 us=26492 r=0 moving=0
+FIRST device=adc t=30
+SD t=47 init=0
+HEART t=49 us=49759 seq=0 phase=0 stable=0 valid=5 heap=0
+FIRST device=hx t=160
+HEART t=1130 us=1130774 seq=0 phase=0 stable=0 valid=7 heap=0
+HEART t=2210 us=2210795 seq=0 phase=0 stable=0 valid=7 heap=0
+HEART t=3290 us=3290998 seq=0 phase=0 stable=0 valid=7 heap=0
+HEART t=4370 us=4370567 seq=0 phase=0 stable=0 valid=7 heap=0
+HEART t=5450 us=5450867 seq=0 phase=0 stable=0 valid=7 heap=0
+JOURNAL t=6336 ready=1 seq=0
+HEART t=6450 us=6450060 seq=0 phase=0 stable=0 valid=7 heap=0
+HEART t=7450 us=7450232 seq=0 phase=0 stable=0 valid=7 heap=0
+HEART t=8450 us=8450145 seq=0 phase=0 stable=1 valid=7 heap=0
+ACK zero-metrics t=8464
+HEART t=9450 us=9450120 seq=0 phase=0 stable=1 valid=7 heap=0
+ACK tare t=9464 lag=228 tare=0 target=0
+ACK portion t=9477 lag=5272 tare=0 target=500
+ERR command t=9489
+S 9498 3 0 500 500 55 0
+S 9717 2 500000 500 500 39 0
+S 9923 2 500000 500 500 39 0
+S 10137 2 500000 500 500 39 0
+S 10357 2 500000 500 500 39 0
+HEART t=10450 us=10450144 seq=0 phase=2 stable=0 valid=7 heap=0
+S 10577 2 500000 500 500 39 0
+S 10789 2 500000 500 500 39 0
+S 11006 2 500000 500 500 39 0
+S 11217 2 500000 500 500 39 0
+S 11423 2 500000 500 500 39 0
+HEART t=11450 us=11450009 seq=0 phase=2 stable=0 valid=7 heap=0
+S 11630 3 500000 500 500 55 0
+ACK t=11835 lag=195573 seq=1 schema=1 ms=11641 tare=0 target=500 net=500000 stable_ms=1025 result=ACCEPTED crc=0891f92f
+ERR state t=11858
+ERR command t=11864
+ERR command t=12297
+HEART t=12450 us=12450148 seq=1 phase=5 stable=0 valid=7 heap=0
+S 12717 5 500000 500 500 39 1
+ERR command t=12737
+S 12747 5 500000 500 500 39 1
+S 12964 5 0 500 500 39 1
+S 13177 5 0 500 500 39 1
+S 13398 5 0 500 500 39 1
+HEART t=13450 us=13450112 seq=1 phase=5 stable=0 valid=7 heap=0
+S 13605 5 0 500 500 39 1
+S 13817 5 0 500 500 39 1
+S 14037 1 0 500 500 39 1
+S 14247 1 0 500 500 39 1
+HEART t=14450 us=14450147 seq=1 phase=1 stable=0 valid=7 heap=0
+S 14464 1 0 500 500 39 1
+S 14677 1 0 500 500 39 1
+S 14897 1 0 500 500 55 1
+ACK portion t=14906 lag=503 tare=0 target=500
+ERR command t=14919
+S 14922 3 0 500 500 55 1
+S 15139 2 488095 500 500 39 1
+S 15357 2 488095 500 500 39 1
+HEART t=15450 us=15450252 seq=1 phase=2 stable=0 valid=7 heap=0
+S 15577 2 488095 500 500 39 1
+S 15798 2 488095 500 500 39 1
+S 16005 2 488095 500 500 39 1
+S 16217 2 488095 500 500 39 1
+S 16437 2 488095 500 500 39 1
+HEART t=16450 us=16450240 seq=1 phase=2 stable=0 valid=7 heap=0
+S 16657 2 488095 500 500 39 1
+S 16877 2 488095 500 500 39 1
+S 17098 2 488095 500 500 39 1
+S 17306 3 488095 500 500 55 1
+ACK t=17511 lag=196790 seq=2 schema=1 ms=17317 tare=0 target=500 net=488095 stable_ms=1201 result=TOLERANCE crc=fca6812f
+HEART t=17526 us=17526551 seq=2 phase=5 stable=0 valid=7 heap=0
+ERR state t=17542
+ERR command t=17548
+S 17557 5 488095 500 500 39 2
+S 17777 5 0 500 500 39 2
+S 17998 5 0 500 500 39 2
+S 18205 5 0 500 500 39 2
+S 18417 5 0 500 500 39 2
+HEART t=18526 us=18526200 seq=2 phase=5 stable=0 valid=7 heap=0
+S 18622 5 0 500 500 39 2
+S 18839 1 0 500 500 55 2
+ACK portion t=18848 lag=525 tare=0 target=500
+ERR command t=18861
+S 18865 3 0 500 500 55 2
+S 19077 3 0 500 500 55 2
+S 19290 2 490476 500 500 39 2
+S 19506 2 490476 500 500 39 2
+HEART t=19526 us=19526012 seq=2 phase=2 stable=0 valid=7 heap=0
+S 19723 2 490476 500 500 39 2
+S 19939 2 490476 500 500 39 2
+S 20157 2 490476 500 500 39 2
+S 20378 2 490476 500 500 39 2
+HEART t=20526 us=20526243 seq=2 phase=2 stable=0 valid=7 heap=0
+S 20590 2 490476 500 500 39 2
+S 20798 2 490476 500 500 39 2
+S 21006 2 490476 500 500 39 2
+S 21222 3 490476 500 500 55 2
+ACK t=21424 lag=193590 seq=3 schema=1 ms=21230 tare=0 target=500 net=490476 stable_ms=1214 result=ACCEPTED crc=7dc73420
+ERR state t=21447
+ERR command t=21457
+S 21465 5 490476 500 500 39 3
+HEART t=21526 us=21526112 seq=3 phase=5 stable=0 valid=7 heap=0
+S 21677 5 0 500 500 39 3
+S 21897 5 0 500 500 39 3
+S 22106 5 0 500 500 39 3
+S 22317 5 0 500 500 39 3
+HEART t=22526 us=22526025 seq=3 phase=5 stable=0 valid=7 heap=0
+S 22540 5 0 500 500 39 3
+S 22757 1 0 500 500 55 3
+ACK portion t=22764 lag=301 tare=0 target=500
+ERR command t=22777
+S 22781 3 0 500 500 55 3
+S 22997 3 0 500 500 55 3
+S 23206 2 509523 500 500 39 3
+S 23417 2 509523 500 500 39 3
+HEART t=23526 us=23526171 seq=3 phase=2 stable=0 valid=7 heap=0
+S 23622 2 509523 500 500 39 3
+S 23839 2 509523 500 500 39 3
+S 24057 2 509523 500 500 39 3
+S 24277 2 509523 500 500 39 3
+S 24490 2 509523 500 500 39 3
+HEART t=24526 us=24526120 seq=3 phase=2 stable=0 valid=7 heap=0
+S 24706 2 509523 500 500 39 3
+S 24917 3 509523 500 500 55 3
+ACK t=25116 lag=193490 seq=4 schema=1 ms=24923 tare=0 target=500 net=509523 stable_ms=1007 result=ACCEPTED crc=849528ae
+ERR state t=25139
+ERR command t=25147
+S 25157 5 509523 500 500 39 4
+S 25377 5 0 500 500 39 4
+HEART t=25526 us=25526148 seq=4 phase=5 stable=0 valid=7 heap=0
+S 25598 5 0 500 500 39 4
+S 25817 5 0 500 500 39 4
+S 26022 5 0 500 500 39 4
+S 26237 5 0 500 500 39 4
+S 26457 1 0 500 500 55 4
+ACK portion t=26464 lag=313 tare=0 target=500
+ERR command t=26477
+S 26482 3 0 500 500 55 4
+HEART t=26526 us=26526141 seq=4 phase=3 stable=1 valid=7 heap=0
+S 26698 3 0 500 500 55 4
+S 26906 2 511904 500 500 39 4
+S 27123 2 511904 500 500 39 4
+S 27330 2 511904 500 500 39 4
+HEART t=27526 us=27526041 seq=4 phase=2 stable=0 valid=7 heap=0
+S 27540 2 511904 500 500 39 4
+S 27748 2 511904 500 500 39 4
+S 27957 2 511904 500 500 39 4
+S 28164 2 511904 500 500 39 4
+S 28381 2 511904 500 500 39 4
+HEART t=28526 us=28526148 seq=4 phase=2 stable=0 valid=7 heap=0
+S 28597 2 511904 500 500 39 4
+S 28806 3 511904 500 500 55 4
+ACK t=29011 lag=196747 seq=5 schema=1 ms=28818 tare=0 target=500 net=511904 stable_ms=1208 result=TOLERANCE crc=cffaf529
+ERR state t=29034
+ERR command t=29043
+S 29048 5 511904 500 500 39 5
+S 29264 5 0 500 500 39 5
+S 29477 5 0 500 500 39 5
+HEART t=29526 us=29526117 seq=5 phase=5 stable=0 valid=7 heap=0
+S 29690 5 0 500 500 39 5
+S 29906 5 0 500 500 39 5
+S 30123 5 0 500 500 39 5
+S 30337 1 0 500 500 55 5
+BEGIN export t=30349 n=5
+REC t=30352 lag=0 seq=1 schema=1 ms=11641 tare=0 target=500 net=500000 stable_ms=1025 result=ACCEPTED crc=0891f92f
+REC t=30373 lag=0 seq=2 schema=1 ms=17317 tare=0 target=500 net=488095 stable_ms=1201 result=TOLERANCE crc=fca6812f
+REC t=30394 lag=0 seq=3 schema=1 ms=21230 tare=0 target=500 net=490476 stable_ms=1214 result=ACCEPTED crc=7dc73420
+REC t=30415 lag=0 seq=4 schema=1 ms=24923 tare=0 target=500 net=509523 stable_ms=1007 result=ACCEPTED crc=849528ae
+REC t=30436 lag=0 seq=5 schema=1 ms=28818 tare=0 target=500 net=511904 stable_ms=1208 result=TOLERANCE crc=cffaf529
+END export t=30457 n=5 lag=109618
+MET t=30465 us=21997073 busy_us=8629057 stack=816 heap=0 rx_lost=0 rx_error=0 bus_error=0 imu_edges=0 clock_fix=987 clock_back_us=965
+MET task=loop n=45746 min=225 avg=444 max=121736 period=0 pmin=258 pavg=480 pmax=121774 late=0 missed=0
+MET task=imu n=1055 min=4952 avg=5958 max=6020 period=20000 pmin=9416 pavg=20854 pmax=121772 late=19111 missed=45
+MET task=hx n=220 min=41 avg=198 max=256 period=100000 pmin=59730 pavg=99989 pmax=126457 late=46463 missed=0
+MET task=adc n=220 min=94 avg=102 max=109 period=100000 pmin=59574 pavg=99990 pmax=126414 late=46755 missed=0
+MET task=dt n=215 min=0 avg=888 max=937 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=cmd n=214 min=45 avg=2385 max=5867 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=tx n=161 min=2202 avg=5324 max=15468 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=sd_init n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=scan n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=write n=5 min=94235 avg=94267 max=94289 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=verify n=5 min=91170 avg=91187 max=91196 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=export n=6 min=4209 avg=12740 max=14527 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=unload n=45747 min=0 avg=77 max=116 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET reply_us n=123 min=102 avg=1779 max=10965
+MET commit_us n=5 min=208482 avg=210262 max=211871
+MET export_us n=1 min=113755 avg=113755 max=113755
+MET end
+HEAR

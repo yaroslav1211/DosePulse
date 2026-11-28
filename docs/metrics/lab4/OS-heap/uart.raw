@@ -1,0 +1,2 @@
+BOOT DosePulse OS_DIAG=8 tick=1000 heap=64 check=2
+FATAL malloc_failed

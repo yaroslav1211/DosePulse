@@ -1,0 +1,40 @@
+{
+  "expected_build_id": "d0179a874d50422c",
+  "rtos": false,
+  "port": 48505,
+  "gdb_port": 0,
+  "fixture": true,
+  "boot_delay_ms": 0,
+  "vcd_channels": [
+    "nucleo:PA3",
+    "nucleo:PA7",
+    "nucleo:PA6",
+    "stim:EVENT",
+    "nucleo:PB0",
+    "nucleo:PA2",
+    "nucleo:PA4",
+    "nucleo:PA10"
+  ],
+  "capture_plan": "full",
+  "sha256": {
+    "firmware.elf": "fad0f8a97d985e841f00f5a25209a22c61a51a3a7e6f38c0c88af6712044c7ad",
+    "firmware.hex": "47bd3134ba5628c1fe50d2190c456dc92613c3f58f9f56935aef31e66b8656b3",
+    "firmware.map": "858a2b32b993a19fc005cb8e237dcd6212e02a2fa4ce47f59f840b361d449921",
+    "initial_card": "12d1389a4cb314dc3c0c7f5a4a92b1593f1581ba7bc6fb00d1e3f96f07367224",
+    "chip_header": "f72cbb878f7b54017b3eae0450a410905759934e00fbb508cad198951a016c57",
+    "fixture": "e470bf21b8b5da810ae1fd9f50c9b1d775049d5b5850249e7325a156d7e843d6"
+  },
+  "recovery_expected_seq": 63,
+  "fault_input": {
+    "source_own_measured_card": "Lab04/runs/day24-lab3-S3-cap10M/card.img",
+    "source_sha256": "994e44f7295374fb432dc53e2c2847b51fcdf013c26040bd85e53a9f8771e511",
+    "corrupt_byte_offset": 2129428,
+    "xor": 1,
+    "before": 32,
+    "after": 33,
+    "expected_recovery_seq": 63,
+    "seed_sha256": "12d1389a4cb314dc3c0c7f5a4a92b1593f1581ba7bc6fb00d1e3f96f07367224",
+    "scope": "input fault injection;not measured recovery outcome"
+  },
+  "timing_reference": "VCD+HALms"
+}

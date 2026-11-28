@@ -43,6 +43,17 @@ int main(void){
  q=(dp_quality){0};m=(dp_motion){.accel_mg={0,0,1000}};
  for(unsigned i=0;i<12;i++){dp_quality_motion(&q,&m,true,i*100);dp_quality_mass(&q,(int32_t)(i%2)*10000,true,i*100);}
  assert(!dp_quality_stable(&q,1199));
+ /* A fault one millisecond before completing the window must not reuse it. */
+ for(unsigned fault=0;fault<2;fault++){
+  dp_quality interrupted=q;
+  if(fault)dp_quality_mass(&interrupted,0,false,1199);
+  else dp_quality_motion(&interrupted,&m,false,1199);
+  dp_quality_motion(&interrupted,&m,true,1200);
+  dp_quality_mass(&interrupted,0,true,1200);
+  assert(!dp_quality_stable(&interrupted,1200));
+  fill(&interrupted,1210,0);
+  assert(dp_quality_stable(&interrupted,2510));
+ }
  dp_quality_motion(&q,&m,true,1200);dp_quality_mass(&q,0,true,1200);
  assert(dp_quality_stable(&q,1200));
  dp_quality_motion(&q,&m,false,1201);assert(!dp_quality_stable(&q,1201));

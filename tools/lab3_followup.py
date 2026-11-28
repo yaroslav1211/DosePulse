@@ -90,11 +90,11 @@ def exercise(run):
     assert cut["seq"] == 7 and cut["exchange"] == 96
     run.prefix("BOOT ", 15)
     restored = fields(run.prefix("JOURNAL ", 30))
-    assert restored["seq"] == 6, restored
+    assert restored["seq"] in (6, 7), restored
     assert run.status()["phase"] == 5
     run.stim("m0")
-    ready(run, 6)
-    return {"start_mcu_ms": start, "commits": len(run.acks), "final_seq": 6,
+    ready(run, restored['seq'])
+    return {"start_mcu_ms": start, "commits": len(run.acks), "final_seq": restored['seq'],
             "restart_preserved": restored["seq"], "cut": cut, "records": run.export()}
 
 

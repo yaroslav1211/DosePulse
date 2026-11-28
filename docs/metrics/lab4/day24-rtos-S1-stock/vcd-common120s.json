@@ -1,0 +1,92 @@
+{
+  "imu": {
+    "interval_us": {
+      "n": 5999,
+      "min": 19999.425,
+      "avg": 19999.58453908985,
+      "max": 20006.575,
+      "p99": 19999.6
+    },
+    "duration_us": {
+      "n": 6000,
+      "min": 6030.125,
+      "avg": 6041.7176625,
+      "max": 6076.125,
+      "p99": 6047.475
+    }
+  },
+  "hx": {
+    "interval_us": {
+      "n": 1199,
+      "min": 99972.925,
+      "avg": 99997.93188073394,
+      "max": 100018.15,
+      "p99": 100009.425
+    },
+    "duration_us": {
+      "n": 1200,
+      "min": 119.75,
+      "avg": 120.14118749999999,
+      "max": 120.25,
+      "p99": 120.25
+    }
+  },
+  "adc": {
+    "interval_us": {
+      "n": 1199,
+      "min": 99973.175,
+      "avg": 99997.93813594662,
+      "max": 100017.9,
+      "p99": 100009.675
+    },
+    "duration_us": {
+      "n": 1200,
+      "min": 64.675,
+      "avg": 64.675,
+      "max": 64.675,
+      "p99": 64.675
+    }
+  },
+  "sd_cs": {
+    "interval_us": {
+      "n": 0
+    },
+    "duration_us": {
+      "n": 0
+    }
+  },
+  "imu_capture_tail": {
+    "last_start_ns": 187430668025,
+    "capture_end_ns": 187450283625,
+    "silence_us": 19615.6,
+    "unobserved_20ms_releases_lower_bound": 0
+  },
+  "epoch_ns": 13405802755.555555,
+  "end_ns": 133405802755.55556,
+  "rx_framing_errors": 0,
+  "tx_framing_errors": 0,
+  "rx_lines": 4,
+  "tx_lines": 230,
+  "input": {},
+  "clock_delta_abs_us": {
+    "n": 119,
+    "min": 0.8499999999767169,
+    "avg": 20.388235294080083,
+    "max": 40.574999999953434,
+    "p99": 37.074999999953434
+  },
+  "status": {
+    "requests": 0,
+    "replies": 0,
+    "end_to_end_us": {
+      "n": 0
+    }
+  },
+  "commit": {
+    "requests": 0,
+    "replies": 0,
+    "end_to_end_us": {
+      "n": 0
+    }
+  }
+}

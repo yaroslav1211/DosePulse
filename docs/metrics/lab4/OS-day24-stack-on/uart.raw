@@ -1,0 +1,2 @@
+BOOT DosePulse OS_DIAG=4 tick=1000 heap=256 check=2
+FATAL stack load

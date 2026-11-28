@@ -1,0 +1,104 @@
+BOOT DosePulse build=dp4-pollirq schema=1 board=C031C6 clock=SysTick48MHz
+FIRST device=imu t=23
+IMU t=23 us=25000 r=0 moving=0
+FIRST device=adc t=30
+HEART t=32 us=32000 seq=0 phase=0 stable=0 valid=5 heap=0
+SD t=79 init=0
+S 95 0 0 500 0 6 0
+FIRST device=hx t=194
+S 197 0 0 500 0 7 0
+S 215 0 0 500 0 7 0
+S 220 0 0 500 0 7 0
+S 225 0 0 500 0 7 0
+S 236 0 0 500 0 7 0
+S 241 0 0 500 0 7 0
+S 246 0 0 500 0 7 0
+S 257 0 0 500 0 7 0
+S 262 0 0 500 0 7 0
+S 267 0 0 500 0 7 0
+S 278 0 0 500 0 7 0
+S 283 0 0 500 0 7 0
+S 288 0 0 500 0 7 0
+S 300 0 0 500 0 7 0
+S 305 0 0 500 0 7 0
+S 316 0 0 500 0 7 0
+S 321 0 0 500 0 7 0
+S 326 0 0 500 0 7 0
+S 337 0 0 500 0 7 0
+S 342 0 0 500 0 7 0
+S 347 0 0 500 0 7 0
+S 358 0 0 500 0 7 0
+S 363 0 0 500 0 7 0
+S 368 0 0 500 0 7 0
+S 379 0 0 500 0 7 0
+S 384 0 0 500 0 7 0
+S 395 0 0 500 0 7 0
+S 401 0 0 500 0 7 0
+S 406 0 0 500 0 7 0
+S 420 0 0 500 0 7 0
+S 425 0 0 500 0 7 0
+S 436 0 0 500 0 7 0
+S 441 0 0 500 0 7 0
+S 446 0 0 500 0 7 0
+ERR overflow t=457
+ERR length t=459
+S 463 0 0 500 0 7 0
+S 468 0 0 500 0 7 0
+S 479 0 0 500 0 7 0
+ERR overflow t=484
+ERR length t=486
+S 496 0 0 500 0 7 0
+S 502 0 0 500 0 7 0
+S 507 0 0 500 0 7 0
+S 518 0 0 500 0 7 0
+S 523 0 0 500 0 7 0
+S 528 0 0 500 0 7 0
+S 539 0 0 500 0 7 0
+HEART t=1035 us=1035000 seq=0 phase=0 stable=0 valid=7 heap=0
+HEART t=2035 us=2035000 seq=0 phase=0 stable=1 valid=7 heap=0
+ERR command t=2045
+MET t=2255 us=2255000 busy_us=2247000 stack=588 heap=0 rx_lost=74 rx_error=0 bus_error=0 imu_edges=0 clock_fix=0 clock_back_us=0
+MET task=loop n=1240 min=0 avg=258 max=15000 period=0 pmin=1000 pavg=1792 pmax=102000 late=0 missed=0
+MET task=imu n=112 min=6000 avg=6080 max=13000 period=20000 pmin=10000 pavg=20531 pmax=99000 late=19000 missed=3
+MET task=hx n=24 min=0 avg=0 max=0 period=100000 pmin=21000 pavg=99391 pmax=165000 late=85000 missed=0
+MET task=adc n=24 min=0 avg=41 max=1000 period=100000 pmin=19000 pavg=99391 pmax=167000 late=87000 missed=0
+MET task=dt n=23 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=cmd n=50 min=0 avg=5700 max=11000 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=tx n=66 min=2000 avg=7303 max=24000 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=sd_init n=1 min=32000 avg=32000 max=32000 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=scan n=9 min=105000 avg=225222 max=472000 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=write n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=verify n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=export n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=unload n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET reply_us n=49 min=0 avg=125938 max=294000
+MET commit_us n=0 min=0 avg=0 max=0
+MET export_us n=0 min=0 avg=0 max=0
+MET end
+S 2562 0 0 500 0 23 0
+MET t=2575 us=2575000 busy_us=2567000 stack=588 heap=0 rx_lost=74 rx_error=0 bus_error=0 imu_edges=0 clock_fix=0 clock_back_us=0
+MET task=loop n=1250 min=0 avg=499 max=300000 period=0 pmin=1000 pavg=2034 pmax=301000 late=0 missed=0
+MET task=imu n=128 min=6000 avg=6070 max=13000 period=20000 pmin=10000 pavg=20464 pmax=99000 late=19000 missed=3
+MET task=hx n=27 min=0 avg=0 max=0 period=100000 pmin=21000 pavg=99461 pmax=165000 late=85000 missed=0
+MET task=adc n=27 min=0 avg=37 max=1000 period=100000 pmin=19000 pavg=99461 pmax=167000 late=87000 missed=0
+MET task=dt n=26 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=cmd n=52 min=0 avg=11326 max=300000 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=tx n=85 min=2000 avg=9235 max=24000 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=sd_init n=1 min=32000 avg=32000 max=32000 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=scan n=9 min=105000 avg=225222 max=472000 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=write n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=verify n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=export n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=unload n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET reply_us n=51 min=0 avg=121117 max=294000
+MET commit_us n=0 min=0 avg=0 max=0
+MET export_us n=0 min=0 avg=0 max=0
+MET end
+OS tick=1000 switches=5063 tx_error=0 heap_total=256 free=248 min=232
+OS sensor_stage=5 loops=1922 due=2889000 period=20000
+Q mass=2729 motion=2895 since=315 n=10 raw=0 valid=1/1
+TASK name=sensor priority=3 free_words=92 runtime_ms=917 state=2
+TASK name=control priority=2 free_words=162 runtime_ms=668 state=0
+TASK name=storage priority=1 free_words=118 runtime_ms=1332 state=1
+TASK name=IDLE priority=0 free_words=44 runtime_ms=8 state=1
+OS end

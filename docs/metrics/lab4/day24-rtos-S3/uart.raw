@@ -1,0 +1,37 @@
+BOOT DosePulse build=dp4-pollirq schema=1 board=C031C6 clock=SysTick48MHz
+FIRST device=imu t=23
+IMU t=23 us=25000 r=0 moving=0
+FIRST device=adc t=30
+HEART t=32 us=32000 seq=0 phase=0 stable=0 valid=5 heap=0
+SD t=78 init=0
+OS tick=1000 switches=111 tx_error=0 heap_total=256 free=248 min=232
+OS sensor_stage=5 loops=50 due=109000 period=20000
+FIRST device=hx t=115
+Q mass=96 motion=115 since=0 n=0 raw=0 valid=1/1
+TASK name=sensor priority=3 free_words=92 runtime_ms=66 state=2
+TASK name=control priority=2 free_words=176 runtime_ms=41 state=0
+TASK name=storage priority=1 free_words=118 runtime_ms=29 state=1
+TASK name=IDLE priority=0 free_words=44 runtime_ms=1 state=1
+OS end
+HEART t=1035 us=1035000 seq=4 phase=0 stable=0 valid=7 heap=0
+HEART t=2035 us=2035000 seq=8 phase=0 stable=1 valid=7 heap=0
+HEART t=3035 us=3035000 seq=13 phase=0 stable=1 valid=7 heap=0
+HEART t=4035 us=4035000 seq=18 phase=0 stable=1 valid=7 heap=0
+HEART t=5035 us=5035000 seq=23 phase=0 stable=1 valid=7 heap=0
+HEART t=6035 us=6035000 seq=28 phase=0 stable=1 valid=7 heap=0
+HEART t=7035 us=7035000 seq=32 phase=0 stable=1 valid=7 heap=0
+HEART t=8035 us=8035000 seq=32 phase=0 stable=1 valid=7 heap=0
+HEART t=9035 us=9035000 seq=32 phase=0 stable=1 valid=7 heap=0
+HEART t=10035 us=10035000 seq=32 phase=0 stable=1 valid=7 heap=0
+HEART t=11035 us=11035000 seq=32 phase=0 stable=1 valid=7 heap=0
+HEART t=12035 us=12035000 seq=32 phase=0 stable=1 valid=7 heap=0
+HEART t=13035 us=13035000 seq=32 phase=0 stable=1 valid=7 heap=0
+JOURNAL t=13458 ready=1 seq=32
+ACK zero-metrics t=13475
+HEART t=14035 us=14035000 seq=32 phase=5 stable=1 valid=7 heap=0
+S 14046 5 0 500 500 55 32
+S 14075 5 0 500 500 55 32
+S 14175 5 0 500 500 55 32
+S 14275 5 0 500 500 55 32
+S 14375 5 0 500 500 55 32
+S 14479 1 0 500 500 55 32

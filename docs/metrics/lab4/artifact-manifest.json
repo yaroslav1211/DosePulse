@@ -1,0 +1,794 @@
+{
+  "docs/metrics/lab4/README.md": {
+    "bytes": 3020,
+    "sha256": "b6f6d069c0f3e609f19ce5826d6c888da4fe5ca89795b372419a90895db35e53"
+  },
+  "docs/metrics/lab4/comparison-results.json": {
+    "bytes": 886,
+    "sha256": "31531a5d93c8cc2adb812f2077707ab8d7580aaa120dfd91d46980dfd052906e"
+  },
+  "docs/metrics/lab4/day24-rtos-cases/collector-source.sha256.json": {
+    "bytes": 533,
+    "sha256": "4d6b08bffb4fc59b5fa09316c559d2597e1defa16d528b4eca7e736623f1548a"
+  },
+  "docs/metrics/lab4/day24-rtos-cases/component.result.json": {
+    "bytes": 1422,
+    "sha256": "0a02ee6dc2e4e96d44957f97c9aa6b44b885257af9763697a6660b2685a38141"
+  },
+  "docs/metrics/lab4/day24-rtos-cases/uart.raw": {
+    "bytes": 752,
+    "sha256": "37fd956b4b5054931e6696f08697629a55db32ec9094c0601f389dd17ef417ae"
+  },
+  "docs/metrics/lab4/day24-rtos-cases/inputs.json": {
+    "bytes": 936,
+    "sha256": "e5222a8e863cd72be3ca7c492706ac4a46d2e104e5a642b528fbf61aa104a8b8"
+  },
+  "docs/metrics/lab4/day24-rtos-cases/host.jsonl": {
+    "bytes": 69,
+    "sha256": "42219c7d07fe598e276f55c07eb00bfd63ae147d69acf1b657ddb41671529c6e"
+  },
+  "docs/metrics/lab4/day24-rtos-S2-frozen/S2.result.json": {
+    "bytes": 1478,
+    "sha256": "586d6a4521848cfc4f55861df0b0a2fe26fb626d9042fed75cb6c40ce9132d64"
+  },
+  "docs/metrics/lab4/day24-rtos-S2-frozen/collector-source.sha256.json": {
+    "bytes": 533,
+    "sha256": "a5989cfec2f4d72d0813c425b89ad5df9678a9da5e5cb968038f37fe9c1ebb44"
+  },
+  "docs/metrics/lab4/day24-rtos-S2-frozen/uart.raw": {
+    "bytes": 752,
+    "sha256": "37fd956b4b5054931e6696f08697629a55db32ec9094c0601f389dd17ef417ae"
+  },
+  "docs/metrics/lab4/day24-rtos-S2-frozen/inputs.json": {
+    "bytes": 1033,
+    "sha256": "49f2a517d8f594e666424d4c22986c681bb715211f7b01713504e49f18ec8806"
+  },
+  "docs/metrics/lab4/day24-rtos-S2-frozen/host.jsonl": {
+    "bytes": 67,
+    "sha256": "fa9b29c3d0a000704e2d06e1209c1cd66f39ee243f169aea0ef505f01acd5dfa"
+  },
+  "docs/metrics/lab4/day24-rtos-cut-and-sweep/collector-source.sha256.json": {
+    "bytes": 533,
+    "sha256": "651bff6c78cd91558f11eda87d40eb038e83a6d7882e9b979cfd68c146e6c928"
+  },
+  "docs/metrics/lab4/day24-rtos-cut-and-sweep/component.result.json": {
+    "bytes": 1809,
+    "sha256": "7788eddb872df32f4e4f6d5599ae82e3e4962ea531610abe8c55deabee94bbc9"
+  },
+  "docs/metrics/lab4/day24-rtos-cut-and-sweep/uart.raw": {
+    "bytes": 755,
+    "sha256": "513f6d9c1a8ea067bca0ece61302bc8f267a810ee614f737e2ee9e15707111f5"
+  },
+  "docs/metrics/lab4/day24-rtos-cut-and-sweep/inputs.json": {
+    "bytes": 936,
+    "sha256": "e5222a8e863cd72be3ca7c492706ac4a46d2e104e5a642b528fbf61aa104a8b8"
+  },
+  "docs/metrics/lab4/day24-rtos-cut-and-sweep/host.jsonl": {
+    "bytes": 68,
+    "sha256": "88e031571222a566b88d1354a429ad40916c14bfd8a6ecdd94d516cc749e23ba"
+  },
+  "docs/metrics/lab4/OS-stack-off/result.json": {
+    "bytes": 506,
+    "sha256": "b49cac428bb12583013be9c5fcf589dc5f9bddd952ac3c2e74c2b028383544ec"
+  },
+  "docs/metrics/lab4/OS-stack-off/vcd-result.json": {
+    "bytes": 414,
+    "sha256": "6eceaab5af56ee702806818e27c844ff5595fbc9a7991551201c18bf9f4be98f"
+  },
+  "docs/metrics/lab4/OS-stack-off/uart.raw": {
+    "bytes": 83,
+    "sha256": "ba0b0ffd63eac2e983c2db5f934f05f45d02ae0a9966d7a6f95790322edf4a92"
+  },
+  "docs/metrics/lab4/OS-mutex/result.json": {
+    "bytes": 2153,
+    "sha256": "1b626a266eebb885a9d47e62f7a598733da9fb635f4f39df7ab5240afe121654"
+  },
+  "docs/metrics/lab4/OS-mutex/vcd-result.json": {
+    "bytes": 411,
+    "sha256": "129ed868dd0d66b53f57c5c2e20df81b16658caaf070230b2c3fb2b570828696"
+  },
+  "docs/metrics/lab4/OS-mutex/uart.raw": {
+    "bytes": 1479,
+    "sha256": "1c7ea18392d6bbf3b3050064d1871772610de15844fc892453715bd496b8da61"
+  },
+  "docs/metrics/lab4/day24-rtos-crc-recovery/cases.result.json": {
+    "bytes": 1613,
+    "sha256": "85c892c85dd9563e02a6e2b12d78f82e7d66d4a0f32cc40bd193f085e2568299"
+  },
+  "docs/metrics/lab4/day24-rtos-crc-recovery/collector-source.sha256.json": {
+    "bytes": 533,
+    "sha256": "a5989cfec2f4d72d0813c425b89ad5df9678a9da5e5cb968038f37fe9c1ebb44"
+  },
+  "docs/metrics/lab4/day24-rtos-crc-recovery/uart.raw": {
+    "bytes": 523,
+    "sha256": "9c1835adfe8249265583caa838102be229de8c09de5617921587d054be83f86d"
+  },
+  "docs/metrics/lab4/day24-rtos-crc-recovery/inputs.json": {
+    "bytes": 1394,
+    "sha256": "ce54b6e74ed11334c58c67e87146629ca83a30c0581622e765bb02db57706dc4"
+  },
+  "docs/metrics/lab4/day24-rtos-crc-recovery/host.jsonl": {
+    "bytes": 68,
+    "sha256": "c530f26025cd749eba8121c712ac3ce8e700d83b8c9cb53ed0ee167daa882e05"
+  },
+  "docs/metrics/lab4/day24-rtos-S3/vcd-result.json": {
+    "bytes": 1874,
+    "sha256": "a5c3ac735fa00ebdc99e8f84bbadb217ae074fa210605411d082b9a9f0a6fd94"
+  },
+  "docs/metrics/lab4/day24-rtos-S3/vcd-final.json": {
+    "bytes": 1875,
+    "sha256": "c0c77f443ee7a454f1727901742e5e17d2f1fe1c3af81f47698d24f0ea435665"
+  },
+  "docs/metrics/lab4/day24-rtos-S3/uart.raw": {
+    "bytes": 1816,
+    "sha256": "88d7d790f4fa85f67d5279629f6f2c66b7a6f9f12e619889e1a785e9023a3370"
+  },
+  "docs/metrics/lab4/day24-rtos-S3/inputs.json": {
+    "bytes": 1000,
+    "sha256": "39b049510be58f416db5b4c3ac581ffc15e59d8c20622d7f149bc062a912d9df"
+  },
+  "docs/metrics/lab4/day24-rtos-S3/s3.result.json": {
+    "bytes": 1340,
+    "sha256": "a15b0d424e4c59bebe43c12a3a8a026903a1ef2e4c7fa3ddc006d04a1cd83a06"
+  },
+  "docs/metrics/lab4/day24-rtos-S3/host.jsonl": {
+    "bytes": 11676,
+    "sha256": "7140e25fb4c5c4c3b3ad4c1a217571df71d795fd4401b3a48166f1d915ce1e31"
+  },
+  "docs/metrics/lab4/OS-heap/result.json": {
+    "bytes": 482,
+    "sha256": "accdc98e708232ed579e1570c304274abb96adcd254c5f577690293acc24f332"
+  },
+  "docs/metrics/lab4/OS-heap/vcd-result.json": {
+    "bytes": 407,
+    "sha256": "6a5e6d145ddc0da4b93281674243b824d5ce75ecf192f293aa00790c2e855809"
+  },
+  "docs/metrics/lab4/OS-heap/uart.raw": {
+    "bytes": 73,
+    "sha256": "57dd7c7d896602c42f3d4905db90b3121eb715d827020845bc029c352ba9e612"
+  },
+  "docs/metrics/lab4/day24-rtos-S1-oswindow/collector-source.sha256.json": {
+    "bytes": 533,
+    "sha256": "a5989cfec2f4d72d0813c425b89ad5df9678a9da5e5cb968038f37fe9c1ebb44"
+  },
+  "docs/metrics/lab4/day24-rtos-S1-oswindow/s1.result.json": {
+    "bytes": 7331,
+    "sha256": "261bb38e62d31b08fecde3c8169e0d23704f74fb65cb152afa827bbbae450538"
+  },
+  "docs/metrics/lab4/day24-rtos-S1-oswindow/uart.raw": {
+    "bytes": 11457,
+    "sha256": "0d94b05d9c90279ec2a0a6a2068be39d0c3bd1f966fc8b6f102e53d7f4fab953"
+  },
+  "docs/metrics/lab4/day24-rtos-S1-oswindow/inputs.json": {
+    "bytes": 838,
+    "sha256": "546d860b9d1c54ea9a8c9ac230cde2f78b04370ad25cd6923f0fd0d6067d9626"
+  },
+  "docs/metrics/lab4/day24-rtos-S1-oswindow/host.jsonl": {
+    "bytes": 295,
+    "sha256": "8fbc13907404919d8397d944c88d86ad84059b2672b94490a4dcb04d70358fb4"
+  },
+  "docs/metrics/lab4/day24-lab3-rehearsal/collector-source.sha256.json": {
+    "bytes": 533,
+    "sha256": "a5989cfec2f4d72d0813c425b89ad5df9678a9da5e5cb968038f37fe9c1ebb44"
+  },
+  "docs/metrics/lab4/day24-lab3-rehearsal/rehearsal.result.json": {
+    "bytes": 7058,
+    "sha256": "bc43c02623001b78d0ecf11e7213e746729f83dca1830f59f88459bdeb675eeb"
+  },
+  "docs/metrics/lab4/day24-lab3-rehearsal/uart.raw": {
+    "bytes": 20763,
+    "sha256": "f6c392b59be13349934880398cb8042b3baf8375061574706306b8f1418e3dbc"
+  },
+  "docs/metrics/lab4/day24-lab3-rehearsal/inputs.json": {
+    "bytes": 942,
+    "sha256": "08c6683e62f18e032570b91b90601f28bbb8b69a7c6bfbb5a24c420c394989c1"
+  },
+  "docs/metrics/lab4/day24-lab3-rehearsal/host.jsonl": {
+    "bytes": 3657,
+    "sha256": "2d8ecae4707b8cd634f223114bd003f73e263c02fe072b67235dfc29db4defc5"
+  },
+  "docs/metrics/lab4/day24-lab3-S3-UART/uart-vcd.result.json": {
+    "bytes": 7404,
+    "sha256": "1f3d2e10e5fe69f3ea09c023748b855a37184219dd583cba732d27f0d2e2c8a0"
+  },
+  "docs/metrics/lab4/day24-lab3-S3-UART/vcd-result.json": {
+    "bytes": 2082,
+    "sha256": "4ca9c6c812588fc46b4f5169c1f61881a7c56e885ecb1389ecb74322dc12c3bb"
+  },
+  "docs/metrics/lab4/day24-lab3-S3-UART/uart.raw": {
+    "bytes": 53468,
+    "sha256": "4a9ef4aa717b6a17f986158097084c81125fe4053ad253e6b340aadd546f2419"
+  },
+  "docs/metrics/lab4/day24-lab3-S3-UART/inputs.json": {
+    "bytes": 942,
+    "sha256": "ba8756ea2db767e6299cf2f4cdb914755346d021dbbbff045b949a35a0f1ba7f"
+  },
+  "docs/metrics/lab4/day24-lab3-S3-UART/host.jsonl": {
+    "bytes": 16375,
+    "sha256": "6218a020f1b486d4cc2c8b208cbe690a4fdc9481ffc2c4b8ff337c1b5d84674f"
+  },
+  "docs/metrics/lab4/OS-binary/result.json": {
+    "bytes": 2218,
+    "sha256": "f52c379ab3a50a8082cd873630f866b9fe22088d9bb309ec27c33d505a5b5622"
+  },
+  "docs/metrics/lab4/OS-binary/vcd-result.json": {
+    "bytes": 412,
+    "sha256": "5c85536b2a03712b0171aadeaf353fafdb49e9ad89b0fae98bd2b2eeae6177b8"
+  },
+  "docs/metrics/lab4/OS-binary/uart.raw": {
+    "bytes": 1539,
+    "sha256": "faa6c001d690ee1da3d417a9c81c17dbab57e49753d34cefbc40efa00f3c7288"
+  },
+  "docs/metrics/lab4/OS-queue/result.json": {
+    "bytes": 544,
+    "sha256": "0d50c25f6310e2f1cd2dec4da00259725330a010481d22413a1c91870248f3dc"
+  },
+  "docs/metrics/lab4/OS-queue/vcd-result.json": {
+    "bytes": 410,
+    "sha256": "b730b87451cbbc8dce2045814f34b73701665103ab28af4847f4b1c2066657ed"
+  },
+  "docs/metrics/lab4/OS-queue/uart.raw": {
+    "bytes": 131,
+    "sha256": "ece37bcf0665fc8eadc1bd54b1352b239918343873ec8a0f22c69774ededea05"
+  },
+  "docs/metrics/lab4/day24-lab3-cut-and-sweep/collector-source.sha256.json": {
+    "bytes": 533,
+    "sha256": "651bff6c78cd91558f11eda87d40eb038e83a6d7882e9b979cfd68c146e6c928"
+  },
+  "docs/metrics/lab4/day24-lab3-cut-and-sweep/component.result.json": {
+    "bytes": 38155,
+    "sha256": "c9fa311496fff0d5dc723b150f692fdfc6a3b3f4e29a7a8e0c40a7a2bf79cd49"
+  },
+  "docs/metrics/lab4/day24-lab3-cut-and-sweep/uart.raw": {
+    "bytes": 47912,
+    "sha256": "a69b055bd221035ab944cfcc18d0bd91e38d9d2f997d01826a1553c53fa19c85"
+  },
+  "docs/metrics/lab4/day24-lab3-cut-and-sweep/inputs.json": {
+    "bytes": 942,
+    "sha256": "08c6683e62f18e032570b91b90601f28bbb8b69a7c6bfbb5a24c420c394989c1"
+  },
+  "docs/metrics/lab4/day24-lab3-cut-and-sweep/host.jsonl": {
+    "bytes": 92121,
+    "sha256": "f5bcbb28f401bc30957f4b6a4b3edbb8dde09e9d070a0b3ba12bf9dcd2d0c604"
+  },
+  "docs/metrics/lab4/day24-rtos-faults-ready/collector-source.sha256.json": {
+    "bytes": 533,
+    "sha256": "baa0dbca6e017c148c2b84c718c24509fdb86ab83c9d06171728607ffc9cbf09"
+  },
+  "docs/metrics/lab4/day24-rtos-faults-ready/component.result.json": {
+    "bytes": 2029,
+    "sha256": "2d5a254c39066b0761c10cad15caa74960ea4dc1661acb800a1478f93fe5361f"
+  },
+  "docs/metrics/lab4/day24-rtos-faults-ready/uart.raw": {
+    "bytes": 1280,
+    "sha256": "8bb61a87d7d6306d35d95d2900b76d864ed113dc390e90e0983653d8d262c705"
+  },
+  "docs/metrics/lab4/day24-rtos-faults-ready/inputs.json": {
+    "bytes": 1013,
+    "sha256": "93a18032e2ba9d66d67ebe1a60d658d5e680c5173cb8e3180303da3774b1d69a"
+  },
+  "docs/metrics/lab4/day24-rtos-faults-ready/host.jsonl": {
+    "bytes": 1080,
+    "sha256": "192e99ee9b46cc8c0e0cd5de06abae70242e9e5f2bfe2d5f38c6dec0b5b93216"
+  },
+  "docs/metrics/lab4/day24-lab3-uart-forced/collector-source.sha256.json": {
+    "bytes": 533,
+    "sha256": "a5989cfec2f4d72d0813c425b89ad5df9678a9da5e5cb968038f37fe9c1ebb44"
+  },
+  "docs/metrics/lab4/day24-lab3-uart-forced/component.result.json": {
+    "bytes": 9999,
+    "sha256": "20fa0fbe9a2682f8f8bcc21c95929c60af8caab692c118bab0078142c4184d27"
+  },
+  "docs/metrics/lab4/day24-lab3-uart-forced/vcd-final.json": {
+    "bytes": 1988,
+    "sha256": "9d6ce22a4dcff60749de29e94c714b8bade880caf1067fdd02c760e645d1d85d"
+  },
+  "docs/metrics/lab4/day24-lab3-uart-forced/uart.raw": {
+    "bytes": 4334,
+    "sha256": "0a682243e6eb412c91dc34030fa300f48bff18e3d635cb66cf238065bef90b2d"
+  },
+  "docs/metrics/lab4/day24-lab3-uart-forced/inputs.json": {
+    "bytes": 938,
+    "sha256": "dd6fed010a539484468b6c7fe263b7178b8ce8bf7cc96b87b0ce01de08842a5f"
+  },
+  "docs/metrics/lab4/day24-lab3-uart-forced/host.jsonl": {
+    "bytes": 1440,
+    "sha256": "8709421b758b369aba179ec2ffd1f1921777b04ab7f0204b9f8d7d65bb403508"
+  },
+  "docs/metrics/lab4/day24-rtos-uart-forced/collector-source.sha256.json": {
+    "bytes": 533,
+    "sha256": "a5989cfec2f4d72d0813c425b89ad5df9678a9da5e5cb968038f37fe9c1ebb44"
+  },
+  "docs/metrics/lab4/day24-rtos-uart-forced/component.result.json": {
+    "bytes": 10739,
+    "sha256": "185c70292a04f1773768c5ead6d68379ff25d512f70361d53798d64ce7bb93d4"
+  },
+  "docs/metrics/lab4/day24-rtos-uart-forced/vcd-final.json": {
+    "bytes": 1920,
+    "sha256": "847827adefd8bead345e3c22940f210228ec3ca10fcb3a3b22f491e23d9dc6cc"
+  },
+  "docs/metrics/lab4/day24-rtos-uart-forced/uart.raw": {
+    "bytes": 4876,
+    "sha256": "4d8b0f142d65db2ee8ac04bae898eaf7d555a565b3c764535861a37595d72315"
+  },
+  "docs/metrics/lab4/day24-rtos-uart-forced/inputs.json": {
+    "bytes": 932,
+    "sha256": "2c9fa25360b700358f20fb42309919336e28f00df027844ee0b21fe70c3e001f"
+  },
+  "docs/metrics/lab4/day24-rtos-uart-forced/host.jsonl": {
+    "bytes": 1509,
+    "sha256": "1bf6540ce069f7a12031844e1c1c957b77d7995b3e3d52151afe47ab857883a5"
+  },
+  "docs/metrics/lab4/day24-lab3-S3-cap10M/vcd-result.json": {
+    "bytes": 2558,
+    "sha256": "23c6fb40f953fedccc5d78c274527fa5dbdb4f21f0ebedf95480545ef863646e"
+  },
+  "docs/metrics/lab4/day24-lab3-S3-cap10M/vcd-final.json": {
+    "bytes": 3270,
+    "sha256": "bc1ef1c26aa47f24d3649706d1d5a18c6e96ddc311ebb120488f9a8f01316d4c"
+  },
+  "docs/metrics/lab4/day24-lab3-S3-cap10M/uart.raw": {
+    "bytes": 549328,
+    "sha256": "589c986484cd6040cd650de7f2a05a21fe3c441415743a70cf41d7d4e5361572"
+  },
+  "docs/metrics/lab4/day24-lab3-S3-cap10M/inputs.json": {
+    "bytes": 942,
+    "sha256": "58787004a480dd2205b39c2b5ea451ab5a80e8651045614de0817d9bd4057744"
+  },
+  "docs/metrics/lab4/day24-lab3-S3-cap10M/s3.result.json": {
+    "bytes": 14889,
+    "sha256": "656fa2b18098c7e80abb095231d325945effe511a6477bd87e41d65fc93c21f7"
+  },
+  "docs/metrics/lab4/day24-lab3-S3-cap10M/host.jsonl": {
+    "bytes": 171942,
+    "sha256": "246cfdf780d4f3099e790900d4a7e37c77c3318ed0049edebe63849f59655517"
+  },
+  "docs/metrics/lab4/OS-notify/result.json": {
+    "bytes": 3658,
+    "sha256": "9d5d312b267cd9f29fcd13580811361bad83430bb9b164bc4074cd1447a26a3b"
+  },
+  "docs/metrics/lab4/OS-notify/vcd-result.json": {
+    "bytes": 732,
+    "sha256": "655a5b6c4a886e7f62102f072b722c05eebc2423c2570d906c4f82c1ed310bd2"
+  },
+  "docs/metrics/lab4/OS-notify/uart.raw": {
+    "bytes": 2859,
+    "sha256": "3e678f1454b13e63fdda17abe6c252523620fe1bfc499f4c6bcd5fa6ac1fb687"
+  },
+  "docs/metrics/lab4/day24-lab3-S1-stock/vcd-result.json": {
+    "bytes": 1554,
+    "sha256": "735bbd8fab58714a041e9f87978e784a9d3dfb203fe636a855b25c1c0a776dc4"
+  },
+  "docs/metrics/lab4/day24-lab3-S1-stock/vcd-common120s.json": {
+    "bytes": 1714,
+    "sha256": "695b57e218df6a706c9505be1cea454ad5f0002592f55116f543a7fcf1254cef"
+  },
+  "docs/metrics/lab4/day24-lab3-S1-stock/s1.result.json": {
+    "bytes": 5525,
+    "sha256": "0805f856b7ddfe6f8f89d69e779f71bb1f71fbbfd772bb4af43ecde0875735fc"
+  },
+  "docs/metrics/lab4/day24-lab3-S1-stock/uart.raw": {
+    "bytes": 10227,
+    "sha256": "9b8dac958029fddf58c1b4207d101e924d69d0a30a188827952eb0c88a4bb127"
+  },
+  "docs/metrics/lab4/day24-lab3-S1-stock/inputs.json": {
+    "bytes": 704,
+    "sha256": "8d5f52e862517a990a7d82593c1cb773e51b2017f149aff579fad781d688e1e8"
+  },
+  "docs/metrics/lab4/day24-lab3-S1-stock/host.jsonl": {
+    "bytes": 150,
+    "sha256": "58a7db93fa420cbcab48538509db2c74888998846a613506ca8b1d7a24a9d682"
+  },
+  "docs/metrics/lab4/OS-day24-stack-on/result.json": {
+    "bytes": 480,
+    "sha256": "96885aaa5f87eeb25afb99ef56687f89db94c9fe9968ece150896ac21c9e9715"
+  },
+  "docs/metrics/lab4/OS-day24-stack-on/vcd-result.json": {
+    "bytes": 415,
+    "sha256": "b85660cc10a9ed86937930d22f1b825ae996a1d8f8b82091cf59fc666bdbcb3a"
+  },
+  "docs/metrics/lab4/OS-day24-stack-on/uart.raw": {
+    "bytes": 71,
+    "sha256": "c9f770ec55b973000bf9d22892e7583c79ebff4113b2b66bb6c2c0cff967d00b"
+  },
+  "docs/metrics/lab4/day24-lab3-cases/collector-source.sha256.json": {
+    "bytes": 533,
+    "sha256": "cf64815e3e7740d5b9f97ff3840d14f56129febf61fb278a3fa262c69467da08"
+  },
+  "docs/metrics/lab4/day24-lab3-cases/component.result.json": {
+    "bytes": 7180,
+    "sha256": "98b5b37c7e6b21d894ab2cbedcbd1f19570e7cf8aa74111584f03d937987918d"
+  },
+  "docs/metrics/lab4/day24-lab3-cases/uart.raw": {
+    "bytes": 8436,
+    "sha256": "079bc9ba6d5dfa29de60981f01934959a0ee8364e5cc2632bec17d248fbdba25"
+  },
+  "docs/metrics/lab4/day24-lab3-cases/inputs.json": {
+    "bytes": 942,
+    "sha256": "08c6683e62f18e032570b91b90601f28bbb8b69a7c6bfbb5a24c420c394989c1"
+  },
+  "docs/metrics/lab4/day24-lab3-cases/host.jsonl": {
+    "bytes": 9222,
+    "sha256": "57332a99455dec57446b5c1acd64d32f9f8d038f167bc1be0f77f7072dbab97b"
+  },
+  "docs/metrics/lab4/day24-rtos-powercut/collector-source.sha256.json": {
+    "bytes": 533,
+    "sha256": "a5989cfec2f4d72d0813c425b89ad5df9678a9da5e5cb968038f37fe9c1ebb44"
+  },
+  "docs/metrics/lab4/day24-rtos-powercut/component.result.json": {
+    "bytes": 1812,
+    "sha256": "5ab32f3ffe07c7860ed2bbd2d86ccc8f79fcca3371f96604e20ed2e11ae301fb"
+  },
+  "docs/metrics/lab4/day24-rtos-powercut/uart.raw": {
+    "bytes": 755,
+    "sha256": "a9e339142b99c8438e867004b884b55677a8413369bba3f4203c92a9b6efa16b"
+  },
+  "docs/metrics/lab4/day24-rtos-powercut/inputs.json": {
+    "bytes": 936,
+    "sha256": "e5222a8e863cd72be3ca7c492706ac4a46d2e104e5a642b528fbf61aa104a8b8"
+  },
+  "docs/metrics/lab4/day24-rtos-powercut/host.jsonl": {
+    "bytes": 68,
+    "sha256": "25cc0a711bdc1bacbc3e1de578c435e2cbeb4fa065d2553a31d5a3b738aead66"
+  },
+  "docs/metrics/lab4/day24-lab3-faults/component.result.json": {
+    "bytes": 12941,
+    "sha256": "ca23ae958a37e5a7b2126b96517dcd3f0a2d8af6cb428668862d9a3af470c3c0"
+  },
+  "docs/metrics/lab4/day24-lab3-faults/uart.raw": {
+    "bytes": 18329,
+    "sha256": "87bf83c780c55f5562f9a74d4bba0941c74f69645e41aa5853ee9a6ffd6fbec0"
+  },
+  "docs/metrics/lab4/day24-lab3-faults/inputs.json": {
+    "bytes": 1027,
+    "sha256": "8c7815aec45d4a82496f37591c97a4995b18f9a1386719801315010bb93ff102"
+  },
+  "docs/metrics/lab4/day24-lab3-faults/host.jsonl": {
+    "bytes": 37014,
+    "sha256": "ac88c348f523792a4329d0455c8f1bf9682ca46e36797272ffb948e6098b2f46"
+  },
+  "docs/metrics/lab4/day24-rtos100-S3/vcd-result.json": {
+    "bytes": 2120,
+    "sha256": "c97b8735551d747522a0c07f1d89d680a74ec8701facb9c6382023a431e1913b"
+  },
+  "docs/metrics/lab4/day24-rtos100-S3/vcd-final.json": {
+    "bytes": 2123,
+    "sha256": "0279ce50e30d73506aaa014060aefc2e9c2705c67630ebea852dc22af1868ca1"
+  },
+  "docs/metrics/lab4/day24-rtos100-S3/uart.raw": {
+    "bytes": 1076,
+    "sha256": "1559089f4df703ddab9b7bc1b26727258036b9e12b9a194ac46dbd4fec8ab3fa"
+  },
+  "docs/metrics/lab4/day24-rtos100-S3/inputs.json": {
+    "bytes": 998,
+    "sha256": "112704c42b46aee3cc451ba5ec598a21e16f762b589638bc8788cbe88d5984c9"
+  },
+  "docs/metrics/lab4/day24-rtos100-S3/s3.result.json": {
+    "bytes": 1441,
+    "sha256": "669610976495ee253341b8f8f880d32c0960aab532c3f053f00214f6f42cae1c"
+  },
+  "docs/metrics/lab4/day24-rtos100-S3/host.jsonl": {
+    "bytes": 69,
+    "sha256": "7a70e51a78de5948c195509d340bde9c3837f17a1516ff6147f84bcdf4ed1eb0"
+  },
+  "docs/metrics/lab4/OS-starvation/result.json": {
+    "bytes": 2262,
+    "sha256": "067467c9a66147b1d263330e827fe7d3dd937c85887b6d20fdf29ee16021b9bf"
+  },
+  "docs/metrics/lab4/OS-starvation/vcd-result.json": {
+    "bytes": 417,
+    "sha256": "6473c1d617cd015fd151d6039591b812fb8158d78a8cb7dfc1df79f2337e6686"
+  },
+  "docs/metrics/lab4/OS-starvation/uart.raw": {
+    "bytes": 1660,
+    "sha256": "9d9110ea5d016393a69ed43ea9dcfd8de1848cccab303ed1e894f871a9220b7f"
+  },
+  "docs/metrics/lab4/day24-rtos-rehearsal/collector-source.sha256.json": {
+    "bytes": 533,
+    "sha256": "a5989cfec2f4d72d0813c425b89ad5df9678a9da5e5cb968038f37fe9c1ebb44"
+  },
+  "docs/metrics/lab4/day24-rtos-rehearsal/rehearsal.result.json": {
+    "bytes": 1383,
+    "sha256": "da91c93adf0d359f0644c2784ffafa2e8f301c4d4a1c7d31c95f14f129cd9ac1"
+  },
+  "docs/metrics/lab4/day24-rtos-rehearsal/uart.raw": {
+    "bytes": 755,
+    "sha256": "a9e339142b99c8438e867004b884b55677a8413369bba3f4203c92a9b6efa16b"
+  },
+  "docs/metrics/lab4/day24-rtos-rehearsal/inputs.json": {
+    "bytes": 936,
+    "sha256": "e5222a8e863cd72be3ca7c492706ac4a46d2e104e5a642b528fbf61aa104a8b8"
+  },
+  "docs/metrics/lab4/day24-rtos-rehearsal/host.jsonl": {
+    "bytes": 68,
+    "sha256": "78285ac8f6e3a9920a42e7238afbeec70bd9531d0cecc77da9ce0b7c8b51623e"
+  },
+  "docs/metrics/lab4/day24-rtos-S3-UART/uart-vcd.result.json": {
+    "bytes": 1386,
+    "sha256": "ff977cb6a000aea0912c60317aac13cee9fa3f5e5fe824ca3887b0ac92517878"
+  },
+  "docs/metrics/lab4/day24-rtos-S3-UART/vcd-result.json": {
+    "bytes": 1834,
+    "sha256": "b96a465d27cc5b9120077d4bc3961f8d8544f2331a4072bdcf4492f79e194dd9"
+  },
+  "docs/metrics/lab4/day24-rtos-S3-UART/uart.raw": {
+    "bytes": 1708,
+    "sha256": "7dddc2aea5daac12a6a3dc0b9d3a2b618452419007b4f518c286dfa92e971562"
+  },
+  "docs/metrics/lab4/day24-rtos-S3-UART/inputs.json": {
+    "bytes": 936,
+    "sha256": "dd971dc51c4a8b167c2a61465bd5ab59c8c89167c13c8580bf55b043b66544d1"
+  },
+  "docs/metrics/lab4/day24-rtos-S3-UART/host.jsonl": {
+    "bytes": 11679,
+    "sha256": "34fd7ca718f0dc502603c58039db24ade3fd7967f76f9b7b1a4ad65d6b288c3e"
+  },
+  "docs/metrics/lab4/day24-rtos-S1-stock/vcd-result.json": {
+    "bytes": 1539,
+    "sha256": "f3df7b59d4eaa7c6944d1a145460373fe4fa864c154f59a5393d7afad84bfc48"
+  },
+  "docs/metrics/lab4/day24-rtos-S1-stock/vcd-common120s.json": {
+    "bytes": 1703,
+    "sha256": "bd54ea72b07e1a3a9b1786429143dc2398054c4b9ff36098371930e9e9026b2f"
+  },
+  "docs/metrics/lab4/day24-rtos-S1-stock/s1.result.json": {
+    "bytes": 7174,
+    "sha256": "b8aae748eee87064069156cf6c3cd9959e89c5b76106260575bfde1830746a02"
+  },
+  "docs/metrics/lab4/day24-rtos-S1-stock/uart.raw": {
+    "bytes": 11433,
+    "sha256": "c2e92c1cb7d69f5a3d43bc64c56ffde49c6e57cceaffa9b42b077b0908ad80c2"
+  },
+  "docs/metrics/lab4/day24-rtos-S1-stock/inputs.json": {
+    "bytes": 698,
+    "sha256": "91151f6c86872461770de963a6966c9581cdd1e6200be12d6ea06cf5e2cb5e48"
+  },
+  "docs/metrics/lab4/day24-rtos-S1-stock/host.jsonl": {
+    "bytes": 292,
+    "sha256": "6027454720176fd06618da1735eac40e072c0c16920b9dee3a6a493e8686e955"
+  },
+  "docs/metrics/lab4/day24-lab3-crc-recovery/cases.result.json": {
+    "bytes": 14374,
+    "sha256": "a0622209751b40691b467ebcf113e1278a737a5f2b66a0d0f00d384f1ab57ecd"
+  },
+  "docs/metrics/lab4/day24-lab3-crc-recovery/collector-source.sha256.json": {
+    "bytes": 533,
+    "sha256": "a5989cfec2f4d72d0813c425b89ad5df9678a9da5e5cb968038f37fe9c1ebb44"
+  },
+  "docs/metrics/lab4/day24-lab3-crc-recovery/uart.raw": {
+    "bytes": 6502,
+    "sha256": "7deda20552fe63ec5e6034709e5b7191b01e46943bb73dfa9f10999fcf3d55e9"
+  },
+  "docs/metrics/lab4/day24-lab3-crc-recovery/inputs.json": {
+    "bytes": 1400,
+    "sha256": "c83b73098c8ba381027e8f73b27194b9860dee79d737ee295987223800db7a55"
+  },
+  "docs/metrics/lab4/day24-lab3-crc-recovery/host.jsonl": {
+    "bytes": 1183,
+    "sha256": "d82c4ca35b0771e6c1acd89f0498a0f4815f9f650d909a3ecd49ac90999bf739"
+  },
+  "docs/metrics/lab4/day24-lab3-powercut/collector-source.sha256.json": {
+    "bytes": 533,
+    "sha256": "be9e8a2ab5ccd5caa9717e7b73f4529d969f7a46f2c0193fabd3d300e2fcad6c"
+  },
+  "docs/metrics/lab4/day24-lab3-powercut/component.result.json": {
+    "bytes": 7794,
+    "sha256": "f462e9ff8d68093fd6a31efc087bf119bbd28f38366140645f85ca38ec00b235"
+  },
+  "docs/metrics/lab4/day24-lab3-powercut/uart.raw": {
+    "bytes": 8591,
+    "sha256": "d867fcb35700bcf5567106700947c1010220899ca64b02bcb494751603933c03"
+  },
+  "docs/metrics/lab4/day24-lab3-powercut/inputs.json": {
+    "bytes": 942,
+    "sha256": "08c6683e62f18e032570b91b90601f28bbb8b69a7c6bfbb5a24c420c394989c1"
+  },
+  "docs/metrics/lab4/day24-lab3-powercut/host.jsonl": {
+    "bytes": 6145,
+    "sha256": "bd86f452e800a68e32fbe58d2a224982c8211a627c746991cfd9c5a7c4521acc"
+  },
+  "docs/metrics/lab4/day24-lab3-S2-frozen/S2.result.json": {
+    "bytes": 14627,
+    "sha256": "966f5fe979bfae0b51bac01665bac39c64dd0014a19c4d98ef3548b6a81423a6"
+  },
+  "docs/metrics/lab4/day24-lab3-S2-frozen/collector-source.sha256.json": {
+    "bytes": 533,
+    "sha256": "a5989cfec2f4d72d0813c425b89ad5df9678a9da5e5cb968038f37fe9c1ebb44"
+  },
+  "docs/metrics/lab4/day24-lab3-S2-frozen/vcd-nominal.json": {
+    "bytes": 5731,
+    "sha256": "8113822341d2a1942c5d3a1a7f46a95e17f194914b63e19eeb1bc51ae73d68c9"
+  },
+  "docs/metrics/lab4/day24-lab3-S2-frozen/uart.raw": {
+    "bytes": 284429,
+    "sha256": "fd962d0fd54eeca5812187d2e5b4056873528f8365dfe726b5c9d2dd6504e328"
+  },
+  "docs/metrics/lab4/day24-lab3-S2-frozen/vcd-full.json": {
+    "bytes": 2116,
+    "sha256": "b72d7f0635cd5b8551dab5df824efa734a7e4d799ebda0cd10a233f27c2dbab8"
+  },
+  "docs/metrics/lab4/day24-lab3-S2-frozen/inputs.json": {
+    "bytes": 1039,
+    "sha256": "98126b4b2af2b4a22854293cab30c61ee2a74d49879ab05c6dec7c1c050bdfe9"
+  },
+  "docs/metrics/lab4/day24-lab3-S2-frozen/host.jsonl": {
+    "bytes": 52545,
+    "sha256": "13d98b3e55c95c24460da3289f05767dd17e74c2ae2d85bfc9433a7bbf4307b3"
+  },
+  "docs/metrics/lab4/OS-stack-ref/result.json": {
+    "bytes": 510,
+    "sha256": "9c3ef911e07c4d256abffd0223a06cbb87970a5cf9f4e449e73b859cded6a5b3"
+  },
+  "docs/metrics/lab4/OS-stack-ref/vcd-result.json": {
+    "bytes": 412,
+    "sha256": "7353ede3feb021650c684e94d7aa2e7a0c10fb5d37a482191a5126a2e763c1c8"
+  },
+  "docs/metrics/lab4/OS-stack-ref/uart.raw": {
+    "bytes": 85,
+    "sha256": "7f06286a8d922f6a833e3546269427cd986bcf3487fd51bce30e961d6266611b"
+  },
+  "docs/metrics/lab4/firmware/lab3/firmware.map": {
+    "bytes": 249590,
+    "sha256": "858a2b32b993a19fc005cb8e237dcd6212e02a2fa4ce47f59f840b361d449921"
+  },
+  "docs/metrics/lab4/firmware/lab3/firmware.elf": {
+    "bytes": 368444,
+    "sha256": "fad0f8a97d985e841f00f5a25209a22c61a51a3a7e6f38c0c88af6712044c7ad"
+  },
+  "docs/metrics/lab4/firmware/lab3/sources.sha256.json": {
+    "bytes": 14175,
+    "sha256": "5e1d6f7fc3758c995172d186dd88074b61ab68706dc91dc98a2399b979019abe"
+  },
+  "docs/metrics/lab4/firmware/lab3/firmware.hex": {
+    "bytes": 69451,
+    "sha256": "47bd3134ba5628c1fe50d2190c456dc92613c3f58f9f56935aef31e66b8656b3"
+  },
+  "docs/metrics/lab4/firmware/rtos/firmware.map": {
+    "bytes": 307880,
+    "sha256": "f5fc091464bd1727b86b224d564583717d766b7802c4ef7f7f3b4167f003e2cb"
+  },
+  "docs/metrics/lab4/firmware/rtos/firmware.elf": {
+    "bytes": 491124,
+    "sha256": "2b18ce6e432f7648f1db265a25ac9dfaff96e1c6613c668841fe7fffc7e02ea7"
+  },
+  "docs/metrics/lab4/firmware/rtos/sources.sha256.json": {
+    "bytes": 19505,
+    "sha256": "bc196c810183729d38fb159887426921f720bf2d05f9ff643197f395b34cefaa"
+  },
+  "docs/metrics/lab4/firmware/rtos/firmware.hex": {
+    "bytes": 90450,
+    "sha256": "8e211dc4f7eb6b42c62593ce62ef760d1e792935fac75476b790150e960c51bf"
+  },
+  "docs/captures/lab4/day24-rtos-S3-UART.vcd.gz": {
+    "bytes": 80494,
+    "sha256": "f3ebf23b9b773ab28a0ff07e2b85e5366c7a00b531485ade6b8f375e2c803f08"
+  },
+  "docs/captures/lab4/day24-rtos-S2-frozen.vcd.gz": {
+    "bytes": 1662,
+    "sha256": "6ab3dbcc255ffe0ec70582c34c7d73f7a066315c4d88c1e0afd012d73cb3aa6a"
+  },
+  "docs/captures/lab4/day24-rtos-powercut.vcd.gz": {
+    "bytes": 20663,
+    "sha256": "f19ce94a49af5228b8f22f32afd4f18ec941b02b61f1eec8e2fd90e847e48f6d"
+  },
+  "docs/captures/lab4/day24-lab3-faults.vcd.gz": {
+    "bytes": 734715,
+    "sha256": "3181a396f22af80d00b26ac299eff0386d429b7b50becde0bf65c2f6a0f80cf0"
+  },
+  "docs/captures/lab4/day24-lab3-crc-recovery.vcd.gz": {
+    "bytes": 199938,
+    "sha256": "818fe3118c22e22369425cf789cf63ff1f01b91c090fa769a6c7c88be7d50a26"
+  },
+  "docs/captures/lab4/day24-lab3-S3-cap10M.vcd.gz": {
+    "bytes": 13936478,
+    "sha256": "111bd42f1cbe9ac52834841cbe145a00fff8e813c37ecd2d7638ef18844b0644"
+  },
+  "docs/captures/lab4/day24-rtos-cases.vcd.gz": {
+    "bytes": 20364,
+    "sha256": "f4c4125db8e3f0b64dc6d0f31d7b51a7fe819ee3c60ae858877ac6a7663f4f7c"
+  },
+  "docs/captures/lab4/day24-rtos100-S3.vcd.gz": {
+    "bytes": 126423,
+    "sha256": "f281c8f70297e20e68927e699db931d9c6d072b7485dfdecc0358d5362bb610a"
+  },
+  "docs/captures/lab4/OS-starvation.vcd.gz": {
+    "bytes": 346871,
+    "sha256": "9e1e351a23847c635d61ed54af5e93c77572f5603360505a06e3db678a854042"
+  },
+  "docs/captures/lab4/OS-stack-ref.vcd.gz": {
+    "bytes": 88136,
+    "sha256": "b4813b6fc1b5e2cdb36415363c0a422e5591e93289bc7e842119d0d94cc90b52"
+  },
+  "docs/captures/lab4/OS-heap.vcd.gz": {
+    "bytes": 203776,
+    "sha256": "dc3dca0d91faace10d5953a2da7b8caafd88f7acedc680a10ee64ebd4c9e2a2c"
+  },
+  "docs/captures/lab4/day24-rtos-uart-forced.vcd.gz": {
+    "bytes": 148950,
+    "sha256": "71ed6f64f85b79976d1d2f4585a30039dce8ec71774b8018ba2b62afdef92077"
+  },
+  "docs/captures/lab4/day24-lab3-S1-stock.vcd.gz": {
+    "bytes": 394081,
+    "sha256": "88c71fc471b09ceed7e20a1f423e292888c6801de6914e5a66cd48561d01ac77"
+  },
+  "docs/captures/lab4/OS-mutex.vcd.gz": {
+    "bytes": 233321,
+    "sha256": "c396ea6025fc66e733079fcab057e2b224dd0f07bfef7d266fb4c8e9a8f50ede"
+  },
+  "docs/captures/lab4/day24-rtos-rehearsal.vcd.gz": {
+    "bytes": 20663,
+    "sha256": "14acd6e7779bf1ed8e367c0ca15028f66bab2f6bf3946a924d54bc6389f6ddfb"
+  },
+  "docs/captures/lab4/day24-rtos-S1-oswindow.vcd.gz": {
+    "bytes": 434857,
+    "sha256": "911207142b654e5ab52fae53d20d62f6ed3e667c8faf961d94f5166c9df26374"
+  },
+  "docs/captures/lab4/OS-notify.vcd.gz": {
+    "bytes": 380235,
+    "sha256": "d1e52f6e45cf587a8dc9b7ecec6f2e6f58a30f9e2bf8247ac0211ca1435df95f"
+  },
+  "docs/captures/lab4/day24-lab3-rehearsal.vcd.gz": {
+    "bytes": 704291,
+    "sha256": "6e8accea83f50722cd9af34107637a31431433cd74c05f20530650910092dba4"
+  },
+  "docs/captures/lab4/OS-binary.vcd.gz": {
+    "bytes": 238551,
+    "sha256": "3cbc6bd2f93c03fb44b2aed7b7a350e473eb036b7809f3aaac5222fa8da8b0eb"
+  },
+  "docs/captures/lab4/OS-stack-off.vcd.gz": {
+    "bytes": 249923,
+    "sha256": "66142edd64283ed62c952a85614b5739b039039e0cb793cc89ad9041a914dfad"
+  },
+  "docs/captures/lab4/day24-lab3-S3-UART.vcd.gz": {
+    "bytes": 1520931,
+    "sha256": "7286fd1d86b7ec4df9c902bf49406f91875b2f85dcda8429eceebb6f9a155ce6"
+  },
+  "docs/captures/lab4/day24-lab3-uart-forced.vcd.gz": {
+    "bytes": 189950,
+    "sha256": "bf5d396ece3215ab9d4b12e7e4b3a8208cfa338ac005710e50ba2020f8b4ef80"
+  },
+  "docs/captures/lab4/day24-rtos-cut-and-sweep.vcd.gz": {
+    "bytes": 20669,
+    "sha256": "f72bbbb55c1990bc112b5f1d2ad29d490fe1104467b914dcba1658b54a15e44b"
+  },
+  "docs/captures/lab4/day24-rtos-crc-recovery.vcd.gz": {
+    "bytes": 16750,
+    "sha256": "4c336af4006191f6944640e7d3a16099e6fda56d7b96277b981f33ab6a8cde3c"
+  },
+  "docs/captures/lab4/day24-lab3-powercut.vcd.gz": {
+    "bytes": 305551,
+    "sha256": "0acf263c4ed133b2803b2e6db9e1d2c30fa7e7aff203eac805a1547ec3fbd663"
+  },
+  "docs/captures/lab4/day24-lab3-cases.vcd.gz": {
+    "bytes": 607997,
+    "sha256": "6a745bf37406e0cf1ae5b59563acc01b72651c55bec9f5a0d36b177dfba5342a"
+  },
+  "docs/captures/lab4/OS-day24-stack-on.vcd.gz": {
+    "bytes": 245083,
+    "sha256": "1c38866cc12cab49049e5265ed5e958d9e5cee21385fd0959a6d7e2dd67334c4"
+  },
+  "docs/captures/lab4/OS-queue.vcd.gz": {
+    "bytes": 245250,
+    "sha256": "9f30471f9b91630cf85665a7bd0454854fae1df222ceb77d5775791f9f3e7b97"
+  },
+  "docs/captures/lab4/day24-lab3-cut-and-sweep.vcd.gz": {
+    "bytes": 1563839,
+    "sha256": "18935a3c19e5c110c0b8307b1c626c8262f2f598208389a367d9d58ff214bfd2"
+  },
+  "docs/captures/lab4/day24-rtos-faults-ready.vcd.gz": {
+    "bytes": 36649,
+    "sha256": "9360f9d2822714f563156c4eeebab54fb20b9ea63802fb332142c66d221750c0"
+  },
+  "docs/captures/lab4/day24-lab3-S2-frozen.vcd.gz": {
+    "bytes": 2654603,
+    "sha256": "d010f46160c7b5e6114a0cdea1548d1b06cb333d6cf99cd67a007bbcbf1ca30f"
+  },
+  "docs/captures/lab4/day24-rtos-S1-stock.vcd.gz": {
+    "bytes": 489391,
+    "sha256": "47b382856ae1910e4152e0972f8cf82032b37d71da704a4dfcb878cf9cb83767"
+  },
+  "docs/captures/lab4/day24-rtos-S3.vcd.gz": {
+    "bytes": 1574481,
+    "sha256": "c5f2afbe8f34b71a32640feda19857e1853febd08c9988d5f0f405ed07cb052d"
+  }
+}

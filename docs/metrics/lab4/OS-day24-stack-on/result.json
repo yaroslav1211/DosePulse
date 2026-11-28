@@ -1,0 +1,15 @@
+{
+  "status": "executed",
+  "name": "stack-on",
+  "elf_sha256": "9cac03c9e7a5e60b384b4f1717a613f1563b83e83558bbd954d04cbbe91c98e8",
+  "lines": [
+    "BOOT DosePulse OS_DIAG=4 tick=1000 heap=256 check=2",
+    "FATAL stack load"
+  ],
+  "host_started_unix": 1795534958.29092,
+  "terminal_line": "FATAL stack load",
+  "uart_sha256": "c9f770ec55b973000bf9d22892e7583c79ebff4113b2b66bb6c2c0cff967d00b",
+  "isr_inputs": 0,
+  "host_finished_unix": 1795534958.599493,
+  "validated": true
+}

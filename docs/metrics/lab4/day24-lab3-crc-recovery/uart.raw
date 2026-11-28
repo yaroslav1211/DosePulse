@@ -1,0 +1,83 @@
+BOOT DosePulse build=d0179a874d50422c schema=1 board=C031C6 clock=SysTick48MHz
+FIRST device=imu t=23
+IMU t=23 us=26492 r=0 moving=0
+FIRST device=adc t=30
+SD t=47 init=0
+HEART t=49 us=49759 seq=0 phase=0 stable=0 valid=5 heap=0
+FIRST device=hx t=161
+ERR command t=164
+HEART t=1143 us=1143959 seq=11 phase=0 stable=0 valid=7 heap=0
+HEART t=2233 us=2233859 seq=22 phase=0 stable=0 valid=7 heap=0
+HEART t=3323 us=3323990 seq=33 phase=0 stable=0 valid=7 heap=0
+HEART t=4413 us=4413229 seq=44 phase=0 stable=0 valid=7 heap=0
+HEART t=5503 us=5503430 seq=55 phase=0 stable=0 valid=7 heap=0
+JOURNAL t=6396 ready=1 seq=63
+S 6407 5 500000 500 500 39 63
+ERR state t=6419
+BEGIN export t=6423 n=32
+REC t=6426 lag=0 seq=32 schema=1 ms=174557 tare=0 target=500 net=500000 stable_ms=1941 result=ACCEPTED crc=0e4bef97
+REC t=6447 lag=0 seq=33 schema=1 ms=12613 tare=0 target=500 net=500000 stable_ms=1901 result=ACCEPTED crc=5f761c1f
+REC t=6468 lag=0 seq=34 schema=1 ms=17531 tare=0 target=500 net=500000 stable_ms=1815 result=ACCEPTED crc=a66c690a
+REC t=6489 lag=0 seq=35 schema=1 ms=22630 tare=0 target=500 net=500000 stable_ms=2000 result=ACCEPTED crc=69cf5c77
+HEART t=6503 us=6503564 seq=63 phase=5 stable=0 valid=7 heap=0
+REC t=6518 lag=0 seq=36 schema=1 ms=27564 tare=0 target=500 net=500000 stable_ms=1748 result=ACCEPTED crc=49fb1dd3
+REC t=6539 lag=0 seq=37 schema=1 ms=32630 tare=0 target=500 net=500000 stable_ms=2011 result=ACCEPTED crc=828fdf5c
+REC t=6560 lag=0 seq=38 schema=1 ms=37548 tare=0 target=500 net=500000 stable_ms=1731 result=ACCEPTED crc=61925a41
+REC t=6581 lag=0 seq=39 schema=1 ms=42630 tare=0 target=500 net=500000 stable_ms=1900 result=ACCEPTED crc=653aeccb
+REC t=6601 lag=0 seq=40 schema=1 ms=47548 tare=0 target=500 net=500000 stable_ms=1732 result=ACCEPTED crc=f2c04a0b
+REC t=6624 lag=0 seq=41 schema=1 ms=52631 tare=0 target=500 net=500000 stable_ms=2011 result=ACCEPTED crc=c3756575
+REC t=6644 lag=0 seq=42 schema=1 ms=57549 tare=0 target=500 net=500000 stable_ms=1733 result=ACCEPTED crc=b9ebcbe0
+REC t=6665 lag=0 seq=43 schema=1 ms=62631 tare=0 target=500 net=500000 stable_ms=1921 result=ACCEPTED crc=af416d51
+REC t=6686 lag=0 seq=44 schema=1 ms=67549 tare=0 target=500 net=500000 stable_ms=1733 result=ACCEPTED crc=bde14d53
+REC t=6707 lag=0 seq=45 schema=1 ms=72632 tare=0 target=500 net=500000 stable_ms=1921 result=ACCEPTED crc=de758646
+REC t=6729 lag=0 seq=46 schema=1 ms=77548 tare=0 target=500 net=500000 stable_ms=1732 result=ACCEPTED crc=bbfccd98
+REC t=6750 lag=0 seq=47 schema=1 ms=82632 tare=0 target=500 net=500000 stable_ms=1921 result=ACCEPTED crc=48855b8e
+REC t=6770 lag=0 seq=48 schema=1 ms=87549 tare=0 target=500 net=500000 stable_ms=1733 result=ACCEPTED crc=49831157
+REC t=6791 lag=0 seq=49 schema=1 ms=92632 tare=0 target=500 net=500000 stable_ms=1920 result=ACCEPTED crc=81d76b25
+REC t=6812 lag=0 seq=50 schema=1 ms=97549 tare=0 target=500 net=500000 stable_ms=1733 result=ACCEPTED crc=1baeaddd
+REC t=6834 lag=0 seq=51 schema=1 ms=102650 tare=0 target=500 net=500000 stable_ms=1937 result=ACCEPTED crc=5ce755ec
+REC t=6855 lag=0 seq=52 schema=1 ms=107562 tare=0 target=500 net=500000 stable_ms=1746 result=ACCEPTED crc=87fdf49c
+REC t=6876 lag=0 seq=53 schema=1 ms=112643 tare=0 target=500 net=500000 stable_ms=1920 result=ACCEPTED crc=77d5aa37
+REC t=6897 lag=0 seq=54 schema=1 ms=117563 tare=0 target=500 net=500000 stable_ms=1746 result=ACCEPTED crc=f374a402
+REC t=6918 lag=0 seq=55 schema=1 ms=122644 tare=0 target=500 net=500000 stable_ms=2033 result=ACCEPTED crc=5d5dbd00
+REC t=6940 lag=0 seq=56 schema=1 ms=127562 tare=0 target=500 net=500000 stable_ms=1746 result=ACCEPTED crc=d0647a51
+REC t=6961 lag=0 seq=57 schema=1 ms=132643 tare=0 target=500 net=500000 stable_ms=1920 result=ACCEPTED crc=070e0667
+REC t=6981 lag=0 seq=58 schema=1 ms=137563 tare=0 target=500 net=500000 stable_ms=1747 result=ACCEPTED crc=85ae457a
+REC t=7002 lag=0 seq=59 schema=1 ms=142644 tare=0 target=500 net=500000 stable_ms=2033 result=ACCEPTED crc=8047ed1f
+REC t=7024 lag=0 seq=60 schema=1 ms=147563 tare=0 target=500 net=500000 stable_ms=1747 result=ACCEPTED crc=4fa0a6fb
+REC t=7046 lag=0 seq=61 schema=1 ms=152643 tare=0 target=500 net=500000 stable_ms=2032 result=ACCEPTED crc=00cd196a
+REC t=7066 lag=0 seq=62 schema=1 ms=157562 tare=0 target=500 net=500000 stable_ms=1746 result=ACCEPTED crc=c73c60ad
+REC t=7087 lag=0 seq=63 schema=1 ms=162643 tare=0 target=500 net=500000 stable_ms=2032 result=ACCEPTED crc=5c2b9e9a
+END export t=7108 n=32 lag=685579
+ERR command t=7119
+S 7123 5 500000 500 500 39 63
+S 7337 5 0 500 500 39 63
+HEART t=7503 us=7503112 seq=63 phase=5 stable=0 valid=7 heap=0
+S 7557 5 0 500 500 39 63
+S 7764 5 0 500 500 39 63
+S 7981 5 0 500 500 39 63
+S 8198 5 0 500 500 39 63
+S 8406 1 0 500 500 39 63
+HEART t=8503 us=8503240 seq=63 phase=1 stable=0 valid=7 heap=0
+S 8617 1 0 500 500 39 63
+S 8837 1 0 500 500 39 63
+S 9057 1 0 500 500 39 63
+S 9277 1 0 500 500 55 63
+MET t=9290 us=9289353 busy_us=7861229 stack=840 heap=0 rx_lost=0 rx_error=0 bus_error=0 imu_edges=0 clock_fix=86 clock_back_us=963
+MET task=loop n=4893 min=229 avg=1860 max=106518 period=0 pmin=262 pavg=1896 pmax=106556 late=0 missed=0
+MET task=imu n=208 min=5938 avg=5992 max=13062 period=20000 pmin=10577 pavg=44734 pmax=106559 late=19959 missed=256
+MET task=hx n=93 min=34 avg=144 max=232 period=100000 pmin=11420 pavg=99785 pmax=196504 late=97327 missed=0
+MET task=adc n=93 min=98 avg=103 max=110 period=100000 pmin=11263 pavg=99786 pmax=196497 late=97640 missed=0
+MET task=dt n=64 min=0 avg=878 max=899 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=cmd n=24 min=57 avg=2512 max=4578 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=tx n=72 min=1891 avg=9369 max=15111 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=sd_init n=1 min=14342 avg=14342 max=14342 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=scan n=64 min=90801 avg=91165 max=91226 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=write n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=verify n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=export n=33 min=4214 avg=14156 max=14539 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=unload n=4894 min=0 avg=78 max=109 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET reply_us n=17 min=117 avg=6372 max=76034
+MET commit_us n=0 min=0 avg=0 max=0
+MET export_us n=1 min=689725 avg=689725 max=689725
+MET end

@@ -1,0 +1,34 @@
+{
+  "name": "notify",
+  "vcd_sha256": "468d38430bb98db5e1ca2aa4d80d15ff727095d21689a3a75f74ba6bbe8cd8ac",
+  "capture_mcu_ms": 35908.449525,
+  "kernel_tick_gpio_us": {
+    "n": 35899,
+    "min": 11.525,
+    "avg": 12.015231622050754,
+    "max": 32.0,
+    "p99": 12.0
+  },
+  "tick_scope": "GPIO encloses xPortSysTickHandler; excludes HAL_IncTick, exception entry/exit, GPIO overhead",
+  "switch_trace_edges": 184,
+  "task_notify": {
+    "latency_us": {
+      "n": 30,
+      "min": 65.0,
+      "avg": 65.0,
+      "max": 65.0,
+      "p99": 65.0
+    },
+    "unmatched": 0
+  },
+  "isr_notify": {
+    "latency_us": {
+      "n": 30,
+      "min": 65.0,
+      "avg": 65.0,
+      "max": 65.0,
+      "p99": 65.0
+    },
+    "unmatched": 0
+  }
+}

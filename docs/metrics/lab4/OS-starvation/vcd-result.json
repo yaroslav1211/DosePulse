@@ -1,0 +1,14 @@
+{
+  "name": "starvation",
+  "vcd_sha256": "51f28867714b93bc369721643c5f0d183aa9b628b8dfcc56970b9eda2cc077d9",
+  "capture_mcu_ms": 35091.56805,
+  "kernel_tick_gpio_us": {
+    "n": 35082,
+    "min": 11.525,
+    "avg": 12.378990650476027,
+    "max": 47.5,
+    "p99": 33.5
+  },
+  "tick_scope": "GPIO encloses xPortSysTickHandler; excludes HAL_IncTick, exception entry/exit, GPIO overhead",
+  "switch_trace_edges": 1233
+}

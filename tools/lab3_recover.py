@@ -18,6 +18,7 @@ def main():
     a=p.parse_args()
     d=a.dest.resolve()
     cfg=json.loads((d/"inputs.json").read_text())
+    expected=int(cfg.get("recovery_expected_seq",6))
     err=None
     run=None
     m={"mode":"corrupt-card-recovery","input":cfg}
@@ -27,14 +28,14 @@ def main():
         run.stim("m210")
         journal=fields(run.prefix("JOURNAL ",25))
         s=run.status()
-        assert journal["seq"]==6 and s["phase"]==5 and s["seq"]==6 and s["net"]==500000,(journal,s)
+        assert journal["seq"]==expected and s["phase"]==5 and s["seq"]==expected and s["net"]==500000,(journal,s)
         run.cmd("accept","ERR state")
         records=run.export()
-        assert [r["seq"] for r in records]==list(range(1,7)),records
+        assert [r["seq"] for r in records]==list(range(max(1,expected-31),expected+1)),records
         run.stim("m0")
-        ready(run,6)
+        ready(run,expected)
         run.cmd("metrics","MET end")
-        m.update(first_valid_ms=run.first, metrics=run.metrics, final_seq=6, restart_preserved=6,
+        m.update(first_valid_ms=run.first, metrics=run.metrics, final_seq=expected, restart_preserved=expected,
                  records=records, recovered_status=s, boots=run.reboots)
     except (Exception,KeyboardInterrupt) as e:
         err=f"{type(e).__name__}: {e}"
@@ -46,7 +47,7 @@ def main():
             if not err:
                 with (d/"capture.vcd").open("rb") as f:
                     assert b"$version" in f.read(200)
-                m["card_crc"]=check_card(d/"card.img",6)
+                m["card_crc"]=check_card(d/"card.img",expected)
                 assert {str(r["seq"]):r["crc"] for r in m["records"]}==m["card_crc"]
                 m["sha256"]={k:hashlib.sha256((d/k).read_bytes()).hexdigest()
                              for k in ("uart.raw","host.jsonl","card.img","firmware.elf")}

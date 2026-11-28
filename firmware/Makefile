@@ -23,14 +23,19 @@ TARGET = firmware
 DEBUG = 1
 # optimization
 OPT = -Os
-DP_BUILD_ID ?= lab3
+DP_BUILD_ID ?= lab4
+DP_RTOS ?= 1
+DP_TICK_HZ ?= 1000
+DP_HEAP_SIZE ?= 256
+DP_STACK_CHECK ?= 2
+DP_DIAG ?= 0
 
 
 #######################################
 # paths
 #######################################
 # Build path
-BUILD_DIR = build
+BUILD_DIR ?= build
 
 ######################################
 # source
@@ -68,6 +73,16 @@ Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c_ex.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c \
 Core/Src/system_stm32c0xx.c  
+
+ifeq ($(DP_RTOS),1)
+ifneq ($(DP_DIAG),0)
+C_SOURCES := $(subst Platform/dp_run.c,Platform/dp_os_diag.c,$(C_SOURCES))
+endif
+C_SOURCES += Middlewares/FreeRTOS/tasks.c Middlewares/FreeRTOS/queue.c Middlewares/FreeRTOS/list.c \
+ Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c Middlewares/FreeRTOS/portable/MemMang/heap_4.c
+else
+C_SOURCES := $(subst Platform/dp_run.c,Platform/dp_superloop.c,$(C_SOURCES))
+endif
 
 # ASM sources
 ASM_SOURCES =  \
@@ -120,12 +135,16 @@ C_DEFS =  \
 -DDP_BUILD_ID=\"$(DP_BUILD_ID)\"
 
 
+ifeq ($(DP_RTOS),1)
+C_DEFS += -DDP_RTOS -DDP_DIAG=$(DP_DIAG) -DDP_TICK_HZ=$(DP_TICK_HZ) -DDP_HEAP_SIZE=$(DP_HEAP_SIZE) -DDP_STACK_CHECK=$(DP_STACK_CHECK)
+endif
+
 # AS includes
 AS_INCLUDES = 
 
 # C includes
 C_INCLUDES =  \
--IPlatform -IDevices -IApp -ICore/Inc \
+-IPlatform -IDevices -IApp -ICore/Inc -IMiddlewares/FreeRTOS/include -IMiddlewares/FreeRTOS/portable/GCC/ARM_CM0 \
 -IDrivers/STM32C0xx_HAL_Driver/Inc \
 -IDrivers/STM32C0xx_HAL_Driver/Inc/Legacy \
 -IDrivers/CMSIS/Device/ST/STM32C0xx/Include \
@@ -150,7 +169,11 @@ CFLAGS += -fstack-usage -MMD -MP -MF"$(@:%.o=%.d)"
 # LDFLAGS
 #######################################
 # link script
+ifeq ($(DP_RTOS),1)
 LDSCRIPT = STM32C031C6Tx_FLASH.ld
+else
+LDSCRIPT = STM32C031C6Tx_LAB3.ld
+endif
 
 # libraries
 LIBS = -lc -lm -lnosys 

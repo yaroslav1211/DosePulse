@@ -1,0 +1,12 @@
+BOOT DosePulse build=dp4-pollirq schema=1 board=C031C6 clock=SysTick48MHz
+FIRST device=imu t=23
+IMU t=23 us=25000 r=0 moving=0
+FIRST device=adc t=30
+HEART t=32 us=32000 seq=0 phase=0 stable=0 valid=5 heap=0
+SD t=78 init=0
+ERR command t=95
+FIRST device=hx t=115
+HEART t=1035 us=1035000 seq=4 phase=0 stable=0 valid=7 heap=0
+HEART t=2035 us=2035000 seq=9 phase=0 stable=1 valid=7 heap=0
+HEART t=3035 us=3035000 seq=14 phase=0 stable=1 valid=7 heap=0
+HEART t=4035 us=4035000 seq=18 phase=0 stable=1 valid=7 heap=0

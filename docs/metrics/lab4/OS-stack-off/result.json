@@ -1,0 +1,15 @@
+{
+  "status": "executed",
+  "name": "stack-off",
+  "elf_sha256": "63cf7a262eaae43de5cda26eff190cb44d00785bcb4be69796fb9b946e8d25fd",
+  "lines": [
+    "BOOT DosePulse OS_DIAG=5 tick=1000 heap=256 check=0",
+    "DIAG stack_done free_words=0"
+  ],
+  "host_started_unix": 1795534899.6025112,
+  "terminal_line": "DIAG stack_done free_words=0",
+  "uart_sha256": "ba0b0ffd63eac2e983c2db5f934f05f45d02ae0a9966d7a6f95790322edf4a92",
+  "isr_inputs": 0,
+  "host_finished_unix": 1795534900.64206,
+  "validated": true
+}

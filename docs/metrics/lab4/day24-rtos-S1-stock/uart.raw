@@ -1,0 +1,177 @@
+BOOT DosePulse build=dp4-pollirq schema=1 board=C031C6 clock=SysTick48MHz
+FIRST device=imu t=23
+IMU t=23 us=25000 r=0 moving=0
+FIRST device=adc t=30
+HEART t=32 us=32000 seq=0 phase=0 stable=0 valid=5 heap=0
+OS tick=1000 switches=47 tx_error=0 heap_total=256 free=248 min=232
+OS sensor_stage=5 loops=28 due=89000 period=20000
+Q mass=0 motion=75 since=0 n=0 raw=0 valid=0/1
+TASK name=sensor priority=3 free_words=92 runtime_ms=56 state=2
+TASK name=control priority=2 free_words=168 runtime_ms=40 state=0
+FIRST device=hx t=115
+TASK name=storage priority=1 free_words=202 runtime_ms=9 state=1
+TASK name=IDLE priority=0 free_words=46 runtime_ms=0 state=1
+OS end
+SD t=167 init=0
+HEART t=1035 us=1035000 seq=0 phase=0 stable=0 valid=7 heap=0
+HEART t=2035 us=2035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=3035 us=3035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=4035 us=4035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=5035 us=5035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=6035 us=6035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=7035 us=7035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=8035 us=8035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=9035 us=9035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=10035 us=10035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=11035 us=11035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=12035 us=12035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=13035 us=13035000 seq=0 phase=0 stable=1 valid=7 heap=0
+JOURNAL t=13382 ready=1 seq=0
+ACK zero-metrics t=13397
+HEART t=14035 us=14035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=15035 us=15035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=16035 us=16035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=17035 us=17035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=18035 us=18035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=19035 us=19035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=20035 us=20035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=21035 us=21035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=22035 us=22035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=23035 us=23035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=24035 us=24035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=25035 us=25035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=26035 us=26035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=27035 us=27035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=28035 us=28035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=29035 us=29035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=30035 us=30035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=31035 us=31035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=32035 us=32035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=33035 us=33035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=34035 us=34035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=35035 us=35035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=36035 us=36035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=37035 us=37035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=38035 us=38035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=39035 us=39035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=40035 us=40035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=41035 us=41035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=42035 us=42035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=43035 us=43035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=44035 us=44035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=45035 us=45035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=46035 us=46035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=47035 us=47035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=48035 us=48035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=49035 us=49035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=50035 us=50035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=51035 us=51035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=52035 us=52035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=53035 us=53035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=54035 us=54035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=55035 us=55035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=56035 us=56035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=57035 us=57035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=58035 us=58035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=59035 us=59035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=60035 us=60035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=61035 us=61035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=62035 us=62035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=63035 us=63035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=64035 us=64035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=65035 us=65035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=66035 us=66035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=67035 us=67035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=68035 us=68035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=69035 us=69035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=70035 us=70035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=71035 us=71035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=72035 us=72035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=73035 us=73035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=74035 us=74035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=75035 us=75035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=76035 us=76035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=77035 us=77035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=78035 us=78035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=79035 us=79035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=80035 us=80035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=81035 us=81035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=82035 us=82035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=83035 us=83035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=84035 us=84035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=85035 us=85035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=86035 us=86035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=87035 us=87035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=88035 us=88035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=89035 us=89035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=90035 us=90035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=91035 us=91035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=92035 us=92035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=93035 us=93035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=94035 us=94035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=95035 us=95035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=96035 us=96035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=97035 us=97035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=98035 us=98035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=99035 us=99035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=100035 us=100035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=101035 us=101035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=102035 us=102035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=103035 us=103035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=104035 us=104035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=105035 us=105035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=106035 us=106035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=107035 us=107035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=108035 us=108035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=109035 us=109035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=110035 us=110035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=111035 us=111035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=112035 us=112035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=113035 us=113035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=114035 us=114035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=115035 us=115035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=116035 us=116035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=117035 us=117035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=118035 us=118035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=119035 us=119035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=120035 us=120035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=121035 us=121035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=122035 us=122035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=123035 us=123035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=124035 us=124035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=125035 us=125035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=126035 us=126035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=127035 us=127035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=128035 us=128035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=129035 us=129035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=130035 us=130035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=131035 us=131035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=132035 us=132035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=133035 us=133035000 seq=0 phase=0 stable=1 valid=7 heap=0
+HEART t=134035 us=134035000 seq=0 phase=0 stable=1 valid=7 heap=0
+MET t=134055 us=120653000 busy_us=38493000 stack=588 heap=0 rx_lost=0 rx_error=0 bus_error=0 imu_edges=0 clock_fix=0 clock_back_us=0
+MET task=loop n=82159 min=0 avg=13 max=9000 period=0 pmin=1000 pavg=1468 pmax=10000 late=0 missed=0
+MET task=imu n=6035 min=6000 avg=6000 max=6000 period=20000 pmin=20000 pavg=20000 pmax=20000 late=0 missed=0
+MET task=hx n=1208 min=0 avg=0 max=0 period=100000 pmin=100000 pavg=100000 pmax=100000 late=6000 missed=0
+MET task=adc n=1208 min=0 avg=0 max=0 period=100000 pmin=100000 pavg=100000 pmax=100000 late=6000 missed=0
+MET task=dt n=1208 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=cmd n=1 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=tx n=128 min=9000 avg=9625 max=24000 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=sd_init n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=scan n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=write n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=verify n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=export n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET task=unload n=0 min=0 avg=0 max=0 period=0 pmin=0 pavg=0 pmax=0 late=0 missed=0
+MET reply_us n=1 min=7000 avg=7000 max=7000
+MET commit_us n=0 min=0 avg=0 max=0
+MET export_us n=0 min=0 avg=0 max=0
+MET end
+OS tick=1000 switches=358852 tx_error=0 heap_total=256 free=248 min=232
+OS sensor_stage=5 loops=92797 due=134369000 period=20000
+Q mass=134303 motion=134375 since=315 n=10 raw=0 valid=1/1
+TASK name=sensor priority=3 free_words=92 runtime_ms=41681 state=2
+TASK name=control priority=2 free_words=162 runtime_ms=1507 state=0
+TASK name=storage priority=1 free_words=118 runtime_ms=8977 state=1
+TASK name=IDLE priority=0 free_words=44 runtime_ms=82231 state=1
+OS end

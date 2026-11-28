@@ -1,0 +1,14 @@
+{
+  "name": "day24-stack-on",
+  "vcd_sha256": "03b0e41d0b758633c5019013ae0a87259c568a7750f133773aa2c4a91673b0bb",
+  "capture_mcu_ms": 28608.3291,
+  "kernel_tick_gpio_us": {
+    "n": 28599,
+    "min": 11.7,
+    "avg": 12.000576943249763,
+    "max": 29.4,
+    "p99": 12.0
+  },
+  "tick_scope": "GPIO encloses xPortSysTickHandler; excludes HAL_IncTick, exception entry/exit, GPIO overhead",
+  "switch_trace_edges": 3
+}

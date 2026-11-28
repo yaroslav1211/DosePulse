@@ -1,0 +1,104 @@
+{
+  "imu": {
+    "interval_us": {
+      "n": 56,
+      "min": 46161.2,
+      "avg": 99574.53169642857,
+      "max": 109071.475,
+      "p99": 109071.475
+    },
+    "duration_us": {
+      "n": 57,
+      "min": 5907.625,
+      "avg": 6044.481140350877,
+      "max": 13024.425,
+      "p99": 13024.425
+    }
+  },
+  "adc": {
+    "interval_us": {
+      "n": 54,
+      "min": 96638.75,
+      "avg": 103009.76388888889,
+      "max": 194659.675,
+      "p99": 194659.675
+    },
+    "duration_us": {
+      "n": 55,
+      "min": 64.675,
+      "avg": 64.7204545454546,
+      "max": 67.175,
+      "p99": 67.175
+    }
+  },
+  "sd_cs": {
+    "interval_us": {
+      "n": 61,
+      "min": 1696.2,
+      "avg": 90154.55286885244,
+      "max": 109073.725,
+      "p99": 109073.725
+    },
+    "duration_us": {
+      "n": 62,
+      "min": 0.0,
+      "avg": 80009.39233870969,
+      "max": 92947.975,
+      "p99": 92947.975
+    }
+  },
+  "imu_capture_tail": {
+    "last_start_ns": 33355356650,
+    "capture_end_ns": 33370483125,
+    "silence_us": 15126.475,
+    "unobserved_20ms_releases_lower_bound": 0
+  },
+  "epoch_ns": 0,
+  "end_ns": 5599435450,
+  "rx_framing_errors": 0,
+  "tx_framing_errors": 0,
+  "rx_lines": 134,
+  "tx_lines": 110,
+  "input": {
+    "status": 130,
+    "metrics": 1
+  },
+  "clock_delta_abs_us": {
+    "n": 5,
+    "min": 207.57499999995343,
+    "avg": 546.1899999999907,
+    "max": 791.0,
+    "p99": 791.0
+  },
+  "status": {
+    "requests": 130,
+    "replies": 30,
+    "end_to_end_us": null,
+    "unanswered_tail_requests": 100,
+    "oldest_tail_wait_at_capture_end_us": 30228276.86944444
+  },
+  "commit": {
+    "requests": 0,
+    "replies": 0,
+    "end_to_end_us": {
+      "n": 0
+    },
+    "unanswered_tail_requests": 0
+  },
+  "tare": {
+    "requests": 0,
+    "replies": 0,
+    "end_to_end_us": {
+      "n": 0
+    },
+    "unanswered_tail_requests": 0
+  },
+  "portion": {
+    "requests": 0,
+    "replies": 0,
+    "end_to_end_us": {
+      "n": 0
+    },
+    "unanswered_tail_requests": 0
+  }
+}

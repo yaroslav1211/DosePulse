@@ -20,6 +20,12 @@
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
 #include "stm32c0xx_it.h"
+#ifdef DP_RTOS
+#include "FreeRTOS.h"
+#include "task.h"
+#undef SysTick_Handler
+void xPortSysTickHandler(void);
+#endif
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 /* USER CODE END Includes */
@@ -96,6 +102,7 @@ void HardFault_Handler(void)
 /**
   * @brief This function handles System service call via SWI instruction.
   */
+#ifndef DP_RTOS
 void SVC_Handler(void)
 {
   /* USER CODE BEGIN SVC_IRQn 0 */
@@ -119,6 +126,8 @@ void PendSV_Handler(void)
   /* USER CODE END PendSV_IRQn 1 */
 }
 
+#endif
+
 /**
   * @brief This function handles System tick timer.
   */
@@ -128,6 +137,15 @@ void SysTick_Handler(void)
 
   /* USER CODE END SysTick_IRQn 0 */
   HAL_IncTick();
+#ifdef DP_RTOS
+  static unsigned divider;
+  if (xTaskGetSchedulerState()!=taskSCHEDULER_NOT_STARTED && ++divider >=1000/configTICK_RATE_HZ) {
+    divider=0;
+    GPIOB->BSRR=GPIO_PIN_2;
+    xPortSysTickHandler();
+    GPIOB->BRR=GPIO_PIN_2;
+  }
+#endif
   /* USER CODE BEGIN SysTick_IRQn 1 */
 
   /* USER CODE END SysTick_IRQn 1 */

@@ -1,0 +1,15 @@
+{
+  "status": "executed",
+  "name": "heap",
+  "elf_sha256": "d6678cf4012b379a7b094dda66f261790a07196eb08c758e143028b0cfbf549f",
+  "lines": [
+    "BOOT DosePulse OS_DIAG=8 tick=1000 heap=64 check=2",
+    "FATAL malloc_failed"
+  ],
+  "host_started_unix": 1795535142.488488,
+  "terminal_line": "FATAL malloc_failed",
+  "uart_sha256": "57dd7c7d896602c42f3d4905db90b3121eb715d827020845bc029c352ba9e612",
+  "isr_inputs": 0,
+  "host_finished_unix": 1795535142.692808,
+  "validated": true
+}

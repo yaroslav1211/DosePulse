@@ -1,5 +1,8 @@
 #include "main.h"
 #include "dp_run.h"
+#include "FreeRTOS.h"
+#include "task.h"
+#include "semphr.h"
 #include "dp_sensors.h"
 #include "dp_quality.h"
 #include "dp_sd.h"
@@ -32,10 +35,10 @@ static task_stats tasks[T_NTASK] = {
 };
 static stats reply_lag, commit_lag, export_lag;
 static uint32_t stats_start, last_loop, heartbeat_at;
-static uint32_t last_clock, clock_corrections, clock_back_max;
-static uint32_t busy_us;
-static uint32_t active_start;
-static bool active, zero_stats;
+static uint32_t clock_corrections, clock_back_max;
+static uint32_t busy_us, idle_at_zero;
+
+static bool zero_stats;
 extern UART_HandleTypeDef huart2;
 extern uint8_t _estack, _Min_Stack_Size;
 extern uint32_t dp_heap_bytes(void);
@@ -61,6 +64,8 @@ static uint32_t buffered_tick, retry_at;
 static uint16_t adc_raw, adc_filtered;
 static uint8_t first_valid;
 static uint32_t bus_errors, imu_changes;
+/* LF timestamps are stored by byte slot modulo32. A command is at least one
+ * byte; overflow/loss invalidates the whole pending input before use. */
 static volatile uint32_t rx_tick[RX_CAP];
 static volatile uint8_t rx_ring[RX_CAP];
 static volatile unsigned rx_head, rx_tail;
@@ -70,35 +75,52 @@ static char command_line[64];
 static unsigned command_size;
 static bool discard, bad_ascii, have_cr, response_pin;
 static char tx_line[248];
-
-/* Sample the downcounter on both sides of the pending bit. The coarse
- * HAL tick cannot run while this critical section observes the boundary. */
-static uint32_t clock_us(void) {
-    uint32_t mask = __get_PRIMASK();
-    __disable_irq();
-    uint32_t ms = HAL_GetTick();
-    uint32_t before = SysTick->VAL;
-    uint32_t pending = SCB->ICSR;
-    uint32_t after = SysTick->VAL;
-    if (after > before) pending = SCB->ICSR;
-    if (pending & SCB_ICSR_PENDSTSET_Msk) ++ms;
-    uint32_t period = SysTick->LOAD + 1;
-    uint32_t now = ms * 1000u + (after ? (period - after) / 48u : 0u);
-    if ((int32_t)(now - last_clock) < 0) {
-        uint32_t back = last_clock - now;
-        if (back > clock_back_max) clock_back_max = back;
-        ++clock_corrections;
-        now = last_clock;
-    } else {
-        last_clock = now;
-    }
-    __set_PRIMASK(mask);
-    return now;
+static StaticSemaphore_t tx_mutex_buf;
+static SemaphoreHandle_t tx_mutex;
+static StaticTask_t sensor_tcb, control_tcb, storage_tcb, idle_tcb;
+static StackType_t sensor_stack[224], control_stack[352], storage_stack[256], idle_stack[64];
+static TaskHandle_t sensor_handle, control_handle, storage_handle;
+static volatile uint32_t switches, tx_errors, sensor_loops, sensor_stage;
+static volatile bool scheduler_started;
+static void os_report(void);
+static void state_lock(void) { taskENTER_CRITICAL(); }
+static void state_unlock(void) { taskEXIT_CRITICAL(); }
+void dp_trace_switch(void *task) {
+    (void)task;
+    ++switches;
+    GPIOB->ODR ^= GPIO_PIN_1;
 }
+void dp_assert_fail(const char *file, unsigned line) {
+    __disable_irq();
+    char msg[96];
+    int n = snprintf(msg, sizeof(msg), "FATAL assert %s:%u\r\n", file, line);
+    if (n > 0) HAL_UART_Transmit(&huart2, (uint8_t *)msg, (uint16_t)n, 100);
+    for (;;) { }
+}
+void vApplicationStackOverflowHook(TaskHandle_t task, char *name) {
+    (void)task;
+    __disable_irq();
+    HAL_UART_Transmit(&huart2, (uint8_t *)"FATAL stack ", 12, 100);
+    HAL_UART_Transmit(&huart2, (uint8_t *)name, (uint16_t)strlen(name), 100);
+    for (;;) { }
+}
+void vApplicationMallocFailedHook(void) { dp_assert_fail("heap", 0); }
+void vApplicationGetIdleTaskMemory(StaticTask_t **t, StackType_t **s, uint32_t *n) {
+    *t=&idle_tcb; *s=idle_stack; *n=64;
+}
+/* Keep HAL time at1kHz also in the100Hz RTOS experiment. */
+void vPortSetupTimerInterrupt(void) { HAL_SYSTICK_Config(SystemCoreClock / 1000u); }
+
+
+/* Atomic HAL milliseconds preserve monotonic time across task switches.
+ * Fine durations and full interrupt/switch costs come from independent VCD. */
+static uint32_t clock_us(void) { return HAL_GetTick() * 1000u; }
 
 void EXTI0_1_IRQHandler(void) {
     EXTI->FPR1 = EXTI_FPR1_FPIF1;
-    if (!hx_read_active) dt_fell = true;
+    if (!hx_read_active) {
+        dt_fell = true;
+    }
 }
 
 static void observe(stats *s, uint32_t v) {
@@ -111,14 +133,7 @@ static void observe(stats *s, uint32_t v) {
 static uint32_t avg(const stats *s) { return s->n ? (uint32_t)(s->sum / s->n) : 0; }
 static bool due(uint32_t now, uint32_t at) { return (int32_t)(now - at) >= 0; }
 
-static uint32_t work_start(void) {
-    uint32_t now = clock_us();
-    if (!active) {
-        active = true;
-        active_start = now;
-    }
-    return now;
-}
+static uint32_t work_start(void) { return clock_us(); }
 
 static void work_end(enum task_id id, uint32_t since) {
     observe(&tasks[id].runtime, clock_us() - since);
@@ -138,14 +153,20 @@ static bool release(enum task_id id, uint32_t now) {
 }
 
 static void say(const char *format, ...) {
-    uint32_t t = work_start();
+    uint32_t t = clock_us();
+    if (scheduler_started) xSemaphoreTake(tx_mutex,portMAX_DELAY);
     va_list ap;
     va_start(ap, format);
     int n = vsnprintf(tx_line, sizeof(tx_line), format, ap);
     va_end(ap);
-    if (n > 0 && n < (int)sizeof(tx_line))
-        (void)HAL_UART_Transmit(&huart2, (uint8_t *)tx_line, (uint16_t)n, 40);
-    work_end(T_TX, t);
+    if (n > 0 && n < (int)sizeof(tx_line)) {
+        if (HAL_UART_Transmit(&huart2,(uint8_t *)tx_line,(uint16_t)n,100)!=HAL_OK) ++tx_errors;
+    } else ++tx_errors;
+    if (scheduler_started) xSemaphoreGive(tx_mutex);
+    /* Serialized UART accounting, including preemption, is wall duration. */
+    if (scheduler_started) state_lock();
+    work_end(T_TX,t);
+    if (scheduler_started) state_unlock();
 }
 
 static void response_edge(void) {
@@ -211,14 +232,18 @@ static dp_result read_adc(void){
 }
 
 static dp_observation view(uint32_t now) {
+    state_lock();
+    now = HAL_GetTick(); /* coherent with sensor publication, not a preemption-old caller time */
     bool stable = dp_quality_stable(&quality, now);
-    return (dp_observation){
+    dp_observation result = (dp_observation){
         .now_ms = now, .target_g = dp_target_g(adc_filtered),
         .stable_ms = stable ? now - quality.since : 0,
         .mass_mg = quality.filtered_mg,
         .mass_valid = quality.mass_valid && quality.motion_valid && !quality.moving,
         .stable = stable, .target_valid = adc_valid,
     };
+    state_unlock();
+    return result;
 }
 
 static void first(unsigned bit, const char *name, uint32_t now) {
@@ -244,6 +269,7 @@ static void run_imu(void) {
         }
     }
     now = HAL_GetTick();
+    state_lock();
     (void)dp_quality_stable(&quality, now);
     dp_quality_motion(&quality, &motion, mpu_ready, now);
     bool changed = quality.moving != motion_pin;
@@ -252,6 +278,7 @@ static void run_imu(void) {
         HAL_GPIO_WritePin(GPIOA, GPIO_PIN_10, motion_pin ? GPIO_PIN_SET : GPIO_PIN_RESET);
         ++imu_changes;
     }
+    state_unlock();
     HAL_GPIO_WritePin(GPIOA, GPIO_PIN_6, GPIO_PIN_RESET);
     work_end(T_IMU, t);
     if (mpu_ready) first(1, "imu", now);
@@ -283,6 +310,7 @@ static void run_hx(void) {
     uint32_t t = work_start(), now = HAL_GetTick();
     HAL_GPIO_WritePin(GPIOA, GPIO_PIN_9, GPIO_PIN_SET);
     bool good = false;
+    state_lock();
     if (buffered) {
         buffered = false;
         good = hx_result == DP_OK && now - buffered_tick <= 350;
@@ -296,6 +324,7 @@ static void run_hx(void) {
     } else if (now - quality.last_mass > 350 && hx_result == DP_OK) {
         hx_result = DP_NOT_READY;
     }
+    state_unlock();
     HAL_GPIO_WritePin(GPIOA, GPIO_PIN_9, GPIO_PIN_RESET);
     work_end(T_HX, t);
     if (good) first(2, "hx", now);
@@ -304,7 +333,9 @@ static void run_hx(void) {
 static void run_adc(void) {
     uint32_t t = work_start();
     adc_valid = read_adc() == DP_OK;
+    state_lock();
     if (adc_valid) adc_filtered = dp_quality_target(&quality, adc_raw);
+    state_unlock();
     work_end(T_ADC, t);
     if (adc_valid) first(4, "adc", HAL_GetTick());
 }
@@ -360,8 +391,10 @@ static void storage(void) {
         uint32_t lba = DP_JOURNAL_FIRST + scan_index;
         sd_result = dp_sd_read(&sd, lba, sector);
         dp_record r;
+        state_lock();
         if (sd_result == DP_OK && dp_record_decode(&r, sector))
             (void)dp_journal_add(&journal, &r, lba);
+        state_unlock();
         work_end(T_SCAN, t);
         if (sd_result != DP_OK) {
             storage_due = HAL_GetTick() + 500;
@@ -371,8 +404,10 @@ static void storage(void) {
             return;
         }
         if (++scan_index == DP_JOURNAL_SECTORS) {
+            state_lock();
             dp_portion_restore(&portion, dp_journal_get(&journal, journal.latest));
             recovering = false;
+            state_unlock();
             say("JOURNAL t=%" PRIu32 " ready=1 seq=%" PRIu32 "\r\n", HAL_GetTick(), journal.latest);
         } else {
             storage_due = ms + SCAN_MS;
@@ -408,8 +443,10 @@ static void storage(void) {
                    dp_record_equal(&pending, &verify);
     work_end(T_VERIFY, t);
     if (matches) {
+        state_lock();
         (void)dp_journal_add(&journal, &pending, lba);
         dp_portion_committed(&portion);
+        state_unlock();
         response_edge();
         record_line("ACK", &pending, clock_us() - finish_start);
         observe(&commit_lag, clock_us() - finish_start);
@@ -442,6 +479,10 @@ static void show_stats(const char *kind, const stats *s) {
 
 static void metrics(void) {
     uint32_t elapsed = clock_us() - stats_start;
+    TaskStatus_t idle_state;
+    vTaskGetInfo(xTaskGetIdleTaskHandle(),&idle_state,pdFALSE,eInvalid);
+    uint32_t idle_us=(idle_state.ulRunTimeCounter-idle_at_zero)*1000u;
+    busy_us=idle_us<=elapsed ? elapsed-idle_us : 0;
     say("MET t=%" PRIu32 " us=%" PRIu32 " busy_us=%" PRIu32 " stack=%u heap=%" PRIu32
         " rx_lost=%" PRIu32 " rx_error=%" PRIu32 " bus_error=%" PRIu32 " imu_edges=%" PRIu32
         " clock_fix=%" PRIu32 " clock_back_us=%" PRIu32 "\r\n",
@@ -481,6 +522,8 @@ static void command(const char *s, uint32_t received) {
     } else if (!strcmp(s, "selftest")) {
         say("SELF t=%" PRIu32 " hx=%u imu=%u adc=%u sd=%u journal=%u\r\n", now,
             (unsigned)hx_result, (unsigned)imu_result, adc_valid, (unsigned)sd_result, !recovering);
+    } else if (!strcmp(s, "tasks") || !strcmp(s, "TASKS")) {
+        os_report();
     } else if (!strcmp(s, "metrics")) {
         metrics();
     } else if (!strcmp(s, "reset")) {
@@ -510,10 +553,12 @@ static void command(const char *s, uint32_t received) {
         if (exporting) { refusal(DP_PORTION_BUSY); return; }
         uint32_t first_seq = journal.latest >= DP_JOURNAL_CAP ? journal.latest - DP_JOURNAL_CAP + 1 : 1;
         export_count = export_index = 0;
+        state_lock();
         for (uint32_t k = first_seq; k && k <= journal.latest; ++k) {
             const dp_record *r = dp_journal_get(&journal, k);
             if (r) export_records[export_count++] = *r;
         }
+        state_unlock();
         exporting = true;
         export_start = received;
         say("BEGIN export t=%" PRIu32 " n=%u\r\n", now, export_count);
@@ -597,14 +642,14 @@ void dp_run_start(void) {
     TIM3->PSC = 47; TIM3->ARR = 65535; TIM3->EGR = TIM_EGR_UG;
     TIM3->SR = 0;
     TIM3->CR1 = TIM_CR1_CEN;
-    HAL_NVIC_SetPriority(SysTick_IRQn, 0, 0);
+    HAL_NVIC_SetPriority(SysTick_IRQn, 3, 0);
     stats_start = clock_us();
  GPIO_InitTypeDef g={0};g.Mode=GPIO_MODE_OUTPUT_PP;g.Speed=GPIO_SPEED_FREQ_HIGH;
  g.Pin=GPIO_PIN_8|GPIO_PIN_4|GPIO_PIN_6|GPIO_PIN_7|GPIO_PIN_9|GPIO_PIN_10;HAL_GPIO_Init(GPIOA,&g);HAL_GPIO_WritePin(GPIOA,GPIO_PIN_4,GPIO_PIN_SET);hx_clock(0,0);
- g.Pin=GPIO_PIN_0|GPIO_PIN_3|GPIO_PIN_5;HAL_GPIO_Init(GPIOB,&g);
+ g.Pin=GPIO_PIN_0|GPIO_PIN_1|GPIO_PIN_2|GPIO_PIN_3|GPIO_PIN_5;HAL_GPIO_Init(GPIOB,&g);
  g.Mode=GPIO_MODE_INPUT;g.Pull=GPIO_PULLUP;g.Pin=GPIO_PIN_4;HAL_GPIO_Init(GPIOB,&g);
- g.Mode=GPIO_MODE_IT_FALLING;g.Pin=GPIO_PIN_1;HAL_GPIO_Init(GPIOA,&g);
- HAL_NVIC_SetPriority(EXTI0_1_IRQn,1,0);HAL_NVIC_EnableIRQ(EXTI0_1_IRQn);
+ g.Mode=GPIO_MODE_INPUT;g.Pin=GPIO_PIN_1;HAL_GPIO_Init(GPIOA,&g);
+ HAL_NVIC_DisableIRQ(EXTI0_1_IRQn);
  g.Mode=GPIO_MODE_ANALOG;g.Pull=GPIO_NOPULL;g.Pin=GPIO_PIN_0;HAL_GPIO_Init(GPIOA,&g);__HAL_RCC_ADC_CLK_ENABLE();
  adc.Instance=ADC1;adc.Init.ClockPrescaler=ADC_CLOCK_SYNC_PCLK_DIV4;adc.Init.Resolution=ADC_RESOLUTION_12B;
  adc.Init.DataAlign=ADC_DATAALIGN_RIGHT;adc.Init.ScanConvMode=ADC_SCAN_DISABLE;adc.Init.EOCSelection=ADC_EOC_SINGLE_CONV;
@@ -623,51 +668,88 @@ void dp_run_start(void) {
     uint32_t now = clock_us();
     for (unsigned i = T_IMU; i <= T_ADC; ++i) tasks[i].due = now;
     last_loop = now;
-    active = false;
+
 }
 
-void dp_run_poll(void) {
-    uint32_t now = clock_us();
-    uint32_t gap = now - last_loop;
-    if (tasks[T_LOOP].runtime.n) observe(&tasks[T_LOOP].interval, gap);
-    last_loop = now;
-
-    acquire();
-    if (release(T_IMU, clock_us())) run_imu();
-    if (release(T_HX, clock_us())) run_hx();
-    if (release(T_ADC, clock_us())) run_adc();
-
-    uint32_t ms = HAL_GetTick();
-    uint32_t t = clock_us();
-    dp_observation o = view(ms);
-    dp_portion_update(&portion, &o);
-    work_end(T_UNLOAD, t);
-
-    receive();
-    storage();
-    export_step();
-
-    ms = HAL_GetTick();
-    if (due(ms, heartbeat_at)) {
-        heartbeat_at = ms + 1000;
-        say("HEART t=%" PRIu32 " us=%" PRIu32 " seq=%" PRIu32 " phase=%u stable=%u valid=%u heap=%" PRIu32 "\r\n",
-            ms, clock_us(), journal.latest, (unsigned)portion.phase, dp_quality_stable(&quality, ms), first_valid, dp_heap_bytes());
+static void sensor_task(void *arg) {
+    (void)arg;
+    for (;;) {
+        ++sensor_loops;sensor_stage=1;acquire();
+        sensor_stage=2;if (release(T_IMU,clock_us())) run_imu();
+        sensor_stage=3;if (release(T_HX,clock_us())) run_hx();
+        sensor_stage=4;if (release(T_ADC,clock_us())) run_adc();
+        sensor_stage=5;
+        /* Bounded sleep prevents catch-up polling from starving control/SD.
+         * The per-device absolute release counters retain20/100ms deadlines. */
+        vTaskDelay(1);
     }
-    uint32_t end = clock_us();
-    if (active) {
-        busy_us += end - active_start;
-        active = false;
-    }
-    observe(&tasks[T_LOOP].runtime, end - now);
-    if (zero_stats) {
-        zero_stats = false;
-        for (unsigned i = 0; i < T_NTASK; ++i) {
-            tasks[i].runtime = tasks[i].interval = tasks[i].late = (stats){0};
-            tasks[i].missed = 0;
+}
+static void storage_task(void *arg) {
+    (void)arg;
+    for (;;) { storage(); vTaskDelay(1); }
+}
+static void control_task(void *arg) {
+    (void)arg;
+    for (;;) {
+        uint32_t now=clock_us();
+        if (tasks[T_LOOP].runtime.n) observe(&tasks[T_LOOP].interval,now-last_loop);
+        last_loop=now;
+        dp_observation o=view(HAL_GetTick());
+        state_lock(); dp_portion_update(&portion,&o); state_unlock();
+        receive();
+        export_step();
+        uint32_t ms=HAL_GetTick();
+        if (due(ms,heartbeat_at)) {
+            heartbeat_at=ms+1000;
+            say("HEART t=%" PRIu32 " us=%" PRIu32 " seq=%" PRIu32 " phase=%u stable=%u valid=%u heap=%" PRIu32 "\r\n",
+                ms,clock_us(),journal.latest,(unsigned)portion.phase,view(ms).stable,first_valid,dp_heap_bytes());
         }
-        reply_lag = commit_lag = export_lag = (stats){0};
-        busy_us = clock_corrections = clock_back_max = 0;
-        stats_start = clock_us();
+        observe(&tasks[T_LOOP].runtime,clock_us()-now);
+        if (zero_stats) {
+            state_lock();
+            zero_stats=false;
+            for(unsigned i=0;i<T_NTASK;i++) {
+                tasks[i].runtime=tasks[i].interval=tasks[i].late=(stats){0};tasks[i].missed=0;
+            }
+            reply_lag=commit_lag=export_lag=(stats){0};
+            busy_us=clock_corrections=clock_back_max=0;stats_start=clock_us();
+            TaskStatus_t idle_state;
+            vTaskGetInfo(xTaskGetIdleTaskHandle(),&idle_state,pdFALSE,eInvalid);
+            idle_at_zero=idle_state.ulRunTimeCounter;
+            state_unlock();
+        }
+        vTaskDelay(1);
     }
-
+}
+static void os_report(void) {
+    /* Do not suspend scheduling across UART. Snapshot each task separately. */
+    TaskHandle_t handles[]={sensor_handle,control_handle,storage_handle,xTaskGetIdleTaskHandle()};
+    static const char *const names[]={"sensor","control","storage","IDLE"};
+    say("OS tick=%u switches=%" PRIu32 " tx_error=%" PRIu32 " heap_total=%u free=%u min=%u\r\n",
+        (unsigned)configTICK_RATE_HZ,switches,tx_errors,(unsigned)configTOTAL_HEAP_SIZE,
+        (unsigned)xPortGetFreeHeapSize(),(unsigned)xPortGetMinimumEverFreeHeapSize());
+    say("OS sensor_stage=%" PRIu32 " loops=%" PRIu32 " due=%" PRIu32 " period=%" PRIu32 "\r\n",sensor_stage,sensor_loops,tasks[T_IMU].due,tasks[T_IMU].period);
+    state_lock();dp_quality q=quality;state_unlock();
+    say("Q mass=%" PRIu32 " motion=%" PRIu32 " since=%" PRIu32 " n=%u raw=%" PRId32 " valid=%u/%u\r\n",q.last_mass,q.last_motion,q.since,q.count,raw_mg,q.mass_valid,q.motion_valid);
+    for(unsigned i=0;i<4;i++) {
+        TaskStatus_t st;
+        vTaskGetInfo(handles[i],&st,pdTRUE,eInvalid);
+        say("TASK name=%s priority=%u free_words=%u runtime_ms=%" PRIu32 " state=%u\r\n",names[i],
+            (unsigned)st.uxCurrentPriority,(unsigned)st.usStackHighWaterMark,(uint32_t)st.ulRunTimeCounter,(unsigned)st.eCurrentState);
+    }
+    say("OS end\r\n");
+}
+void dp_run_poll(void) {
+    /* Initialise heap_4 metadata once so free/min reporting is meaningful. */
+    void *heap_probe=pvPortMalloc(1);
+    configASSERT(heap_probe);vPortFree(heap_probe);
+    tx_mutex=xSemaphoreCreateMutexStatic(&tx_mutex_buf);
+    configASSERT(tx_mutex);
+    sensor_handle=xTaskCreateStatic(sensor_task,"sensor",224,0,3,sensor_stack,&sensor_tcb);
+    control_handle=xTaskCreateStatic(control_task,"control",352,0,2,control_stack,&control_tcb);
+    storage_handle=xTaskCreateStatic(storage_task,"storage",256,0,1,storage_stack,&storage_tcb);
+    configASSERT(sensor_handle && control_handle && storage_handle);
+    scheduler_started=true;
+    vTaskStartScheduler();
+    dp_assert_fail("scheduler",0);
 }

@@ -1,0 +1,107 @@
+{
+  "imu": {
+    "interval_us": {
+      "n": 345,
+      "min": 10000.05,
+      "avg": 19999.821811594204,
+      "max": 30081.625,
+      "p99": 20897.325
+    },
+    "duration_us": {
+      "n": 346,
+      "min": 5946.4,
+      "avg": 5981.827023121387,
+      "max": 13119.25,
+      "p99": 5973.125
+    }
+  },
+  "sd_cs": {
+    "interval_us": {
+      "n": 53,
+      "min": 1704.975,
+      "avg": 128343.0179245283,
+      "max": 223999.85,
+      "p99": 223999.85
+    },
+    "duration_us": {
+      "n": 54,
+      "min": 0.0,
+      "avg": 119689.5949074074,
+      "max": 213369.825,
+      "p99": 213369.825
+    }
+  },
+  "motion": {
+    "physical_events": 0,
+    "inside_sd_cs": 0,
+    "no_reaction_within_200ms": 0,
+    "lag_us": {
+      "n": 0
+    },
+    "over_100ms": 0
+  },
+  "imu_capture_tail": {
+    "last_start_ns": 6915747325,
+    "capture_end_ns": 97095398550,
+    "silence_us": 90179651.225,
+    "unobserved_20ms_releases_lower_bound": 4507
+  },
+  "epoch_ns": 0,
+  "end_ns": 97095398550,
+  "rx_framing_errors": 0,
+  "tx_framing_errors": 0,
+  "rx_lines": 1,
+  "tx_lines": 21,
+  "input": {
+    "tasks": 1
+  },
+  "kernel_tick_gpio_us": {
+    "n": 9708,
+    "min": 7.75,
+    "avg": 14.562845076225793,
+    "max": 63.0,
+    "p99": 47.5
+  },
+  "kernel_tick_gpio_fraction_pct": 0.14560535526016438,
+  "kernel_tick_scope": "xPortSysTickHandler GPIO interval; excludes HAL, exception entry/exit and GPIO instrumentation",
+  "switch_marker_edges": 2102,
+  "clock_delta_abs_us": {
+    "n": 6,
+    "min": 12.824999999953434,
+    "avg": 91.64166666664339,
+    "max": 370.875,
+    "p99": 370.875
+  },
+  "status": {
+    "requests": 0,
+    "replies": 0,
+    "end_to_end_us": {
+      "n": 0
+    },
+    "unanswered_tail_requests": 0
+  },
+  "commit": {
+    "requests": 0,
+    "replies": 0,
+    "end_to_end_us": {
+      "n": 0
+    },
+    "unanswered_tail_requests": 0
+  },
+  "tare": {
+    "requests": 0,
+    "replies": 0,
+    "end_to_end_us": {
+      "n": 0
+    },
+    "unanswered_tail_requests": 0
+  },
+  "portion": {
+    "requests": 0,
+    "replies": 0,
+    "end_to_end_us": {
+      "n": 0
+    },
+    "unanswered_tail_requests": 0
+  }
+}

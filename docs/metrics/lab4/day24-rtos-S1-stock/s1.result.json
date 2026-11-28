@@ -1,0 +1,358 @@
+{
+  "mode": "s1",
+  "input": {
+    "expected_build_id": "dp4-pollirq",
+    "rtos": true,
+    "port": 48505,
+    "gdb_port": 0,
+    "fixture": false,
+    "boot_delay_ms": 0,
+    "vcd_channels": [
+      "nucleo:PA3",
+      "nucleo:PA7",
+      "nucleo:PA6",
+      "nucleo:PA9",
+      "nucleo:PB0",
+      "nucleo:PA2",
+      "nucleo:PA4",
+      "nucleo:PA10"
+    ],
+    "capture_plan": "full",
+    "sha256": {
+      "firmware.elf": "2b18ce6e432f7648f1db265a25ac9dfaff96e1c6613c668841fe7fffc7e02ea7",
+      "firmware.hex": "8e211dc4f7eb6b42c62593ce62ef760d1e792935fac75476b790150e960c51bf",
+      "firmware.map": "f5fc091464bd1727b86b224d564583717d766b7802c4ef7f7f3b4167f003e2cb",
+      "initial_card": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74"
+    }
+  },
+  "start_mcu_ms": 14035,
+  "end_mcu_ms": 134035,
+  "duration_mcu_ms": 120000,
+  "final_seq": 0,
+  "os_snapshots": [
+    {
+      "header": {
+        "tick": 1000,
+        "switches": 47,
+        "tx_error": 0,
+        "heap_total": 256,
+        "free": 248,
+        "min": 232
+      },
+      "tasks": [
+        {
+          "name": "sensor",
+          "priority": 3,
+          "free_words": 92,
+          "runtime_ms": 56,
+          "state": 2
+        },
+        {
+          "name": "control",
+          "priority": 2,
+          "free_words": 168,
+          "runtime_ms": 40,
+          "state": 0
+        },
+        {
+          "name": "storage",
+          "priority": 1,
+          "free_words": 202,
+          "runtime_ms": 9,
+          "state": 1
+        },
+        {
+          "name": "IDLE",
+          "priority": 0,
+          "free_words": 46,
+          "runtime_ms": 0,
+          "state": 1
+        }
+      ]
+    },
+    {
+      "header": {
+        "tick": 1000,
+        "switches": 358852,
+        "tx_error": 0,
+        "heap_total": 256,
+        "free": 248,
+        "min": 232
+      },
+      "tasks": [
+        {
+          "name": "sensor",
+          "priority": 3,
+          "free_words": 92,
+          "runtime_ms": 41681,
+          "state": 2
+        },
+        {
+          "name": "control",
+          "priority": 2,
+          "free_words": 162,
+          "runtime_ms": 1507,
+          "state": 0
+        },
+        {
+          "name": "storage",
+          "priority": 1,
+          "free_words": 118,
+          "runtime_ms": 8977,
+          "state": 1
+        },
+        {
+          "name": "IDLE",
+          "priority": 0,
+          "free_words": 44,
+          "runtime_ms": 82231,
+          "state": 1
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "t": {
+      "t": 134055,
+      "us": 120653000,
+      "busy_us": 38493000,
+      "stack": 588,
+      "heap": 0,
+      "rx_lost": 0,
+      "rx_error": 0,
+      "bus_error": 0,
+      "imu_edges": 0,
+      "clock_fix": 0,
+      "clock_back_us": 0
+    },
+    "tasks": {
+      "loop": {
+        "task": "loop",
+        "n": 82159,
+        "min": 0,
+        "avg": 13,
+        "max": 9000,
+        "period": 0,
+        "pmin": 1000,
+        "pavg": 1468,
+        "pmax": 10000,
+        "late": 0,
+        "missed": 0
+      },
+      "imu": {
+        "task": "imu",
+        "n": 6035,
+        "min": 6000,
+        "avg": 6000,
+        "max": 6000,
+        "period": 20000,
+        "pmin": 20000,
+        "pavg": 20000,
+        "pmax": 20000,
+        "late": 0,
+        "missed": 0
+      },
+      "hx": {
+        "task": "hx",
+        "n": 1208,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 100000,
+        "pmin": 100000,
+        "pavg": 100000,
+        "pmax": 100000,
+        "late": 6000,
+        "missed": 0
+      },
+      "adc": {
+        "task": "adc",
+        "n": 1208,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 100000,
+        "pmin": 100000,
+        "pavg": 100000,
+        "pmax": 100000,
+        "late": 6000,
+        "missed": 0
+      },
+      "dt": {
+        "task": "dt",
+        "n": 1208,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "cmd": {
+        "task": "cmd",
+        "n": 1,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "tx": {
+        "task": "tx",
+        "n": 128,
+        "min": 9000,
+        "avg": 9625,
+        "max": 24000,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "sd_init": {
+        "task": "sd_init",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "scan": {
+        "task": "scan",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "write": {
+        "task": "write",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "verify": {
+        "task": "verify",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "export": {
+        "task": "export",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      },
+      "unload": {
+        "task": "unload",
+        "n": 0,
+        "min": 0,
+        "avg": 0,
+        "max": 0,
+        "period": 0,
+        "pmin": 0,
+        "pavg": 0,
+        "pmax": 0,
+        "late": 0,
+        "missed": 0
+      }
+    },
+    "reply_us": {
+      "n": 1,
+      "min": 7000,
+      "avg": 7000,
+      "max": 7000
+    },
+    "commit_us": {
+      "n": 0,
+      "min": 0,
+      "avg": 0,
+      "max": 0
+    },
+    "export_us": {
+      "n": 0,
+      "min": 0,
+      "avg": 0,
+      "max": 0
+    },
+    "end": {}
+  },
+  "boots": 1,
+  "first_valid_ms": {
+    "imu": 23,
+    "adc": 30,
+    "hx": 115
+  },
+  "first_valid_previous": [],
+  "output_lines": {
+    "BOOT": 1,
+    "FIRST": 3,
+    "IMU": 1,
+    "HEART": 135,
+    "OS": 6,
+    "Q": 2,
+    "TASK": 8,
+    "SD": 1,
+    "JOURNAL": 1,
+    "ACK": 1,
+    "MET": 18
+  },
+  "status_replies": 0,
+  "last_heart": {
+    "t": 134035,
+    "us": 134035000,
+    "seq": 0,
+    "phase": 0,
+    "stable": 1,
+    "valid": 7,
+    "heap": 0
+  },
+  "observed_commits": 0,
+  "card_crc": {},
+  "sha256": {
+    "firmware.elf": "2b18ce6e432f7648f1db265a25ac9dfaff96e1c6613c668841fe7fffc7e02ea7",
+    "uart.raw": "c2e92c1cb7d69f5a3d43bc64c56ffde49c6e57cceaffa9b42b077b0908ad80c2",
+    "host.jsonl": "6027454720176fd06618da1735eac40e072c0c16920b9dee3a6a493e8686e955",
+    "card.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74"
+  },
+  "status": "verified"
+}

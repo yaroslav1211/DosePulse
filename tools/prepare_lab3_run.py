@@ -23,6 +23,10 @@ def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("dest", type=Path)
     cli.add_argument("--port", type=int, required=True)
+    cli.add_argument("--expected-build-id",default="",help="required BOOT firmware identity")
+    cli.add_argument("--rtos",action="store_true",help="collect additional OS/task/heap snapshots")
+    cli.add_argument("--binary-dir",type=Path,help="immutable selected ELF/HEX/map directory")
+    cli.add_argument("--os-trace",action="store_true",help="second analyzer for tick/switch chronology")
     cli.add_argument("--gdb-port", type=int, default=0)
     cli.add_argument("--stock", action="store_true")
     cli.add_argument("--boot-delay-ms", type=int, default=0)
@@ -43,7 +47,7 @@ def main():
     hashes = {}
     for name in ("firmware.elf", "firmware.hex", "firmware.map"):
         p = dst / name
-        shutil.copyfile(ROOT / "firmware/build" / name, p)
+        shutil.copyfile((args.binary_dir or ROOT / "firmware/build") / name, p)
         hashes[name] = hashlib.sha256(p.read_bytes()).hexdigest()
     image = dst / "card.img"
     if args.image:
@@ -57,6 +61,9 @@ def main():
     if args.no_vcd:
         drop.add("logic")
     d["parts"] = [part for part in d["parts"] if part["id"] not in drop]
+    for part in d['parts']:
+        if part['type'] == 'wokwi-logic-analyzer':
+            part.setdefault('attrs', {})['bufferSize'] = '10000000'
     d["connections"] = [c for c in d["connections"]
                         if not any(pin.split(":")[0] in drop for pin in c[:2])
                         and not any(pin.startswith("logic:D") for pin in c[:2])]
@@ -91,6 +98,9 @@ def main():
                         "-Wl,--import-memory", "-Wl,--export-table", "-Wl,--no-entry",
                         "-o", str(dst / (stem + ".wasm")), str(ROOT / "sim/dose-stimulus.c")], check=True)
         hashes["fixture"] = hashlib.sha256((dst / (stem + ".wasm")).read_bytes()).hexdigest()
+    if args.os_trace:
+        d["parts"].append({"type":"wokwi-logic-analyzer","id":"oslogic","top":300,"left":400,"attrs":{"bufferSize":"10000000"}})
+        for i,pin in enumerate(["PB1","PB2","PA6","PA4"]):add(d,"nucleo:"+pin,f"oslogic:D{i}")
     (dst / "diagram.json").write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n")
     conf = f"""[wokwi]
 version = 1
@@ -117,7 +127,7 @@ binary = 'dose-stimulus.chip.wasm'
 """
     (dst / "wokwi.toml").write_text(conf)
     (dst / "inputs.json").write_text(json.dumps(
-        {"port": args.port, "gdb_port": args.gdb_port, "fixture": not args.stock, "boot_delay_ms": args.boot_delay_ms,
+        {"expected_build_id":args.expected_build_id,"rtos":args.rtos,"port": args.port, "gdb_port": args.gdb_port, "fixture": not args.stock, "boot_delay_ms": args.boot_delay_ms,
          "vcd_channels": [] if args.no_vcd else channels, "capture_plan": args.capture_plan, "sha256": hashes}, indent=2) + "\n")
     print(dst)
 

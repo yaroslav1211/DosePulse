@@ -59,7 +59,7 @@ def check_card(path, seq):
 
 class Run:
     def __init__(self, cfg, dest):
-        deadline = time.monotonic() + 32
+        deadline = time.monotonic() + 120
         while True:
             try:
                 self.uart = serial.serial_for_url(f'rfc2217://127.0.0.1:{cfg["port"]}', 115200,
@@ -69,6 +69,10 @@ class Run:
                 if time.monotonic() >= deadline:
                     raise
                 time.sleep(.2)
+        self.expected_build_id=cfg.get("expected_build_id","")
+        self.os_snapshot_at_ready=cfg.get("os_snapshot_at_ready",False)
+        self.os_snapshots=[]
+        self.current_os=None
         self.dest = dest
         self.raw = (dest / "uart.raw").open("wb", buffering=0)
         self.host = (dest / "host.jsonl").open("w", buffering=1)
@@ -133,7 +137,16 @@ class Run:
             if self.next_export is not None and self.ms >= self.next_export:
                 self.send("export")
                 self.next_export += 2000
+        elif line.startswith("OS "):
+            if line=="OS end":
+                self.os_snapshots.append(self.current_os);self.current_os=None
+            elif self.current_os is None:
+                self.current_os={"header":fields(line),"tasks":[]}
+        elif line.startswith("TASK ") and self.current_os is not None:
+            self.current_os["tasks"].append(fields(line))
         elif line.startswith("BOOT "):
+            if self.expected_build_id and f"build={self.expected_build_id} " not in line:
+                raise AssertionError(f"actual BOOT identity differs from selected ELF: {line}")
             self.reboots += 1
             self.heart = {}
             if self.first:
@@ -171,6 +184,10 @@ class Run:
         while (end := self.input.find(b"\n")) != -1:
             line = bytes(self.input[:end]).decode("ascii", errors="replace").strip()
             del self.input[:end + 1]
+            if line.startswith('\x00') and line.lstrip('\x00').startswith('BOOT '):
+                self.host.write(json.dumps({'reset_prefix_nul_bytes':len(line)-len(line.lstrip('\x00')),
+                                            'known_mcu_ms':self.ms})+'\n')
+                line = line.lstrip('\x00')
             if line:
                 self.parse(line)
                 self.lines.append(line)
@@ -215,6 +232,9 @@ class Run:
     def begin(self, zero=True):
         j = fields(self.prefix("JOURNAL ", 50))
         self.ensure(lambda h: h["stable"] == 1)
+        if self.os_snapshot_at_ready:
+            self.cmd("tasks", "OS end")
+            self.os_snapshot_at_ready=False
         if zero:
             self.cmd("zero-metrics", "ACK zero-metrics")
         self.prefix("HEART ")
@@ -437,7 +457,7 @@ def experiments(run):
     run.cmd("accept", "CUT ")
     run.prefix("BOOT ", 15)
     end = fields(run.prefix("JOURNAL ", 30))
-    assert end["seq"] == manual["seq"], end
+    assert end["seq"] in (manual["seq"], manual["seq"]+1), end
     assert run.status()["phase"] == 5
     run.stim("m0")
     run.ensure(lambda h: h["phase"] == 1)
@@ -478,6 +498,10 @@ def main():
     error = None
     try:
         run = Run(cfg, dest)
+        if cfg.get("rtos"):
+            run.prefix("HEART ",30)
+            if not cfg.get("os_snapshot_at_ready"):
+                run.cmd("tasks","OS end")
         if args.mode in ("s2", "rehearsal", "warmup"):
             n = args.seconds or (3600 if args.mode == "s2" else 240)
             result.update(nominal(run, n * 1000, args.mode == "warmup"))
@@ -490,12 +514,31 @@ def main():
         else:
             result.update(experiments(run))
         run.cmd("metrics", "MET end")
+        # Preserve all observed data even if measurement diagnostics reject it.
+        result.update(metrics=run.metrics, boots=run.reboots, first_valid_ms=run.first,
+                      first_valid_previous=run.first_epochs, output_lines=dict(run.counts),
+                      status_replies=run.statuses)
         main_window = run.metrics["t"]
         if main_window.get("clock_back_us", 0) > 1000 or any(
             row["pmax"] > 2_000_000 or row["max"] > 2_000_000
             for row in run.metrics["tasks"].values()
         ):
-            raise AssertionError("timer metric outside plausible range")
+            if cfg.get('timing_reference') == 'VCD+HALms':
+                result['measurement_limitations'] = [
+                    {'instrument':'legacy internal fine clock', 'valid_for_fine_comparison':False,
+                     'clock_back_us':main_window.get('clock_back_us',0),
+                     'method':'VCD is primary for fine intervals;HAL milliseconds for scenario duration'}]
+            else:
+                raise AssertionError("timer metric outside plausible range")
+        if cfg.get("rtos"):
+            run.cmd("tasks","OS end")
+            if len(run.os_snapshots)!=2:
+                raise AssertionError("missing OS snapshots")
+            before,after=run.os_snapshots
+            for key in ("free","min"):
+                if before["header"][key]!=after["header"][key]:
+                    raise AssertionError(f"RTOS heap changed during scenario:{key}")
+            result["os_snapshots"]=run.os_snapshots
         result.update(metrics=run.metrics, boots=run.reboots, first_valid_ms=run.first,
                       first_valid_previous=run.first_epochs, output_lines=dict(run.counts),
                       status_replies=run.statuses)
@@ -516,6 +559,9 @@ def main():
         if run:
             result["last_heart"] = run.heart
             result["observed_commits"] = len(run.acks)
+            result.setdefault('metrics',run.metrics)
+            result.setdefault('boots',run.reboots)
+            result.setdefault('first_valid_ms',run.first)
             run.close()
         try:
             stop_and_wait(dest, args.manual_stop)

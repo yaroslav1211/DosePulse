@@ -1,0 +1,37 @@
+{
+  "comparison_day": "2026-11-24",
+  "board": "Nucleo-C031C6/48MHz",
+  "lab3_elf_sha256": "fad0f8a97d985e841f00f5a25209a22c61a51a3a7e6f38c0c88af6712044c7ad",
+  "rtos_elf_sha256": "2b18ce6e432f7648f1db265a25ac9dfaff96e1c6613c668841fe7fffc7e02ea7",
+  "baseline_S2": {
+    "status": "verified",
+    "duration_mcu_ms": 3601013,
+    "boots": 1,
+    "commits": 60,
+    "CRC_records": 32
+  },
+  "rtos_S2": {
+    "status": "failed",
+    "last_heart_ms": 1035,
+    "commits": 0,
+    "continuous_hour": false
+  },
+  "failed_FR_rtos": [
+    "FR-01",
+    "FR-02",
+    "FR-03",
+    "FR-04",
+    "FR-05",
+    "FR-06",
+    "FR-07",
+    "FR-08",
+    "FR-09"
+  ],
+  "failed_FR_baseline": [
+    "FR-01",
+    "FR-04",
+    "FR-07"
+  ],
+  "report_PDF_sha256": "5d8475fdf888a928cd6c80ef862d50008b50a10a479b3b0001a09c5d8e61f152",
+  "status": "measured incomplete product FR; no teacher acceptance implied"
+}

@@ -1,0 +1,100 @@
+{
+  "imu": {
+    "interval_us": {
+      "n": 29,
+      "min": 19966.525,
+      "avg": 19999.833620689657,
+      "max": 20032.65,
+      "p99": 20032.65
+    },
+    "duration_us": {
+      "n": 30,
+      "min": 6029.925,
+      "avg": 6041.193333333333,
+      "max": 6047.375,
+      "p99": 6047.375
+    }
+  },
+  "adc": {
+    "interval_us": {
+      "n": 5,
+      "min": 99994.4,
+      "avg": 100001.81999999999,
+      "max": 100015.925,
+      "p99": 100015.925
+    },
+    "duration_us": {
+      "n": 6,
+      "min": 64.675,
+      "avg": 64.675,
+      "max": 64.675,
+      "p99": 64.675
+    }
+  },
+  "sd_cs": {
+    "interval_us": {
+      "n": 0
+    },
+    "duration_us": {
+      "n": 0
+    }
+  },
+  "motion": {
+    "physical_events": 0,
+    "inside_sd_cs": 0,
+    "no_reaction_within_200ms": 0,
+    "lag_us": {
+      "n": 0
+    },
+    "over_100ms": 0
+  },
+  "imu_capture_tail": {
+    "last_start_ns": 14074279700,
+    "capture_end_ns": 91149524450,
+    "silence_us": 77075244.75,
+    "unobserved_20ms_releases_lower_bound": 3852
+  },
+  "epoch_ns": 13484194130.555555,
+  "end_ns": 91149524450,
+  "rx_framing_errors": 0,
+  "tx_framing_errors": 0,
+  "rx_lines": 163,
+  "tx_lines": 33,
+  "input": {
+    "status": 161
+  },
+  "clock_delta_abs_us": {
+    "n": 0
+  },
+  "status": {
+    "requests": 161,
+    "replies": 2,
+    "end_to_end_us": null,
+    "unanswered_tail_requests": 159,
+    "oldest_tail_wait_at_capture_end_us": 76973915.99444444
+  },
+  "commit": {
+    "requests": 0,
+    "replies": 0,
+    "end_to_end_us": {
+      "n": 0
+    },
+    "unanswered_tail_requests": 0
+  },
+  "tare": {
+    "requests": 0,
+    "replies": 0,
+    "end_to_end_us": {
+      "n": 0
+    },
+    "unanswered_tail_requests": 0
+  },
+  "portion": {
+    "requests": 0,
+    "replies": 0,
+    "end_to_end_us": {
+      "n": 0
+    },
+    "unanswered_tail_requests": 0
+  }
+}

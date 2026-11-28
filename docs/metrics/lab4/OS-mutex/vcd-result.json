@@ -1,0 +1,14 @@
+{
+  "name": "mutex",
+  "vcd_sha256": "a30b8fe4b837fd56d628f973c2f2e6c25379e9d2fd99da5fc44531c5329edf60",
+  "capture_mcu_ms": 22649.20975,
+  "kernel_tick_gpio_us": {
+    "n": 22640,
+    "min": 11.525,
+    "avg": 12.024791298586573,
+    "max": 32.0,
+    "p99": 12.0
+  },
+  "tick_scope": "GPIO encloses xPortSysTickHandler; excludes HAL_IncTick, exception entry/exit, GPIO overhead",
+  "switch_trace_edges": 214
+}

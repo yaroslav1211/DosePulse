@@ -1,0 +1,94 @@
+{
+  "imu": {
+    "interval_us": {
+      "n": 49,
+      "min": 18999.35,
+      "avg": 19999.73112244898,
+      "max": 21000.05,
+      "p99": 21000.05
+    },
+    "duration_us": {
+      "n": 50,
+      "min": 6029.925,
+      "avg": 6042.236,
+      "max": 6060.375,
+      "p99": 6060.375
+    }
+  },
+  "sd_cs": {
+    "interval_us": {
+      "n": 0
+    },
+    "duration_us": {
+      "n": 0
+    }
+  },
+  "motion": {
+    "physical_events": 0,
+    "inside_sd_cs": 0,
+    "no_reaction_within_200ms": 0,
+    "lag_us": {
+      "n": 0
+    },
+    "over_100ms": 0
+  },
+  "imu_capture_tail": {
+    "last_start_ns": 14474271350,
+    "capture_end_ns": 86816812200,
+    "silence_us": 72342540.85,
+    "unobserved_20ms_releases_lower_bound": 3616
+  },
+  "epoch_ns": 13484098855.555555,
+  "end_ns": 86816812200,
+  "rx_framing_errors": 0,
+  "tx_framing_errors": 0,
+  "rx_lines": 163,
+  "tx_lines": 37,
+  "input": {
+    "status": 161
+  },
+  "kernel_tick_gpio_us": {
+    "n": 73335,
+    "min": 7.75,
+    "avg": 32.19211358832754,
+    "max": 66.15,
+    "p99": 32.0
+  },
+  "kernel_tick_gpio_fraction_pct": 3.219311740056937,
+  "kernel_tick_scope": "xPortSysTickHandler GPIO interval; excludes HAL, exception entry/exit and GPIO instrumentation",
+  "switch_marker_edges": 147361,
+  "clock_delta_abs_us": {
+    "n": 0
+  },
+  "status": {
+    "requests": 161,
+    "replies": 6,
+    "end_to_end_us": null,
+    "unanswered_tail_requests": 155,
+    "oldest_tail_wait_at_capture_end_us": 72241292.81944445
+  },
+  "commit": {
+    "requests": 0,
+    "replies": 0,
+    "end_to_end_us": {
+      "n": 0
+    },
+    "unanswered_tail_requests": 0
+  },
+  "tare": {
+    "requests": 0,
+    "replies": 0,
+    "end_to_end_us": {
+      "n": 0
+    },
+    "unanswered_tail_requests": 0
+  },
+  "portion": {
+    "requests": 0,
+    "replies": 0,
+    "end_to_end_us": {
+      "n": 0
+    },
+    "unanswered_tail_requests": 0
+  }
+}

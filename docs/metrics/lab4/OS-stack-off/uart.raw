@@ -1,0 +1,2 @@
+BOOT DosePulse OS_DIAG=5 tick=1000 heap=256 check=0
+DIAG stack_done free_words=0

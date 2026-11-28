@@ -1,0 +1,7 @@
+{"send": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus", "known_mcu_ms": 32, "host_s": 0.634912916997564}
+{"send": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus", "known_mcu_ms": 32, "host_s": 0.9757466669980204}
+{"send": "", "known_mcu_ms": 2035, "host_s": 2.598957791997236}
+{"send": "metrics", "known_mcu_ms": 2035, "host_s": 2.804087416996481}
+{"send": "status", "known_mcu_ms": 2035, "host_s": 3.1151547920017038}
+{"send": "metrics", "known_mcu_ms": 2035, "host_s": 3.1237586669958546}
+{"send": "tasks", "known_mcu_ms": 2035, "host_s": 3.4339145420017303}

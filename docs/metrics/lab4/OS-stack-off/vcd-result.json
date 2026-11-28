@@ -1,0 +1,14 @@
+{
+  "name": "stack-off",
+  "vcd_sha256": "d2764cecd38dec9dad1b72fa6c5667272675542416144aa3cd16c56015f6f36d",
+  "capture_mcu_ms": 29083.34245,
+  "kernel_tick_gpio_us": {
+    "n": 29074,
+    "min": 11.525,
+    "avg": 12.020583683015753,
+    "max": 32.0,
+    "p99": 12.0
+  },
+  "tick_scope": "GPIO encloses xPortSysTickHandler; excludes HAL_IncTick, exception entry/exit, GPIO overhead",
+  "switch_trace_edges": 64
+}

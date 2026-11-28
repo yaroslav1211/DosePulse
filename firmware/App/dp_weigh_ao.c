@@ -105,6 +105,7 @@ static QState offline(Weigh * const me,QEvt const * const e);
 static QState tracking(Weigh * const me,QEvt const * const e) {
     if (e->sig==SENSOR_TICK) {
         weigh_step(me,dp_now());
+        QTimeEvt_armX(&me->tick,1,0);
         if (!me->initialized) return Q_TRAN(&offline);
         return Q_HANDLED();
     }
@@ -113,6 +114,7 @@ static QState tracking(Weigh * const me,QEvt const * const e) {
 static QState offline(Weigh * const me,QEvt const * const e) {
     if (e->sig==SENSOR_TICK) {
         weigh_step(me,dp_now());
+        QTimeEvt_armX(&me->tick,1,0);
         if (me->initialized) return Q_TRAN(&tracking);
         return Q_HANDLED();
     }
@@ -122,7 +124,8 @@ static QState initial(Weigh * const me,QEvt const * const e) {
     (void)e;
     me->hx_result=me->imu_result=DP_NOT_READY;
     me->imu_due=me->mass_due=dp_now();
-    QTimeEvt_armX(&me->tick,1,1);
+    /* A delayed bus transaction must not accumulate stale service events. */
+    QTimeEvt_armX(&me->tick,1,0);
     return Q_TRAN(&offline);
 }
 void dp_weigh_start(void) {

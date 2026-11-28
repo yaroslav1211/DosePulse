@@ -23,6 +23,13 @@ static QState writing(Archive * const me,QEvt const * const e);
 static QState verifying(Archive * const me,QEvt const * const e);
 static QState scanning(Archive * const me,QEvt const * const e);
 
+/* Queue at most one service request while a higher-priority AO owns the CPU. */
+static bool service_tick(Archive *me, QEvt const *e) {
+    if (e->sig != CARD_TICK) return false;
+    QTimeEvt_armX(&me->tick,1,0);
+    return true;
+}
+
 static void notify(Archive *me,enum_t sig,dp_record const *r,uint32_t request) {
     (void)me;
     JournalEvent *msg=Q_NEW(JournalEvent,sig);
@@ -41,7 +48,7 @@ static QState mounting(Archive * const me,QEvt const * const e) {
         dp_card_init(&me->io,dp_now());
         return Q_HANDLED();
     }
-    if(e->sig==CARD_TICK){
+    if(service_tick(me,e)){
         uint32_t now=dp_now();
         dp_result result=dp_card_step(&me->io,dp_card_bus(),me->sector,now);
         if(result==DP_OK){
@@ -54,7 +61,7 @@ static QState mounting(Archive * const me,QEvt const * const e) {
     return Q_SUPER(&QHsm_top);
 }
 static QState scanning(Archive * const me,QEvt const * const e) {
-    if(e->sig!=CARD_TICK) return Q_SUPER(&QHsm_top);
+    if(!service_tick(me,e)) return Q_SUPER(&QHsm_top);
     uint32_t now=dp_now(),lba=DP_JOURNAL_FIRST+me->scan;
     if(!me->scan_active) {
         if((int32_t)(now-me->next_scan)<0)return Q_HANDLED();
@@ -106,7 +113,7 @@ static QState operational(Archive * const me,QEvt const * const e) {
     }
 }
 static QState online(Archive * const me,QEvt const * const e) {
-    if(e->sig==CARD_TICK){export_step(me);return Q_HANDLED();}
+    if(service_tick(me,e)){export_step(me);return Q_HANDLED();}
     if(e->sig==STORE_REQ){
         JournalEvent const *msg=(JournalEvent const *)e;
         me->pending=msg->record;
@@ -119,7 +126,7 @@ static QState online(Archive * const me,QEvt const * const e) {
     return Q_SUPER(&operational);
 }
 static QState writing(Archive * const me,QEvt const * const e) {
-    if(e->sig!=CARD_TICK)return Q_SUPER(&operational);
+    if(!service_tick(me,e))return Q_SUPER(&operational);
     export_step(me);
     dp_result result=dp_card_step(&me->io,dp_card_bus(),me->sector,dp_now());
     if(result==DP_NOT_READY)return Q_HANDLED();
@@ -129,7 +136,7 @@ static QState writing(Archive * const me,QEvt const * const e) {
     return Q_TRAN(&verifying);
 }
 static QState verifying(Archive * const me,QEvt const * const e) {
-    if(e->sig!=CARD_TICK)return Q_SUPER(&operational);
+    if(!service_tick(me,e))return Q_SUPER(&operational);
     export_step(me);
     dp_result result=dp_card_step(&me->io,dp_card_bus(),me->sector,dp_now());
     if(result==DP_NOT_READY)return Q_HANDLED();
@@ -146,7 +153,7 @@ static QState verifying(Archive * const me,QEvt const * const e) {
 }
 static QState initial(Archive * const me,QEvt const * const e) {
     (void)e;
-    QTimeEvt_armX(&me->tick,1,1);
+    QTimeEvt_armX(&me->tick,1,0);
     return Q_TRAN(&mounting);
 }
 void dp_archive_start(void) {

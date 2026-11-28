@@ -75,6 +75,11 @@ Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c \
 Core/Src/system_stm32c0xx.c  
 
 ifeq ($(DP_RTOS),1)
+ifeq ($(DP_QP),1)
+QP_DIR = Middlewares/qpc
+C_SOURCES := $(subst Platform/dp_run.c,Platform/dp_qp_bsp.c App/dp_qp_probe.c,$(C_SOURCES))
+C_SOURCES += $(addprefix $(QP_DIR)/src/qf/,qep_hsm.c qf_act.c qf_qact.c qf_dyn.c qf_mem.c qf_ps.c qf_time.c qf_qeq.c) $(QP_DIR)/ports/freertos/qf_port.c
+endif
 ifneq ($(DP_DIAG),0)
 C_SOURCES := $(subst Platform/dp_run.c,Platform/dp_os_diag.c,$(C_SOURCES))
 endif
@@ -152,6 +157,10 @@ C_INCLUDES =  \
 
 
 # compile gcc flags
+ifeq ($(DP_QP),1)
+C_DEFS += -DDP_QP
+C_INCLUDES += -I$(QP_DIR)/ports/freertos -I$(QP_DIR)/include
+endif
 ASFLAGS = $(MCU) $(AS_DEFS) $(AS_INCLUDES) $(OPT) -Wall -Wextra -fdata-sections -ffunction-sections
 
 CFLAGS += $(MCU) $(C_DEFS) $(C_INCLUDES) $(OPT) -Wall -Wextra -fdata-sections -ffunction-sections

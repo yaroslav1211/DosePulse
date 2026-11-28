@@ -1,0 +1,9 @@
+#ifndef DP_QP_CONFIG_H
+#define DP_QP_CONFIG_H
+#define QF_MAX_ACTIVE 5U
+#define QF_MAX_EPOOL 2U
+#define QF_MAX_TICK_RATE 1U
+#define QF_TIMEEVT_CTR_SIZE 4U
+#define QF_EQUEUE_CTR_SIZE 1U
+#define QF_MPOOL_CTR_SIZE 2U
+#endif

@@ -34,7 +34,11 @@ void dp_trace_switch(void *);
 #define configCHECK_FOR_STACK_OVERFLOW DP_STACK_CHECK
 #define configUSE_MALLOC_FAILED_HOOK 1
 #define configUSE_IDLE_HOOK 0
+#ifdef DP_QP
+#define configUSE_TICK_HOOK 1
+#else
 #define configUSE_TICK_HOOK 0
+#endif
 #define configUSE_TICKLESS_IDLE 0
 #define configUSE_TRACE_FACILITY 1
 #define configGENERATE_RUN_TIME_STATS 1

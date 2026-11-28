@@ -77,7 +77,11 @@ Core/Src/system_stm32c0xx.c
 ifeq ($(DP_RTOS),1)
 ifeq ($(DP_QP),1)
 QP_DIR = Middlewares/qpc
+ifeq ($(DP_PORT_PROBE),1)
 C_SOURCES := $(subst Platform/dp_run.c,Platform/dp_qp_bsp.c App/dp_qp_probe.c,$(C_SOURCES))
+else
+C_SOURCES := $(subst Platform/dp_run.c,Platform/dp_qp_bsp.c Platform/dp_product_hw.c App/dp_weigh_ao.c App/dp_portion_ao.c App/dp_archive_ao.c Devices/dp_card_step.c,$(C_SOURCES))
+endif
 C_SOURCES += $(addprefix $(QP_DIR)/src/qf/,qep_hsm.c qf_act.c qf_qact.c qf_dyn.c qf_mem.c qf_ps.c qf_time.c qf_qeq.c) $(QP_DIR)/ports/freertos/qf_port.c
 endif
 ifneq ($(DP_DIAG),0)
@@ -159,6 +163,9 @@ C_INCLUDES =  \
 # compile gcc flags
 ifeq ($(DP_QP),1)
 C_DEFS += -DDP_QP
+ifneq ($(DP_PORT_PROBE),1)
+C_DEFS += -DDP_QP_PRODUCT
+endif
 C_INCLUDES += -I$(QP_DIR)/ports/freertos -I$(QP_DIR)/include
 endif
 ASFLAGS = $(MCU) $(AS_DEFS) $(AS_INCLUDES) $(OPT) -Wall -Wextra -fdata-sections -ffunction-sections

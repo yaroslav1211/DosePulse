@@ -8,6 +8,22 @@ extern UART_HandleTypeDef huart2;
 extern void dp_qp_launch(void);
 static StaticTask_t idle_task;
 static StackType_t idle_stack[configMINIMAL_STACK_SIZE];
+#ifdef DP_QP_PRODUCT
+#include "dp_ao.h"
+extern uint8_t _estack, _Min_Stack_Size;
+static uint32_t switches;
+static void paint_msp(void) {
+    volatile uint32_t *at=(uint32_t *)((uintptr_t)&_estack-(uintptr_t)&_Min_Stack_Size);
+    uintptr_t limit=(uintptr_t)__get_MSP()-64;
+    while((uintptr_t)at<limit) *at++=0xD05ECAFEu;
+}
+unsigned dp_msp_used(void) {
+    volatile uint32_t const *at=(uint32_t *)((uintptr_t)&_estack-(uintptr_t)&_Min_Stack_Size);
+    while((uintptr_t)at<(uintptr_t)&_estack && *at==0xD05ECAFEu)++at;
+    return (unsigned)((uintptr_t)&_estack-(uintptr_t)at);
+}
+uint32_t dp_switch_count(void) { return switches; }
+#endif
 
 static void boot_line(char const *s) {
     HAL_UART_Transmit(&huart2, (uint8_t *)s, (uint16_t)strlen(s), 100);
@@ -18,6 +34,9 @@ void dp_probe_mark(unsigned index) {
 }
 void dp_trace_switch(void *task) {
     (void)task;
+#ifdef DP_QP_PRODUCT
+    ++switches;
+#endif
     GPIOB->ODR ^= GPIO_PIN_1;
 }
 void dp_assert_fail(char const *s, unsigned line) {
@@ -47,9 +66,17 @@ void vApplicationTickHook(void) {
     QTIMEEVT_TICK_FROM_ISR(0U, &woken, 0);
     portYIELD_FROM_ISR(woken);
 }
-void QF_onStartup(void) { }
+void QF_onStartup(void) {
+#ifdef DP_QP_PRODUCT
+    dp_uart_irq_enable();
+#endif
+}
 void QF_onCleanup(void) { }
 void dp_run_start(void) {
+#ifdef DP_QP_PRODUCT
+    paint_msp();
+    dp_sensor_hw_init();
+#else
     GPIO_InitTypeDef g={0};
     g.Mode=GPIO_MODE_OUTPUT_PP;
     g.Speed=GPIO_SPEED_FREQ_HIGH;
@@ -57,8 +84,13 @@ void dp_run_start(void) {
     HAL_GPIO_Init(GPIOA,&g);
     g.Pin=GPIO_PIN_1|GPIO_PIN_2;
     HAL_GPIO_Init(GPIOB,&g);
+#endif
     boot_line("BOOT DosePulse build=" DP_BUILD_ID " schema=1 board=C031C6 clock=SysTick48MHz\r\n");
     QF_init();
+#ifdef DP_QP_PRODUCT
+    dp_products_init();
+#else
     dp_qp_launch();
+#endif
 }
 void dp_run_poll(void) { (void)QF_run(); }

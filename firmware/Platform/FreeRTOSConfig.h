@@ -46,6 +46,11 @@ void dp_trace_switch(void *);
 #define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS() ((void)0)
 #define portGET_RUN_TIME_COUNTER_VALUE() HAL_GetTick()
 #define traceTASK_SWITCHED_IN() dp_trace_switch((void *)pxCurrentTCB)
+#ifdef DP_QP_PRODUCT
+void dp_qpeak(void *queue,unsigned count);
+#define traceQUEUE_SEND(q) dp_qpeak((void *)(q),(unsigned)(q)->uxMessagesWaiting+1U)
+#define traceQUEUE_SEND_FROM_ISR(q) traceQUEUE_SEND(q)
+#endif
 #define configASSERT(x) do { if(!(x)) dp_assert_fail(__FILE__,__LINE__); } while(0)
 #define INCLUDE_vTaskDelay 1
 #define INCLUDE_xTaskDelayUntil 1

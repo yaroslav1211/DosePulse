@@ -8,3 +8,5 @@ build-host/
 media/sd-probe.img
 .venv/
 docs/captures/lab2-latest.vcd
+firmware/build-product/
+media/lab5-demo.vcd

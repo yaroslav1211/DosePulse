@@ -1,9 +1,9 @@
 [wokwi]
 version=1
-firmware='firmware/build-pollirq/firmware.hex'
-elf='firmware/build-pollirq/firmware.elf'
-rfc2217ServerPort=4294
-vcdFile='docs/captures/lab4-latest.vcd'
+firmware='firmware/build-product/firmware.hex'
+elf='firmware/build-product/firmware.elf'
+rfc2217ServerPort=48633
+vcdFile='media/lab5-demo.vcd'
 
 [[sdcard]]
 part='sd'

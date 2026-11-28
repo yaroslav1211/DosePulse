@@ -1,11 +1,13 @@
 IMAGE ?= stm32c0-wokwi-build:local
-DP_BUILD_ID ?= lab4
+DP_BUILD_ID ?= dp5-product
+DP_QP ?= 1
+DP_PORT_PROBE ?= 0
 DP_RTOS ?= 1
 DP_TICK_HZ ?= 1000
 DP_HEAP_SIZE ?= 256
 DP_STACK_CHECK ?= 2
 DP_DIAG ?= 0
-BUILD_DIR ?= build
+BUILD_DIR ?= build-product
 
 .PHONY: image build clean
 
@@ -15,10 +17,10 @@ image:
 build: image demo-media
 	docker run --rm -v "$(CURDIR):/workspace" -w /workspace \
 		--user "$(shell id -u):$(shell id -g)" $(IMAGE) \
-		make -C firmware all DP_BUILD_ID="$(DP_BUILD_ID)" DP_RTOS=$(DP_RTOS) DP_DIAG=$(DP_DIAG) DP_TICK_HZ=$(DP_TICK_HZ) DP_HEAP_SIZE=$(DP_HEAP_SIZE) DP_STACK_CHECK=$(DP_STACK_CHECK) BUILD_DIR=$(BUILD_DIR)
+		make -C firmware all DP_BUILD_ID="$(DP_BUILD_ID)" DP_RTOS=$(DP_RTOS) DP_QP=$(DP_QP) DP_PORT_PROBE=$(DP_PORT_PROBE) DP_DIAG=$(DP_DIAG) DP_TICK_HZ=$(DP_TICK_HZ) DP_HEAP_SIZE=$(DP_HEAP_SIZE) DP_STACK_CHECK=$(DP_STACK_CHECK) BUILD_DIR=$(BUILD_DIR)
 
 clean:
-	$(MAKE) -C firmware clean
+	$(MAKE) -C firmware clean BUILD_DIR=$(BUILD_DIR)
 
 .PHONY: flash monitor
 flash:

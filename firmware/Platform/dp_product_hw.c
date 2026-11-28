@@ -15,6 +15,14 @@ void dp_reset_after_tx(void) {
 }
 
 uint32_t dp_now(void) { return HAL_GetTick(); }
+uint32_t dp_clock_us(void) {
+    uint32_t ms, counter;
+    do {
+        ms = HAL_GetTick();
+        counter = SysTick->VAL;
+    } while (HAL_GetTick() != ms);
+    return ms * 1000u + (SysTick->LOAD - counter) / (SystemCoreClock / 1000000u);
+}
 static void wait_us(void *ctx,uint32_t us) {
     (void)ctx;
     uint16_t start=TIM3->CNT;

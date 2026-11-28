@@ -8,12 +8,13 @@
 enum {
     SENSOR_TICK=Q_USER_SIG, CARD_TICK, CONTROL_TICK, SAMPLE_READY, LINE_READY,
     CARD_READY, STORE_REQ, STORE_DONE, STORE_FAULT, EXPORT_REQ, EXPORT_REC,
-    EXPORT_END, EXPORT_BUSY, ARM_CUT
+    EXPORT_BEGIN, EXPORT_END, EXPORT_BUSY, ARM_CUT
 };
 typedef struct {
     QEvt super;
     dp_observation observation;
     uint32_t last_mass, last_motion, since, missed;
+    uint32_t imu_start_us, imu_duration_us, imu_late_ms;
     int32_t hx;
     uint16_t adc, count;
     uint8_t valid, moving, imu, scale;
@@ -29,6 +30,7 @@ void dp_portion_start_ao(void);
 void dp_archive_start(void);
 void dp_products_init(void);
 uint32_t dp_now(void);
+uint32_t dp_clock_us(void);
 void dp_sensor_hw_init(void);
 dp_bus *dp_sensor_bus(void);
 dp_spi *dp_card_bus(void);

@@ -8,9 +8,10 @@ typedef struct {
     dp_card_io io;
     dp_journal journal;
     dp_record pending;
+    dp_record export_rows[DP_JOURNAL_CAP];
     uint8_t sector[DP_SECTOR_SIZE];
-    uint32_t request_ms, next_scan, export_next, export_last, export_started;
-    unsigned scan;
+    uint32_t request_ms, next_scan, export_due, export_started;
+    unsigned scan, export_next, export_count;
     bool exporting, armed, cutting, scan_active;
 } Archive;
 static Archive archive;
@@ -23,6 +24,7 @@ static QState verifying(Archive * const me,QEvt const * const e);
 static QState scanning(Archive * const me,QEvt const * const e);
 
 static void notify(Archive *me,enum_t sig,dp_record const *r,uint32_t request) {
+    (void)me;
     JournalEvent *msg=Q_NEW(JournalEvent,sig);
     msg->record=r ? *r : (dp_record){0};
     msg->received=request;
@@ -71,10 +73,11 @@ static QState scanning(Archive * const me,QEvt const * const e) {
     return Q_TRAN(&online);
 }
 static void export_step(Archive *me) {
-    if(!me->exporting)return;
-    if(me->export_next && me->export_next<=me->export_last) {
-        dp_record const *r=dp_journal_get(&me->journal,me->export_next++);
-        if(r)notify(me,EXPORT_REC,r,me->export_started);
+    uint32_t now=dp_now();
+    if(!me->exporting || (int32_t)(now-me->export_due)<0)return;
+    if(me->export_next<me->export_count) {
+        notify(me,EXPORT_REC,&me->export_rows[me->export_next++],me->export_started);
+        me->export_due=now+20; /* One record consumes up to 16 ms at 115200 baud. */
     } else {
         me->exporting=false;
         notify(me,EXPORT_END,0,me->export_started);
@@ -86,10 +89,17 @@ static QState operational(Archive * const me,QEvt const * const e) {
         case EXPORT_REQ:{
             uint32_t request=((JournalEvent const *)e)->received;
             if(me->exporting){notify(me,EXPORT_BUSY,0,request);return Q_HANDLED();}
-            me->export_last=me->journal.latest;
-            me->export_next=me->export_last>=DP_JOURNAL_CAP ? me->export_last-DP_JOURNAL_CAP+1 : 1;
+            uint32_t last=me->journal.latest;
+            unsigned window=last<DP_JOURNAL_CAP ? (unsigned)last : DP_JOURNAL_CAP;
+            me->export_count=me->export_next=0;
+            for(unsigned i=0;i<window;++i){
+                dp_record const *r=dp_journal_get(&me->journal,last-window+1+i);
+                if(r)me->export_rows[me->export_count++]=*r;
+            }
             me->export_started=request;
+            me->export_due=dp_now();
             me->exporting=true;
+            notify(me,EXPORT_BEGIN,0,me->export_count);
             return Q_HANDLED();
         }
         default:return Q_SUPER(&QHsm_top);

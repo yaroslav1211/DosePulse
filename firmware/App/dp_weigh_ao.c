@@ -6,7 +6,8 @@ typedef struct {
     QTimeEvt tick;
     dp_quality quality;
     dp_motion motion;
-    uint32_t imu_due, mass_due, recheck, hx_time, missed;
+    uint32_t imu_due, mass_due, recheck, hx_time, missed, mass_missed;
+    uint32_t imu_start_us, imu_duration_us, imu_late_ms;
     dp_result imu_result, hx_result;
     int32_t hx_raw;
     uint16_t adc, filtered_adc;
@@ -42,6 +43,9 @@ static void sample(Weigh *me, uint32_t now) {
     msg->imu=me->imu_result;
     msg->scale=me->hx_result;
     msg->missed=me->missed;
+    msg->imu_start_us=me->imu_start_us;
+    msg->imu_duration_us=me->imu_duration_us;
+    msg->imu_late_ms=me->imu_late_ms;
     QACTIVE_POST(portion_ao,&msg->super,me);
 }
 static void weigh_step(Weigh *me,uint32_t now) {
@@ -61,7 +65,7 @@ static void weigh_step(Weigh *me,uint32_t now) {
         me->filtered_adc=dp_quality_target(&me->quality,me->adc);
         me->adc_pending=false;
     }
-    if (release(now,&me->mass_due,100,&me->missed)) {
+    if (release(now,&me->mass_due,100,&me->mass_missed)) {
         dp_marker(1,true);
         dp_quality_stable(&me->quality,now);
         if (me->buffered) {
@@ -75,7 +79,10 @@ static void weigh_step(Weigh *me,uint32_t now) {
         me->adc_pending=true;
         dp_marker(1,false);
     }
+    uint32_t due=me->imu_due;
     if (!release(now,&me->imu_due,20,&me->missed)) return;
+    me->imu_late_ms=now-due;
+    me->imu_start_us=dp_clock_us();
     dp_marker(0,true);
     if (!me->initialized && (int32_t)(now-me->recheck)>=0) {
         me->imu_result=dp_mpu_start(bus,0x68);
@@ -91,6 +98,7 @@ static void weigh_step(Weigh *me,uint32_t now) {
     dp_quality_motion(&me->quality,&me->motion,me->initialized,now);
     dp_marker(2,me->quality.moving);
     dp_marker(0,false);
+    me->imu_duration_us=dp_clock_us()-me->imu_start_us;
     sample(me,now);
 }
 static QState offline(Weigh * const me,QEvt const * const e);

@@ -5,7 +5,13 @@
 #include <string.h>
 
 typedef struct {
+    uint64_t duration_sum, period_sum;
+    uint32_t count, min, max, pmin, pmax, previous, late, missed_base;
+} ImuWindow;
+
+typedef struct {
     QActive super;
+    ImuWindow imu_window;
     QTimeEvt heartbeat;
     dp_portion portion;
     ScaleSample sample;
@@ -98,12 +104,34 @@ static uint32_t idle_ms(void) {
     vTaskGetInfo(xTaskGetIdleTaskHandle(),&info,pdFALSE,eInvalid);
     return info.ulRunTimeCounter;
 }
+static void observe_imu(ImuWindow *w, ScaleSample const *s) {
+    uint32_t duration=s->imu_duration_us;
+    if(w->count){
+        uint32_t period=s->imu_start_us-w->previous;
+        w->period_sum+=period;
+        if(w->count==1 || period<w->pmin)w->pmin=period;
+        if(period>w->pmax)w->pmax=period;
+    }
+    if(!w->count || duration<w->min)w->min=duration;
+    if(duration>w->max)w->max=duration;
+    if(s->imu_late_ms>w->late)w->late=s->imu_late_ms;
+    w->duration_sum+=duration;
+    w->previous=s->imu_start_us;
+    ++w->count;
+}
 static void diagnostics(Portion *me,char const *cmd) {
     if(strcmp(cmd,"metrics")==0) {
         uint32_t elapsed=dp_now()-me->start_ms, idle=idle_ms()-me->idle_start;
         say(me,"MET t=%lu us=%lu busy_us=%lu stack=%u heap=%lu rx_lost=%lu rx_error=%lu\r\n",
             (unsigned long)dp_now(),(unsigned long)(elapsed*1000),(unsigned long)((elapsed>=idle?elapsed-idle:0)*1000u),
             dp_msp_used(),(unsigned long)dp_heap_bytes(),(unsigned long)dropped,(unsigned long)uart_errors);
+        ImuWindow const *w=&me->imu_window;
+        if(w->count){
+            say(me,"MET task=imu n=%lu min=%lu avg=%lu max=%lu period=20000 pmin=%lu pavg=%lu pmax=%lu late=%lu missed=%lu\r\n",
+                (unsigned long)w->count,(unsigned long)w->min,(unsigned long)(w->duration_sum/w->count),
+                (unsigned long)w->max,(unsigned long)w->pmin,(unsigned long)(w->count>1?w->period_sum/(w->count-1u):0),
+                (unsigned long)w->pmax,(unsigned long)(w->late*1000u),(unsigned long)(me->sample.missed-w->missed_base));
+        }
         say(me,"MET reply_us n=%lu max=%lu\r\nMET commit_us max=%lu\r\nMET export_us max=%lu\r\nMET end\r\n",
             (unsigned long)me->replies,(unsigned long)me->reply_max,(unsigned long)me->commit_max,(unsigned long)me->export_max);
     } else if(!strcmp(cmd,"QSTAT")){
@@ -154,12 +182,12 @@ static void command(Portion *me,InputLine const *in) {
         JournalEvent *msg=Q_NEW(JournalEvent,EXPORT_REQ);
         msg->received=in->ms;
         me->exported=0;me->exporting=true;
-        say(me,"BEGIN export t=%lu n=%lu\r\n",now,(unsigned long)(me->latest<DP_JOURNAL_CAP?me->latest:DP_JOURNAL_CAP));
         QACTIVE_POST(archive_ao,&msg->super,me);
     } else if(!strcmp(s,"arm-cut")){
         static QEvt const cut=QEVT_INITIALIZER(ARM_CUT);
         me->armed=true;QACTIVE_POST(archive_ao,&cut,me);say(me,"ACK arm-cut t=%lu\r\n",now);
     } else if(!strcmp(s,"zero-metrics")){
+        me->imu_window=(ImuWindow){.missed_base=me->sample.missed};
         me->start_ms=now;me->idle_start=idle_ms();
         me->reply_max=me->replies=me->export_max=me->commit_max=0;
         say(me,"ACK zero-metrics t=%lu\r\n",now);
@@ -182,6 +210,7 @@ static QState running(Portion * const me,QEvt const * const e) {
             for(unsigned i=0;i<3;++i)if(first&(1u<<i))say(me,"FIRST device=%s t=%lu\r\n",names[i],(unsigned long)s->observation.now_ms);
             if(s->moving!=me->sample.moving || s->imu!=me->sample.imu)
                 say(me,"IMU t=%lu us=%lu r=%u moving=%u\r\n",(unsigned long)s->observation.now_ms,(unsigned long)s->observation.now_ms*1000,s->imu,s->moving);
+            observe_imu(&me->imu_window,s);
             me->first|=valid;me->sample=*s;
             dp_portion_update(&me->portion,&s->observation);
             return Q_HANDLED();
@@ -200,6 +229,13 @@ static QState running(Portion * const me,QEvt const * const e) {
         }
         case LINE_READY:
             command(me,(InputLine const *)e);
+            return Q_HANDLED();
+        case EXPORT_BEGIN:
+            say(me,"BEGIN export t=%lu n=%lu\r\n",(unsigned long)dp_now(),(unsigned long)((JournalEvent const *)e)->received);
+            return Q_HANDLED();
+        case EXPORT_BUSY:
+            me->exporting=false;
+            refusal(me,DP_PORTION_BUSY);
             return Q_HANDLED();
         case EXPORT_REC:
             record_line(me,"REC",&((JournalEvent const *)e)->record,0);

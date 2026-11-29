@@ -12,6 +12,8 @@ static StackType_t idle_stack[configMINIMAL_STACK_SIZE];
 #include "dp_ao.h"
 extern uint8_t _estack, _Min_Stack_Size;
 static uint32_t switches;
+static uint32_t serviced_tick_ms;
+extern void xPortSysTickHandler(void);
 static void paint_msp(void) {
     volatile uint32_t *at=(uint32_t *)((uintptr_t)&_estack-(uintptr_t)&_Min_Stack_Size);
     uintptr_t limit=(uintptr_t)__get_MSP()-64;
@@ -60,7 +62,27 @@ void vApplicationGetIdleTaskMemory(StaticTask_t **task, StackType_t **stack, uin
     *stack = idle_stack;
     *size = configMINIMAL_STACK_SIZE;
 }
-void vPortSetupTimerInterrupt(void) { HAL_SYSTICK_Config(SystemCoreClock / 1000u); }
+void vPortSetupTimerInterrupt(void) {
+#ifdef DP_QP_PRODUCT
+    serviced_tick_ms = HAL_GetTick();
+#endif
+    HAL_SYSTICK_Config(SystemCoreClock / 1000u);
+}
+#ifdef DP_QP_PRODUCT
+void dp_qp_systick(void) {
+    /* Wokwi may enter SysTick with PRIMASK set. Defer the kernel tick until
+     * an unmasked entry so it cannot post into an interrupted queue update. */
+    if (__get_PRIMASK() || xTaskGetSchedulerState() == taskSCHEDULER_NOT_STARTED) return;
+    uint32_t const now = HAL_GetTick();
+    uint32_t const tick_ms = 1000U / configTICK_RATE_HZ;
+    while (now - serviced_tick_ms >= tick_ms) {
+        serviced_tick_ms += tick_ms;
+        GPIOB->BSRR = GPIO_PIN_2;
+        xPortSysTickHandler();
+        GPIOB->BRR = GPIO_PIN_2;
+    }
+}
+#endif
 void vApplicationTickHook(void) {
     BaseType_t woken = pdFALSE;
     QTIMEEVT_TICK_FROM_ISR(0U, &woken, 0);

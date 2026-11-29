@@ -26,6 +26,9 @@
 #undef SysTick_Handler
 void xPortSysTickHandler(void);
 #endif
+#ifdef DP_QP_PRODUCT
+void dp_qp_systick(void);
+#endif
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 /* USER CODE END Includes */
@@ -137,7 +140,9 @@ void SysTick_Handler(void)
 
   /* USER CODE END SysTick_IRQn 0 */
   HAL_IncTick();
-#ifdef DP_RTOS
+#ifdef DP_QP_PRODUCT
+  dp_qp_systick();
+#elif defined(DP_RTOS)
   static unsigned divider;
   if (xTaskGetSchedulerState()!=taskSCHEDULER_NOT_STARTED && ++divider >=1000/configTICK_RATE_HZ) {
     divider=0;

@@ -1,0 +1,49 @@
+{
+  "input": {
+    "firmware.elf": "c55529f9b36b8ecfa3f8d8a9a231e06a7de5b9183c4b252d0edd76c72c497238",
+    "firmware.hex": "ba3b896e55ce63415e10fb73d00d46dfeecb32c88c2cfd24d51ef011bbc48fc5",
+    "firmware.map": "6196513de8089f9cc742f73b8c3b3dcaacdde709acd11f3f7c4d0d3a288e1491",
+    "initial_card": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74"
+  },
+  "source_patch_sha256": "afaaddcde63da2a5ac4bc7e8ed14e337f5208bfbac0db4639c698db405a08e76",
+  "raw_sha256": {
+    "capture.vcd": "bd0579225e30a8dab09cdb7d0074fea4102693f97f7d51246bdd25fe796d5005",
+    "uart.raw": "ee56f9ef9f3cbc6e54fdc674ddff43797d01663d390f80a5bea5bb8a7c76e639",
+    "s1.result.json": "03075184a0d775199282309f22f891e08c36b3dd15821cbdde8382ccd87403bd",
+    "inputs.json": "f093f1fc9379f545c5813fe67d30c0ae67cd3f19176cc4eb833864dceee5bda3"
+  },
+  "duration_mcu_ms": 30000,
+  "window_mcums": [
+    13020,
+    43020
+  ],
+  "vcd_window_ns": [
+    13026595750,
+    43026009750
+  ],
+  "stable_valid_heartbeats": 31,
+  "wave_imu_starts": 1500,
+  "pmin_ms": 19.85365,
+  "pmax_ms": 20.145025,
+  "n_periods": 1499,
+  "uart_lines": 72,
+  "vcd_tx_lines": 73,
+  "vcd_rx_lines": [
+    "tasks",
+    "zero-metrics",
+    "QSTAT",
+    "metrics",
+    "tasks"
+  ],
+  "storage_changed": false,
+  "observed_commits": 0,
+  "last_heart": {
+    "t": 43020,
+    "us": 43020000,
+    "seq": 0,
+    "phase": 0,
+    "stable": 1,
+    "valid": 7,
+    "heap": 0
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "mode": "s1",
+  "input": {
+    "expected_build_id": "dp5-product",
+    "rtos": true,
+    "port": 48679,
+    "gdb_port": 0,
+    "fixture": false,
+    "boot_delay_ms": 0,
+    "vcd_channels": [
+      "nucleo:PA3",
+      "nucleo:PA7",
+      "nucleo:PA6",
+      "nucleo:PA9",
+      "nucleo:PB2",
+      "nucleo:PA2",
+      "nucleo:PA4",
+      "nucleo:PA10"
+    ],
+    "capture_plan": "full",
+    "sha256": {
+      "firmware.elf": "c55529f9b36b8ecfa3f8d8a9a231e06a7de5b9183c4b252d0edd76c72c497238",
+      "firmware.hex": "ba3b896e55ce63415e10fb73d00d46dfeecb32c88c2cfd24d51ef011bbc48fc5",
+      "firmware.map": "6196513de8089f9cc742f73b8c3b3dcaacdde709acd11f3f7c4d0d3a288e1491",
+      "initial_card": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74"
+    },
+    "os_snapshot_at_ready": true,
+    "timing_reference": "VCD+HALms",
+    "source_revision": "dfd279f61dc54c1185b4e517c40b05ea367742e8",
+    "purpose": "Product candidate with application SysTick deferral. Short startup regression",
+    "source_patch_sha256": "afaaddcde63da2a5ac4bc7e8ed14e337f5208bfbac0db4639c698db405a08e76"
+  },
+  "start_mcu_ms": 13020,
+  "end_mcu_ms": 43020,
+  "duration_mcu_ms": 30000,
+  "final_seq": 0,
+  "metrics": {
+    "t": {
+      "t": 43047,
+      "us": 30325000,
+      "busy_us": 11012000,
+      "stack": 592,
+      "heap": 0,
+      "rx_lost": 0,
+      "rx_error": 0
+    },
+    "tasks": {
+      "imu": {
+        "task": "imu",
+        "n": 1516,
+        "min": 6239,
+        "avg": 6261,
+        "max": 6644,
+        "period": 20000,
+        "pmin": 19855,
+        "pavg": 20000,
+        "pmax": 20145,
+        "late": 0,
+        "missed": 0
+      }
+    },
+    "reply_us": {
+      "n": 2,
+      "max": 0
+    },
+    "commit_us": {
+      "max": 0
+    },
+    "export_us": {
+      "max": 0
+    },
+    "end": {}
+  },
+  "boots": 1,
+  "first_valid_ms": {
+    "imu": 29,
+    "adc": 39,
+    "hx": 119
+  },
+  "first_valid_previous": [],
+  "output_lines": {
+    "BOOT": 1,
+    "FIRST": 3,
+    "HEART": 43,
+    "JOURNAL": 1,
+    "OS": 4,
+    "TASK": 8,
+    "ACK": 1,
+    "QUEUE": 3,
+    "POOL": 1,
+    "LOST": 1,
+    "MET": 6
+  },
+  "status_replies": 0,
+  "os_snapshots": [
+    {
+      "header": {
+        "tick": 1000,
+        "switches": 17439,
+        "tx_error": 0,
+        "heap_total": 256,
+        "free": 0,
+        "min": 0
+      },
+      "tasks": [
+        {
+          "name": "Weigh",
+          "priority": 3,
+          "free_words": 152,
+          "runtime_ms": 3909,
+          "state": 2
+        },
+        {
+          "name": "Portion",
+          "priority": 2,
+          "free_words": 113,
+          "runtime_ms": 605,
+          "state": 0
+        },
+        {
+          "name": "Archive",
+          "priority": 1,
+          "free_words": 121,
+          "runtime_ms": 7829,
+          "state": 1
+        },
+        {
+          "name": "IDLE",
+          "priority": 0,
+          "free_words": 44,
+          "runtime_ms": 342,
+          "state": 1
+        }
+      ]
+    },
+    {
+      "header": {
+        "tick": 1000,
+        "switches": 79653,
+        "tx_error": 0,
+        "heap_total": 256,
+        "free": 0,
+        "min": 0
+      },
+      "tasks": [
+        {
+          "name": "Weigh",
+          "priority": 3,
+          "free_words": 152,
+          "runtime_ms": 13641,
+          "state": 2
+        },
+        {
+          "name": "Portion",
+          "priority": 2,
+          "free_words": 113,
+          "runtime_ms": 1909,
+          "state": 0
+        },
+        {
+          "name": "Archive",
+          "priority": 1,
+          "free_words": 121,
+          "runtime_ms": 7860,
+          "state": 1
+        },
+        {
+          "name": "IDLE",
+          "priority": 0,
+          "free_words": 44,
+          "runtime_ms": 19676,
+          "state": 1
+        }
+      ]
+    }
+  ],
+  "last_heart": {
+    "t": 43020,
+    "us": 43020000,
+    "seq": 0,
+    "phase": 0,
+    "stable": 1,
+    "valid": 7,
+    "heap": 0
+  },
+  "observed_commits": 0,
+  "card_crc": {},
+  "sha256": {
+    "firmware.elf": "c55529f9b36b8ecfa3f8d8a9a231e06a7de5b9183c4b252d0edd76c72c497238",
+    "uart.raw": "ee56f9ef9f3cbc6e54fdc674ddff43797d01663d390f80a5bea5bb8a7c76e639",
+    "host.jsonl": "7d54af288cf27b9ceecb6e68d57f77b5fcfcf2bb18d424e09d56184b980bce39",
+    "card.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74"
+  },
+  "status": "verified"
+}

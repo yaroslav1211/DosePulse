@@ -10,7 +10,11 @@ make test
 make build
 ```
 
-Для демонстрації `wokwi.toml` використовує ELF і HEX з `firmware/build-product`, окремий образ `media/demo-sd.img` і запис `media/lab5-demo.vcd`.
+[Звіт ЛР5 (PDF)](<docs/reports/ІО-32_Ярослав_Водопʼянов_Лабораторна_робота_5.pdf>) · [Протокол S1](docs/metrics/lab5/guard-v1-s1/s1.result.json) · [Звірка вимірювання](docs/metrics/lab5/guard-v1-s1/short-s1-audit.json).
+
+У короткому S1 прошивка з відкладеним тіком підтвердила 30 000 мс MCU у спокої після готовності журналу. У цьому вікні команду `accept` не подавали. Повний штатний S1, штатний запис, S3 та годинний S2 для цього образу лишаються відкритими.
+
+Для демонстрації виконайте `make demo-media`. `wokwi.toml` відкриває збережені ELF/HEX з `docs/firmware/lab5`, використовує окремий образ `media/demo-sd.img` і записує нову трасу в `media/lab5-demo.vcd`.
 
 ЛР4: дослідна реалізація FreeRTOS-KernelV11.1.0 GCC/ARM_CM0. [Задачі та взаємодія](docs/rtos-design.md), [PRD](docs/PRD.md), [попередні обмеження](docs/limitations.md). Команди збережено: tare,portion,accept,reject,status,export; додано tasks/TASKS.
 

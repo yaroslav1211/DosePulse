@@ -1,7 +1,7 @@
 [wokwi]
 version=1
-firmware='firmware/build-product/firmware.hex'
-elf='firmware/build-product/firmware.elf'
+firmware='docs/firmware/lab5/firmware.hex'
+elf='docs/firmware/lab5/firmware.elf'
 rfc2217ServerPort=48633
 vcdFile='media/lab5-demo.vcd'
 

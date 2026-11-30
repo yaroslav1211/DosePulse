@@ -1,0 +1,30 @@
+{
+  "expected_build_id": "dp5-product",
+  "rtos": true,
+  "port": 48679,
+  "gdb_port": 0,
+  "fixture": false,
+  "boot_delay_ms": 0,
+  "vcd_channels": [
+    "nucleo:PA3",
+    "nucleo:PA7",
+    "nucleo:PA6",
+    "nucleo:PA9",
+    "nucleo:PB2",
+    "nucleo:PA2",
+    "nucleo:PA4",
+    "nucleo:PA10"
+  ],
+  "capture_plan": "full",
+  "sha256": {
+    "firmware.elf": "c55529f9b36b8ecfa3f8d8a9a231e06a7de5b9183c4b252d0edd76c72c497238",
+    "firmware.hex": "ba3b896e55ce63415e10fb73d00d46dfeecb32c88c2cfd24d51ef011bbc48fc5",
+    "firmware.map": "6196513de8089f9cc742f73b8c3b3dcaacdde709acd11f3f7c4d0d3a288e1491",
+    "initial_card": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74"
+  },
+  "os_snapshot_at_ready": true,
+  "timing_reference": "VCD+HALms",
+  "source_revision": "dfd279f61dc54c1185b4e517c40b05ea367742e8",
+  "purpose": "Product candidate with application SysTick deferral. Short startup regression",
+  "source_patch_sha256": "afaaddcde63da2a5ac4bc7e8ed14e337f5208bfbac0db4639c698db405a08e76"
+}
